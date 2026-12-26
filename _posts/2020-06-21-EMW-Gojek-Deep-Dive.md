@@ -5,6 +5,7 @@ category: east-meets-west
 ---
 
 _This post originally appeared on Substack as a part of my newsletter, [East Meets West](https://eastmeetswest.substack.com/?ref=ryanrodenbaugh.com)._
+{: .note}
 
 Gojek (sometimes Go-Jek) is an Indonesian “Super App.”
 
@@ -14,7 +15,7 @@ Today, Gojek offers 20+ services through its mobile app. While the company’s c
 
 The company is Indonesia’s first “unicorn” and today is valued at ~$10 billion having most recently raised from [Facebook and PayPal](https://www.nytimes.com/reuters/2020/06/04/technology/04reuters-gojek-funding-facebook-paypal.html?ref=ryanrodenbaugh.com).
 
-## ******Team:******
+## Team:
 
 Gojek was co-founded by [Nadiem Makarim](https://www.linkedin.com/in/nadiemmakarim/?originalSubdomain=id&ref=ryanrodenbaugh.com), [Michaelangelo Moran](https://www.linkedin.com/in/michaelangelomoran/?originalSubdomain=id&ref=ryanrodenbaugh.com), and [Kevin Aluwi](https://www.linkedin.com/in/kaluwi/?originalSubdomain=id&ref=ryanrodenbaugh.com) (though it seems as if he joined the company 4 years after founding, around the time of transition from ‘call center’ to ‘super app’).
 
@@ -24,11 +25,11 @@ Nadiem grew up in Indonesia and Singapore, before moving to the United States to
 
 He came up with the idea for Gojek while at HBS, reflecting on his childhood in Indonesia and how inefficient the ojek market was in Indonesia.
 
-## ******Amount raised******
+## Amount raised
 
 Gojek has raised [$4.5 billion+ across 10 rounds](https://www.crunchbase.com/organization/go-jek/funding_financials?ref=ryanrodenbaugh.com) of funding. The company’s first round was raised by Singaporean-based VCs Openspace Ventures and Capikris Foundation, with its next round led by Sequoia Capital and DST Global. Since then, Gojek raised funds from a who’s who of investors including private equity firms, KKR and Warburg Pincus, along with many corporate investors including Google, JD, Tencent, and most recently Facebook and PayPal.
 
-## ******The History of Gojek******
+## The History of Gojek
 
 The company was founded in 2010 as a call center in Jakarta so that customers could order [ojeks](https://en.wikipedia.org/wiki/Motorcycle_taxi?ref=ryanrodenbaugh.com#Indonesia) (motorcycle taxis) by phone. Similar to Uber and Lyft, Gojek wanted to make it easier to find a driver and eliminate haggling around pricing.
 
@@ -58,13 +59,13 @@ In May of 2018, Gojek [announced](https://www.gojek.com/blog/gojek/go-jek-to-lau
 
 As of October 2019, the company [claimed](https://www.gojek.com/blog/gojek/co-ceo-gojek/?ref=ryanrodenbaugh.com) to be processing over 2 billion transactions per year.
 
-## ******Product:******
+## Product:
 
 Even though many people know the company first and foremost as a ride-hailing company, getting a ride are just two of about twenty services Gojek has to offer.
 
 When you open the Gojek mobile app, there are several calls to action, but in the top left corner is a focus on their payment features.
 
-![](https://cdn.substack.com/image/fetch/w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fbucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com%2Fpublic%2Fimages%2Fa2373511-888c-4c46-8cab-7c55f17d0625_258x281.png)
+![](/assets/posts/emw-gojek-deep-dive/9a0550305b.jpg)
 
 When building a SuperApp (one app for many things) that integrates dozens of services you can opt to build services in-house, have third-party APIs where people can build their own apps, or have formal partnerships where you integrate another company’s services into your app. While Gojek does a bit of each, they’ve mostly built services in-house and relied on formal partnerships on the road to SuperAppdom.
 
@@ -108,7 +109,7 @@ I cut a lot of text from this section, but if you’d like to read 3,000 words g
 
 _(Note from Ryan: I am still working on finding the balance of writing thorough yet to-the-point overviews. I don’t want readers to be overwhelmed by the length of the substack posts so I am thinking I will cut a lot from each of these and link out to Google Docs for people who want to go really in-depth on specific sections)_
 
-### ******Gojek Third Party Platform******
+### Gojek Third Party Platform
 
 In mid-2018, Gojek launched its third-party platform (“TPP”) so that businesses besides Gojek could build apps on its platform. Their goal was to turn Gojek into the operating system of the phone. WeChat enjoys this luxury in China and Gojek wanted the same relationship with Indonesians and other Southeast Asian citizens. As I mentioned earlier, Gojek, in my estimation, seems to have relied more on developing services in-house than other SuperApps and this was their chance to begin branching out.
 
@@ -126,11 +127,11 @@ The first product they rolled out with the TPP was Gonews (covered [here](https:
 
 And many more to come…
 
-![](https://cdn.substack.com/image/fetch/w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fbucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com%2Fpublic%2Fimages%2Fad661e01-1896-4c4d-b090-ad6d04d9b2ae_468x191.png)
+![](/assets/posts/emw-gojek-deep-dive/e88c33ccbf.jpg)
 
 At a high-level, it seems like right now, Gojek’s third-party platform is still operating in a very closed manner where you get included by entering into a partnership with Gojek. It’s not (yet?) a completely open ecosystem where anyone can add a new application or digital storefront for their small retail business. I imagine this is something that will become more ‘open’ over time. I also understand why in the early days, they want to keep the ecosystem closed (and quality very high).
 
-## ******Competitors:******
+## Competitors:
 
 In the race for Super App domination of SEA, Grab is Gojek’s biggest competitor. Uber was in the race until it sold its Southeast Asia operations to Grab.
 
@@ -140,7 +141,7 @@ In the Grab vs. Gojek battle, Gojek feels like the Lyft of Southeast Asia. The f
 
 Gojek has more services than Grab, but Gojek has not done well to expand outside of their home market, and there’s some debate that they’re no longer even the dominant player in Indonesia. ABI Research [says](https://theinsiderstories.com/grab-leads-11-4-ride-hailing-in-asia-pacific-abi-research-finds/?ref=ryanrodenbaugh.com) that Grab has 60%+ market share in Indonesia, a figure which Gojek [disputes](https://fortune.com/longform/grab-gojek-super-apps/?ref=ryanrodenbaugh.com#:~:text=Even%20in%20Indonesia%20itself%2C%20Grab,Go%2DJek%20disputes%20that%20figure.).
 
-## ******International Expansion******
+## International Expansion
 
 In 2017, Gojek’s internal teams, led by their COO decided it was time for the company to begin expanding [beyond](https://blog.gojekengineering.com/to-new-frontiers-how-gojek-went-international-f2fd632f60fc?ref=ryanrodenbaugh.com) Indonesia (3 years after Grab began international expansion). Gojek looked for markets with similar characteristics as Indonesia (growing mobile penetration, no food delivery market, and no dominant digital wallet).
 
@@ -158,7 +159,9 @@ _Side-Side Note: If you’d like to dig deeper on where Gojek has struggled with
 
 ___
 
-### ******Political Connections & Nationalism******
+## Commentary
+
+### Political Connections & Nationalism
 
 One thing that stood out about Gojek (at least as compared to Uber/Lyft) is that they really made an effort to support their drivers and make them feel like they were integral parts of the organization.
 
@@ -174,13 +177,15 @@ Then, 7 months later in July of 2016, Indonesia’s President removed Ignasius f
 
 In their marketing language, Gojek (and Go-VIET and GET) make strong nationalist appeals that likely go a long way with government officials. The jackets for each country’s drivers are the color of their flag and have their national flags embroidered.
 
-![](https://cdn.substack.com/image/fetch/w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fbucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com%2Fpublic%2Fimages%2Fdb4e26be-4fb7-4eb0-b133-2b45dccb2067_173x184.png)
+![](/assets/posts/emw-gojek-deep-dive/affe1b26c6.jpg)
 
 ^Vietnam
+{: .caption}
 
-![](https://cdn.substack.com/image/fetch/w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fbucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com%2Fpublic%2Fimages%2F70f98f6c-65a5-4674-a9cb-5ea1cf66c11f_176x228.png)
+![](/assets/posts/emw-gojek-deep-dive/fd75cbbef1.jpg)
 
 ^Indonesia
+{: .caption}
 
 On the page for [GoFood](https://www.gojek.com/gofood/?ref=ryanrodenbaugh.com), it says, _“Do you realize that your order improves the Indonesian economy as well as the Indonesian society? Contributing IDR19 trillion in 2018!”_
 
@@ -206,7 +211,7 @@ Through all of Gojek’s offerings, they’re able to help MSMEs with business m
 
 Gojek has a program called GO-JEK WIRAUSAHA (“Gojek Entrepreneur”) where they [have](https://medium.com/life-at-go-jek/how-go-jek-helps-small-businesses-overcome-their-top-5-biggest-challenges-48cd59a48e8?ref=ryanrodenbaugh.com) “trained more than 700 SMEs across Indonesia, to either start a new entrepreneurial business, or scale their existing business. Merchants implementing our business insights experience an average of 71% increase in sales volume.”
 
-### ******Sales/Distribution:******
+### Sales/Distribution:
 
 I recently read [Seeing Like a State](https://www.goodreads.com/book/show/20186.Seeing_Like_a_State?ref=ryanrodenbaugh.com) by James C. Scott. It is an incredibly dense book. One message I took away was that governments often want to create legibility in communities they govern. They take a top-down approach to try and get communities to adjust themselves to how the central authority wants the world to work. This is done to make governance easier for the central authority.
 
@@ -222,7 +227,7 @@ The company also recognized how important their drivers were and did many things
 
 > “_They held a string of huge, street-fair-style driver recruitment events in basketball stadiums, signing on drivers by the tens of thousands. Drivers who could not afford a smartphone were given loans to buy one; assistance was granted to those who didn’t have the necessary paperwork to register legally as a Go-Jek driver. Drivers flaunted their association with the app via branded attire and accessories, which quickly made the streets of Jakarta stream with Go-Jek’s signature shade of green.”_
 
-### ******Acquisitions and Investments:******
+### Acquisitions and Investments:
 
 Gojek is an active investor in and acquirer of other companies. They’ve invested in about 15 companies, many of which they’ve partnered with on different product/service offerings.
 
@@ -230,7 +235,7 @@ They’ve also acquired about 13 companies. Gojek has made most of its acquisiti
 
 _I broke out the section on their acquisitions and investments in a Google Doc [here](https://docs.google.com/document/d/1NNIThUCUkekh6TsY0t7Jz1KIdoZqD2b45RTeqvOE5jY/edit?usp=sharing&ref=ryanrodenbaugh.com)._
 
-### ******SuperApp******
+### SuperApp
 
 After my next two posts on Grab and WeChat, I am going to write a longer post on SuperApps (commonalities, differences, thoughts on how to build one), but for now, I’ll do a brief overview in the context of Gojek.
 
@@ -244,17 +249,17 @@ Besides being able to put “super” in front of your name (which is cool), the
 
 Each of the applications within a SuperApp also has the potential to make each other stronger. e.g., Because your GoPay is connected to your GoTix, you can buy tickets with 1-click.
 
-![](https://cdn.substack.com/image/fetch/w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fbucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com%2Fpublic%2Fimages%2F2278a58b-e2ce-4005-b614-795ff1c44d31_320x133.png)
+![](/assets/posts/emw-gojek-deep-dive/afa4aa460c.jpg)
 
 Gojek is very heavy-handed on calling themselves a super app. Type superapp.is into your URL search bar and it will take you to a Gojek engineering recruiting website.
 
-### ****Facebook (WhatsApp) + Gojek****
+### Facebook (WhatsApp) + Gojek
 
 So why did Facebook (and PayPal) invest in Gojek?
 
 On the Facebook side, this is a chance to further integrate within the Indonesian economy. WhatsApp already has 60M users in Indonesia (~25% of total population) and 75% of the country’s mobile phone messaging app users. Per [eMarketer](https://www.emarketer.com/content/daily-forecast-whatsapp-dominates-mobile-messaging-in-indonesia?ref=ryanrodenbaugh.com):
 
-![](https://cdn.substack.com/image/fetch/w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fbucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com%2Fpublic%2Fimages%2Fb25f3b14-d777-4dd5-ac6f-7eb225fd0bfd_1004x656.png)
+![](/assets/posts/emw-gojek-deep-dive/d9f9851dea.png)
 
 In April, Reuters [reported](https://www.reuters.com/article/us-facebook-indonesia/facebook-three-indonesian-firms-in-early-talks-for-mobile-payment-approval-sources-idUSKBN2220UF?ref=ryanrodenbaugh.com) that Facebook was preparing to apply for regulatory approval in Indonesia in order to launch a mobile payment service in the country in partnership with a local FinTech firm. At the time, Reuters reported that FB was looking to partner with Gojek, OVO, or LinkAja. I saw one article [say](https://techcrunch.com/2020/06/02/facebook-and-paypal-invest-in-southeast-asian-ride-hailing-giant-gojek/?ref=ryanrodenbaugh.com) that “For Gojek, they will be able to embed Facebook’s digital wallet offering (like WhatsApp Pay) on their platform of lifestyle services across shopping, transport etc.”, but I can’t think of any reason why Gojek would want to invite WhatsApp pay to compete with them in their own app.
 
@@ -266,7 +271,7 @@ As mentioned earlier, Gojek rolled out GoChat in April 2019. It’s possible tha
 
 Time will tell…
 
-## ******Exit:******
+## Exit:
 
 Given how much money Gojek has raised, it seems like the most likely path they have to an exit is an IPO. They have spoken openly about considering an IPO once their user base hits 50% Indonesia / 50% rest of the world, which given earlier comments, they predict could happen around 2024.
 
@@ -276,4 +281,5 @@ Prior to the Facebook investment, there were talks that Softbank (a Grab investo
 
 With new leadership at Gojek, there could be an opportunity for an acquisition/merger with Grab, especially given that Grab has picked up more market share in other SEA countries than Gojek has. This would give both companies an opportunity to stop burning cash and really dominate Southeast Asia.
 
-## DM on X or Faracster if you would like to discuss any of these ideas (@ryanrodenbaugh)
+DM on X or Farcaster if you would like to discuss any of these ideas (@ryanrodenbaugh)
+{: .note}

@@ -5,8 +5,9 @@ category: east-meets-west
 ---
 
 _This post originally appeared on Substack as a part of my newsletter, [East Meets West](https://eastmeetswest.substack.com/?ref=ryanrodenbaugh.com)_
+{: .note}
 
-![](https://ryanrodenbaugh.com/content/images/2020/10/Frame-8.png)
+<!-- missing image: https://ryanrodenbaugh.com/content/images/2020/10/Frame-8.png -->
 
 Follow me on Twitter: @ryanrodenbaugh
 
@@ -18,7 +19,7 @@ From a 5% stake in Tesla to a 40% share of Epic Games, Tencent knows how to inve
 
 As Niko Partners points out in a [report](https://nikopartners.com/tencent-games-strategy/?ref=ryanrodenbaugh.com), in just gaming, Tencent has 30+ investments in basically all the major game developers.
 
-![](https://cdn.substack.com/image/fetch/w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fbucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com%2Fpublic%2Fimages%2F50506832-97c0-45ff-8bb3-91c90f1f33ab_936x528.png)
+![](/assets/posts/tencent-music-and-the-future-of-spotify/e02b3f6eb5.jpg)
 
 Today we’re talking about _Tencent Music Entertainment Group_, its relation to Spotify, and what the future of Spotify might look like.
 
@@ -28,7 +29,7 @@ _Throughout the article, I refer to Tencent Music Entertainment Group as “Tenc
 
 Around the launch of the iTunes Music Store in 2003, Tencent’s QQ messenger (somewhat of a precursor to WeChat, covered briefly in an [earlier issue](https://eastmeetswest.substack.com/p/wechat-a-not-so-brief-history?ref=ryanrodenbaugh.com)) launched music services.
 
-![](https://cdn.substack.com/image/fetch/w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fbucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com%2Fpublic%2Fimages%2Fc193f248-95e9-4e5f-8a98-2dd95bd00e63_1276x868.png)
+![](/assets/posts/tencent-music-and-the-future-of-spotify/9bc24b2332.jpg)
 
 In 2005 music services were spun out into a standalone product, “QQ Music”.
 
@@ -38,7 +39,7 @@ In the decade between 2003 and 2013, China’s music industry was characterized 
 
 In 2014 Tencent began inking partnerships with record labels, specifically Warner Music and Sony, earning the right to manage the online distribution of music in China for two of the world’s largest music companies. However, after a decade of Chinese music lovers becoming accustomed to free music, it was tough to get them to pay. In 2014, QQ Music only [had](https://www.ft.com/content/60255bc6-e4c0-11e3-894f-00144feabdc0?ref=ryanrodenbaugh.com#axzz3IwI60Env) 2.8M subscribers paying RMB 10 ($1.60) per month for ad-free streaming.
 
-![](https://cdn.substack.com/image/fetch/w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fbucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com%2Fpublic%2Fimages%2F79ea5fd3-342f-4a57-a366-c6722616105f_1236x658.png)
+![](/assets/posts/tencent-music-and-the-future-of-spotify/ca3942c7e9.jpg)
 
 From the perspective of the entertainment companies, this was still a great first step at opening up content monetization in China. One of the unique things about the deals with Tencent is that while it gave Tencent exclusive distribution rights, Tencent also agreed to sublicense the rights to other streaming companies, often at a hefty markup.
 
@@ -94,7 +95,7 @@ To this day, Tencent Music continues to operate each of these applications separ
 -   Kugou has the broadest userbase and has more penetration in lower-tier cities.
 -   Kuwo has a particularly strong user base in Northern China, with a focus on “DJ mixes and children’s songs”.
 
-![](https://cdn.substack.com/image/fetch/w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fbucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com%2Fpublic%2Fimages%2F2f84c087-42f7-47ec-b8fc-ca2b598e6783_1034x536.png)
+![](/assets/posts/tencent-music-and-the-future-of-spotify/dbbc108c03.jpg)
 
 But even with record labels striking deals with companies like Tencent and the Chinese government’s 2015 ruling against piracy, there was still limited willingness by consumers to pay for music services.
 
@@ -102,7 +103,7 @@ I believe this opposition to paying for music in China is what ultimately leads 
 
 To recap, a brief history of Tencent Music between 2003 and 2017:
 
-![](https://cdn.substack.com/image/fetch/w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fbucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com%2Fpublic%2Fimages%2Fe239ab02-ff65-4fc7-8a7c-1e276324ecee_1164x964.png)
+![](/assets/posts/tencent-music-and-the-future-of-spotify/dac794795a.jpg)
 
 ## Spotify and Tencent
 
@@ -145,7 +146,7 @@ Spotify’s business is pretty straightforward, listen for free with advertiseme
 
 As shown briefly below, for 2019, Spotify made $6.7bn in revenue, of which 90% came from subscriptions and 10% from advertisements. As of December 31, 2019, Spotify had 271M monthly active users, of which 124 million were premium subscribers.
 
-![](https://cdn.substack.com/image/fetch/w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fbucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com%2Fpublic%2Fimages%2Fc5ea166a-07de-4d6c-85fd-45973d33019a_1294x294.png)
+![](/assets/posts/tencent-music-and-the-future-of-spotify/69a2b4c3a6.jpg)
 
 Tencent Music, on the other hand, looks much different. As of 2018, their premium music subscription ranged from only RMB 8-15 ($1.20-$2.25) per month. As a result, Tencent Music has about 1/12th as much subscription revenue as Spotify, even though TME has nearly 3.5x as many monthly active users as Spotify.
 
@@ -175,7 +176,7 @@ Tencent provides WeSing with user traffic and access to the WeChat social graph 
 
 > _Such linkage between WeSing and Weixin/WeChat or QQ has in turn also enriched Tencent’s content ecosystem by providing Weixin/WeChat or QQ users with convenient access to our content.”_
 
-![](https://cdn.substack.com/image/fetch/w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fbucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com%2Fpublic%2Fimages%2Fa3476779-d12f-4938-b519-d9bdf06ebd91_1162x692.png)
+![](/assets/posts/tencent-music-and-the-future-of-spotify/3177b3992a.jpg)
 
 WeSing has a number of functions all built around, well… singing.
 
@@ -189,7 +190,7 @@ Music streaming and live streaming feed very naturally off of each other. As an 
 
 If you were watching a stream of your favorite musician, you’d be able to make a song request by sending them a virtual gift (that you paid for). Similarly, users are able to chat beneath a live stream and receive message priority based on how much they tip via virtual gifts (similar concept to [Twitch Bits](https://www.twitch.tv/bits?ref=ryanrodenbaugh.com)).
 
-![](https://cdn.substack.com/image/fetch/w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fbucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com%2Fpublic%2Fimages%2F1ea9da6e-25b7-4df5-9857-66ce1f2a4d2f_1156x691.png)
+![](/assets/posts/tencent-music-and-the-future-of-spotify/685618e950.jpg)
 
 This relatively easy way to engage with and monetize fans seems it would be especially useful for up and coming artists that have smaller, but loyal fanbases.
 
@@ -202,6 +203,8 @@ I wrote briefly about tipping within China in [WeChat Part 2](https://eastmeetsw
 It’s actually unclear to me how Apple handles tipping and gifts within Tencent Music apps, but presumably, there is some kind of special agreement there, as well.
 
 _P.S., For more info around live streaming and the tipping dynamic in China, check out the documentary, [People’s Republic of Desire](https://www.amazon.com/gp/video/detail/B07KY7YFNJ/ref=atv_dp_share_cu_r?ref=ryanrodenbaugh.com). It’s free on Amazon Prime Video. This documentary is a much darker view of the dynamic than I outlined above._
+
+## Spotify Social
 
 In the West, there is a generally under-tapped market by musicians and podcasters (broadly, “creators”) to monetize their audiences.
 
@@ -228,13 +231,13 @@ I imagine the experience would be comparable to Substack. Below is a screenshot 
 
 As a non-paying subscriber, I can see that between September 18 and October 2, five issues were published, though 4 of them are locked behind a paywall, whereas 1 is free.
 
-![](https://cdn.substack.com/image/fetch/w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fbucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com%2Fpublic%2Fimages%2F73c902fc-81f4-4953-b4a8-bc2f682fa81a_1004x1112.png)
+![](/assets/posts/tencent-music-and-the-future-of-spotify/c9c9a2c5ae.jpg)
 
 One content creator success story I’ve enjoyed watching during COVID has been the comedian, [Andrew Schulz](https://twitter.com/RyanRodenbaugh/status/1313472181108568064?s=20&ref=ryanrodenbaugh.com). He’s been doing standup for years, co-hosts a few podcasts, and has a YouTube channel. He’s had a Patreon account since September 2018 and during COVID, his Patreon became the #3 highest-earning, making over $1mm/year.
 
 Below is a screenshot from Andrew Schulz’s podcast feed on Spotify. He offers free content on Spotify and paywalled content on Patreon at the moment.
 
-![](https://cdn.substack.com/image/fetch/w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fbucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com%2Fpublic%2Fimages%2F679c8a5a-99ee-44e2-b425-86d9e2f3db20_642x1062.png)
+![](/assets/posts/tencent-music-and-the-future-of-spotify/302a726194.jpg)
 
 In a future where Spotify begins offering a paid feed natively, anyone would be able to see that paywalled content exists (like in the Substack example), but not be able to listen without a subscription (perhaps only a 10-minute preview).
 
@@ -280,9 +283,10 @@ As I was writing this post, Instagram shared that it would begin helping its con
 
 > The badges and list make it easier for creators to quickly see which fans are supporting their efforts, and give them a shout-out, if desired.”
 
-![](https://cdn.substack.com/image/fetch/w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fbucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com%2Fpublic%2Fimages%2F9a47e7e9-71cd-477f-86c0-092f86be177b_594x1032.png)
+![](/assets/posts/tencent-music-and-the-future-of-spotify/553faf83b2.jpg)
 
 (Photo: From TechCrunch)
+{: .caption}
 
 This is another path Spotify could consider, where music and e.g., ‘karaoke’ influencers could leverage Spotify’s music distribution rights to make a brand for themselves on the Spotify platform. This, however, feels like much more of a stretch as this turns Spotify into more of a user-generated content app.
 
@@ -294,7 +298,7 @@ As told by their revenues, Spotify is a subscription music service and Tencent M
 
 Spotify seems to be taking some steps in this direction, but not with the experiences actually living on their platform. In September 2020, Spotify announced a “virtual events” listing service but, ticketing is happening through a third-party platform (Songkick) and the streams are taking place on other platforms (Twitch, YouTube, etc.). In some ways, this is just the digital equivalent of Spotify’s previous “Concerts” feature where you could search for local concerts in your area and then purchase tickets through Ticketmaster, etc.
 
-![](https://cdn.substack.com/image/fetch/w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fbucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com%2Fpublic%2Fimages%2Fa6894a59-4be9-4780-9494-c46c9445e5bc_778x788.png)
+![](/assets/posts/tencent-music-and-the-future-of-spotify/d9e59ba6df.jpg)
 
 Since its earliest days, Spotify has throttled the intersection of music and social. They were one of the first companies to build on [Facebook Connect](https://genius.com/Sean-parker-sean-parker-s-email-to-spotifys-daniel-ek-annotated?ref=ryanrodenbaugh.com) and had a number of social features over the years that they’ve mostly [killed off](https://musically.com/2017/02/28/spotify-is-removing-its-inbox-and-messaging-feature/?ref=ryanrodenbaugh.com). Still, with collaborative playlists and Spotify’s viral end-of-year recaps, they are one of the most socially-conscious Western content companies.
 
@@ -304,4 +308,5 @@ Thanks for reading! 💜
 
 If you enjoy this post or any other posts, please consider sharing, commenting, or just giving the post a “<3” on Substack
 
-## DM on X or Faracster if you would like to discuss any of these ideas (@ryanrodenbaugh)
+DM on X or Farcaster if you would like to discuss any of these ideas (@ryanrodenbaugh)
+{: .note}

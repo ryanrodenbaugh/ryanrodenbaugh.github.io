@@ -5,9 +5,9 @@ category: east-meets-west
 ---
 
 _This post originally appeared on Substack as a part of my newsletter,_ [_East Meets West_](https://eastmeetswest.substack.com/?ref=ryanrodenbaugh.com)_._
+{: .note}
 
-
-**Introduction:**
+### Introduction
 
 > If you could only use 1 application on your phone for the next month, which would you choose? iMessage? Amazon? Safari?
 
@@ -16,11 +16,12 @@ WeChat (Wēixìn/微信), developed by the Chinese internet giant, Tencent, is a
 WeChat is one of the most used applications in the world. WeChat [has](https://www.zdnet.com/article/daily-active-user-of-messaging-app-wechat-exceeds-1-billion/?ref=ryanrodenbaugh.com) more than 1 billion daily active users, putting it into the highest tier of social apps. For a **social** app, WeChat’s active user count is only surpassed by Facebook.com, WhatsApp, Facebook messenger, and YouTube.
 
 ![A picture containing blue, sitting, snow, table
-Description automatically generated](https://cdn.substack.com/image/fetch/w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fbucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com%2Fpublic%2Fimages%2F62791b31-5482-422d-a29e-2e14844a9b93_465x356.png)
+Description automatically generated](/assets/posts/wechat-a-not-so-brief-history/bac1d73d49.jpg)
 
 _(If you’ve ever opened the WeChat app, you’ve seen this image)_
+{: .caption}
 
-**History**
+### History
 
 _\*Note… I use Weixin as WeChat throughout this post, but it’s worth noting there is some difference. For example, if you are using WeChat outside of China and don’t have a Chinese bank account, a lot of features are not available to you._
 
@@ -39,9 +40,10 @@ After moving over to Tencent in 2005, Allen was made the head of Tencent’s Gua
 But by 2010, Allen was [beginning](https://books.google.com/books?id=f9qKCgAAQBAJ&pg=PA93&lpg=PA93&dq=/+zhang+email+to+pony+ma&source=bl&ots=VLgrW9A6aI&sig=ACfU3U1LxTD0JecqxiOVGEZLx8EVLmGHZw&hl=en&sa=X&ved=2ahUKEwiQ5diPytTpAhXJsJ4KHdwBBsoQ6AEwA3oECAoQAQ#v=onepage&q=allen%20zhang%20email%20to%20pony%20ma&f=false) to get bored at Tencent.
 
 ![A picture containing person, indoor, man, holding
-Description automatically generated](https://cdn.substack.com/image/fetch/w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fbucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com%2Fpublic%2Fimages%2F5ce00b26-c7c9-4e97-bc26-a85f43d89da4_510x287.jpeg)
+Description automatically generated](/assets/posts/wechat-a-not-so-brief-history/3b9a34e97e.jpg)
 
 ([Source](https://www.thepaper.cn/newsDetail_forward_1610507?ref=ryanrodenbaugh.com))
+{: .caption}
 
 Then, on October 19, 2010, Kik Messenger was released on Android, iPhone, and Blackberry. Within 15 days, the app had been downloaded over 1 million times by users across the world. The value proposition of Kik was pretty simple: free text messaging. It’s hard to remember, but there was a time when you had to pay for text messages. Kik also had features that were very new at the time, including tracking when a message was sent, delivered, read, and when someone was typing, turning texting into real-time conversations.
 
@@ -82,7 +84,7 @@ Between the summer and October of 2011, WeChat reached about 30 million users, w
 **WeChat 3.0** debuted in October of 2011 including “shake” and “drift bottle” features. Shake became a hugely popular feature whereby shaking your phone would match you with another WeChat user who was also shaking their phone at the same time. (This feature still exists. I just tried it out and matched with a woman 383 miles away.)
 
 ![A close up of a logo
-Description automatically generated](https://cdn.substack.com/image/fetch/w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fbucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com%2Fpublic%2Fimages%2F95c31b57-4b44-493b-875a-f8c15f9963d4_439x950.png)
+Description automatically generated](/assets/posts/wechat-a-not-so-brief-history/f955dd28eb.jpg)
 
 Per [QZ](https://qz.com/1613489/how-wechat-put-the-internet-in-chinas-hands/?ref=ryanrodenbaugh.com),
 
@@ -93,7 +95,7 @@ I read an article that described Allen Zhang as a sort of poetically lonely pers
 By the end of 2011 and with [more than](https://technode.com/2018/08/22/talkbox-the-secret-history-of-wechat/?ref=ryanrodenbaugh.com) 50,000,000 users, WeChat launched **Version 3.5**, which included a critical piece of WeChat infrastructure, the QR code (which I learned stands for “Quick Response Code”). In this launch, WeChat gave each account a unique QR code so that if you scan someone’s code, you could easily add them as your friend. Businesses could also register QR codes in which users could scan to view businesses’ catalogs and interact with their businesses in other ways.
 
 ![A screenshot of a computer
-Description automatically generated](https://cdn.substack.com/image/fetch/w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fbucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com%2Fpublic%2Fimages%2Fb8d3a5c5-e309-4a92-b092-03bbfe6ec130_554x422.png)
+Description automatically generated](/assets/posts/wechat-a-not-so-brief-history/705c9fcc55.jpg)
 
 Three months later on March 29, 2012, 14 months -- or 433 days --  after V1.0 launch, WeChat [crossed](http://tech.163.com/14/0228/14/9M67OQ9100094ODU.html?ref=ryanrodenbaugh.com) 100,000,000 users. For comparison, of what it took [other](https://www.fool.com/investing/2019/01/20/the-social-media-platforms-that-hit-100-million-us.aspx?ref=ryanrodenbaugh.com) top social apps to reach 100M users:
 
@@ -115,7 +117,7 @@ There also isn’t a unique link for Moments (i.e. [https://twitter.com/RyanRode
 
 Here are some of my Moments and what they look like in the latest version of WeChat:
 
-![](https://cdn.substack.com/image/fetch/w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fbucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com%2Fpublic%2Fimages%2Fcd1e6ecf-d051-4ca6-9485-ded6a4c1c3c9_1464x1246.png)
+![](/assets/posts/wechat-a-not-so-brief-history/6258c5742d.jpg)
 
 The one on the left shows you what the “likes” look like, whereas the one on the right gives a better look at the comment functionality. In the photo on the right, the person who commented “LMAO” is not friends with any of my other WeChat friends so no one besides me can see her comments or the fact that she liked my photo. In the photo on the left, the woman who commented “wow” shares a bunch of mutual friends with me so all of those mutual friends can see her comment (how nice of her!!).
 
@@ -160,16 +162,17 @@ Back in the Spring of 2013, Tencent made a $15 million-dollar investment in the 
 A few days after their second investment in Didi in January of 2014, WeChat and Didi announced a partnership where on the WeChat Pay page, you could directly “order a taxi” using Didi’s service. As a promotion, users who paid with WeChat Pay had a 10 Yuan (~$1-2) subsidy applied to their rides. For WeChat, this gave users a great reason to set up their WeChat Pay given that Didi had a ~60% market share in Chinese ride-hailing at the time. For Didi, this gave them more direct access to WeChat’s hundreds of millions of monthly active [users](https://www.techinasia.com/china-hail-taxi-pay-driver-wechat?ref=ryanrodenbaugh.com). The promotion was a big win, with some large cities like Wuhan (a population of ~11 million) seeing [60%](https://www.36kr.com/p/1641825402881?ref=ryanrodenbaugh.com) of DiDi users switch over to WeChat Pay.
 
 ![A screenshot of a cell phone
-Description automatically generated](https://cdn.substack.com/image/fetch/w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fbucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com%2Fpublic%2Fimages%2F4e0e498b-a614-44a4-b926-5611fd6f9cc6_720x639.png)
+Description automatically generated](/assets/posts/wechat-a-not-so-brief-history/cf8f28de0a.jpg)
 
 During the Chinese New Year (late January) it is a tradition for family members to give each other 红包 🧧 (Hong Bao, Red Envelopes) with a little bit of money inside.
 
 During the 2014 CNY celebration, WeChat enabled users to send hóngbāo to their WeChat friends. You could (and still can) either send an envelope directly to a friend or to a group of people where they can split up the monies. The best part for WeChat? To send or receive the money, you needed to be signed up with WeChat Pay.
 
 ![A screenshot of a cell phone
-Description automatically generated](https://cdn.substack.com/image/fetch/w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fbucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com%2Fpublic%2Fimages%2F114e3b1e-5c61-4024-8af8-fe95e53c6cb1_392x350.png)
+Description automatically generated](/assets/posts/wechat-a-not-so-brief-history/053d509abb.png)
 
 [(Source)](https://www.techinasia.com/wechat-viral-hit-china-users-gift-chinese-year-cash-buddies?ref=ryanrodenbaugh.com)
+{: .caption}
 
 During the 2014 celebration, it led to hundreds of millions of red envelopes being sent and more importantly, brought the number of WeChat Pay users [from 30 million to 100 million](https://www.reuters.com/article/us-tencent-chinesenewyear/chinas-tencent-celebrates-year-of-horse-with-mobile-gifts-idUSBREA0S0L120140129?ref=ryanrodenbaugh.com). Funny enough, WeChat Pay’s main competitor, Alipay (by Alibaba) launched a similar feature two years earlier, but it never took off the way WeChat’s feature did. Alibaba founder Jack Ma [called it](https://www.fastcompany.com/3065255/china-wechat-tencent-red-envelopes-and-social-money?ref=ryanrodenbaugh.com) a “Pearl Harbor moment” for his company.
 
@@ -179,9 +182,10 @@ Red envelopes also had a cultural subtlety that made them very attractive. Chine
 
 During the 2015 Lunar New Year, ~1 billion red envelopes were sent, and by the 2016 Lunar New Year, WeChat logged ~8 billion Red Envelopes sent.
 
-![Chart from TheAtlas.com](https://cdn.substack.com/image/fetch/w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fbucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com%2Fpublic%2Fimages%2F0bbdf52d-3d92-45b2-a2d5-60d7d57dd7c8_640x360.png)
+![Chart from TheAtlas.com](/assets/posts/wechat-a-not-so-brief-history/0db0204309.png)
 
 Source: [QZ](https://qz.com/613384/over-8-billion-red-envelopes-were-sent-over-wechat-during-chinese-new-year/?ref=ryanrodenbaugh.com)
+{: .caption}
 
 Like how Tencent had a popular messaging app (QQ) before WeChat, they also had a payments app (“TenPay”) before WeChat Pay. TenPay was always smaller than Alipay, but with the penetration of WeChat’s users and promotions via WeChat Pay, WeChat Pay was able to compete against Alipay in a way that “TenPay” was not. (FWIW, TenPay still exists and sometimes analysts will use TenPay interchangeably with “WeChat Pay” since I think it is technically the same infrastructure/digital banking license)
 
@@ -206,7 +210,7 @@ WeChat also continued to push their monetization by allowing ads to show in the 
 Around 2015, WeChat implemented what I found to be one of their coolest features and it is a testament to what you can do when you have deeply integrated payments. Public accounts were able to add a “tipping” feature or put a paywall in front of their content. Online tipping is a huge industry in China with lots of streamers and content creators monetizing their content this way. With two clicks, you can tip content creators on WeChat. Easy as that. By 2017, [about](https://books.google.com/books?id=jONiDwAAQBAJ&pg=PA70&lpg=PA70&dq=tipping+creators+on+wechat+2016&source=bl&ots=0mEp4FY26H&sig=ACfU3U0Ie2Oit6-S9iV6-GVQKGBQVHe2Lw&hl=en&sa=X&ved=2ahUKEwjdjJOrz9zpAhXYJjQIHfCDA3QQ6AEwCHoECAoQAQ#v=onepage&q=tipping%20creators%20on%20wechat%202016&f=false) 11% of WeChat users (that’s a lot of people!) had used the function. Tencent would eventually run into problems with Apple’s transaction policies for iOS users, but more on this later.
 
 ![A screenshot of a cell phone
-Description automatically generated](https://cdn.substack.com/image/fetch/w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fbucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com%2Fpublic%2Fimages%2F05a3ea25-57c5-4070-97a2-f84954bfeea8_498x375.png)
+Description automatically generated](/assets/posts/wechat-a-not-so-brief-history/84364cf471.jpg)
 
 In April of 2016, at a time when Slack was valued at about $3.6 billion, WeChat launched WeChat Enterprise (later renamed WeChat Work). At first, the offering included all of WeChat’s core features (chat, voice messaging, send location, etc.) with the addition of work-related features such as requesting time off.
 
@@ -244,7 +248,7 @@ One of the reasons Baidu (“Google of China”) has dreaded WeChat and mini-pro
 
 WeChat Launched 6.0 in late 2014 and then took about 4 years before launching 7.0 in [January](https://blog.wechat.com/2019/01/18/whats-new-in-wechat-7-0-the-biggest-upgrade-in-four-years/?ref=ryanrodenbaugh.com) of 2019. In that intervening period, WeChat continued to grow at an incredible rate across it’s messaging features, payment features, mini-programs, etc. but they did not add many _new features_ during that time. There were few updates to Version 7.0, which speaks to more of Allen’s product principles of keeping things simple and not changing too fast on users.
 
-## ****Conclusion (to Part 1)****
+## Conclusion (to Part 1)
 
 I remember reading the book “[House of Lies](https://www.goodreads.com/book/show/885937.House_Of_Lies?ref=ryanrodenbaugh.com)” about management consulting where a non-McKinsey consultant is feeling envious of McKinsey and is trying to get McKinsey out of his mind. As he goes through his day, he realizes everything he interacts with has some connection to McKinsey. He goes to brush his teeth, but the Colgate CEO is ex-McKinsey, he puts on his shoes and the shoemaker CEO is ex-McKinsey, and so on.
 
@@ -260,7 +264,7 @@ You get the point.
 
 The evolution of WeChat can be seen as “Social App” —> Platform —> Operating system
 
-Though WeChat did not invent the idea of a ‘Super App’ (more on that in a later post), they are the first incarnation of the concept. My prior two posts on [Gojek](https://ryanrodenbaugh.com/gojek/) and [Grab](https://ryanrodenbaugh.com/grab/) are examples of companies who are trying to brand themselves as and become full-blown Super Apps, inspired by what WeChat has done.
+Though WeChat did not invent the idea of a ‘Super App’ (more on that in a later post), they are the first incarnation of the concept. My prior two posts on [Gojek](/east-meets-west/EMW-Gojek-Deep-Dive.html) and [Grab](/east-meets-west/EMW-What-is-Grab.html) are examples of companies who are trying to brand themselves as and become full-blown Super Apps, inspired by what WeChat has done.
 
 That said, there are a lot of subtleties to WeChat that made it especially poised to be the world’s first and biggest Super App. More on that in the next post 😉
 
@@ -268,4 +272,5 @@ That said, there are a lot of subtleties to WeChat that made it especially poise
 
 This post was getting very long, so I broke it into two parts. This post (part one) covers the history of WeChat, chronologically going through its founding story and product evolution. Part two will cover some of the themes of WeChat.
 
-## DM on X or Faracster if you would like to discuss any of these ideas (@ryanrodenbaugh)
+DM on X or Farcaster if you would like to discuss any of these ideas (@ryanrodenbaugh)
+{: .note}

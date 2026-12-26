@@ -6,8 +6,9 @@ date: 2020-08-19
 ---
 
 _This post originally appeared on the [Renaissance Collective blog](https://www.renaissancecollective.co/renco-blog/writing-in-pursuit-of-clarity?ref=ryanrodenbaugh.com), a wonderful community that I am a part of. This post was co-authored with [Kali Borkoski](https://www.linkedin.com/in/kali-borkoski-998082171/?ref=ryanrodenbaugh.com)._
+{: .note}
 
-****The skill of writing _is_ the skill of creating clarity.****
+**The skill of writing _is_ the skill of creating clarity.**
 
 In this post, we’re going to explore the benefits of writing, first to produce clarity for yourself, and then to share that clarity with others.
 
@@ -15,7 +16,7 @@ As humans, we shape our ideas through language. Yes, some people are more visual
 
 Consider Abraham Lincoln’s diary entries: In the privacy of his own writing, Lincoln grappled with why the Civil War had gone on longer than anyone expected. It was only through this meditative process that he was able to determine that abolishing slavery was the solution for ending the war.
 
-While most of us don't contend with the urgency of war-time presidency, we've all encountered moments where we needed to be clear in relating our convictions. But, exposing the contents of your mind through writing—even just for yourself—can be cringe-worthy. Typically, the first draft of anything heartier than a Slack message will sound like stale biscuits. And that’s why writing is painful: it doesn’t lie about the coherence of your thoughts. The great benefit of writing for yourself is that you are safe to continually explore your incoherence until it yields something valuable. ****Lincoln’s diaries don't read like his public speeches, but they did provide the foundation.****
+While most of us don't contend with the urgency of war-time presidency, we've all encountered moments where we needed to be clear in relating our convictions. But, exposing the contents of your mind through writing—even just for yourself—can be cringe-worthy. Typically, the first draft of anything heartier than a Slack message will sound like stale biscuits. And that’s why writing is painful: it doesn’t lie about the coherence of your thoughts. The great benefit of writing for yourself is that you are safe to continually explore your incoherence until it yields something valuable. **Lincoln’s diaries don't read like his public speeches, but they did provide the foundation.**
 
 Once you’ve achieved some semblance of clarity for yourself, you can use your writing to connect with others—your audience.
 
@@ -39,4 +40,5 @@ If you’re interested in our group of co-authors and co-creators (or you know s
 
 _Thanks to_ [_Alizeh Iqbal_](https://twitter.com/jokesonalizeh?ref=ryanrodenbaugh.com)_,_ [_JLai_](https://twitter.com/jonwlai?ref=ryanrodenbaugh.com)_,_ [_Jen Yip_](https://twitter.com/nifferkin?ref=ryanrodenbaugh.com)_,_ [_Nadia Eldeib_](https://twitter.com/nseldeib?ref=ryanrodenbaugh.com)_,_ [_Andrew Woo_](https://twitter.com/androowoo?ref=ryanrodenbaugh.com)_, and_ [_Leon Lin_](https://twitter.com/Leonlinsx?ref=ryanrodenbaugh.com) _for their contributions to this piece._
 
-## DM on X or Faracster if you would like to discuss any of these ideas (@ryanrodenbaugh)
+DM on X or Farcaster if you would like to discuss any of these ideas (@ryanrodenbaugh)
+{: .note}

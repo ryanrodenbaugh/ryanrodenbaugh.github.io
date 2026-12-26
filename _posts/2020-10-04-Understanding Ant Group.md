@@ -20,13 +20,13 @@ As [Bloomberg](https://www.bloomberg.com/news/articles/2020-09-23/ant-plans-17-5
 
 Ant Group’s founder and majority shareholder is Alibaba co-founder, Jack Ma, the Chinese founder most known to a Western audience.
 
-![](https://cdn.substack.com/image/fetch/w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fbucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com%2Fpublic%2Fimages%2Fb5089993-3f87-4f1d-8378-d0c8a467beec_1198x315.png)
+![](/assets/posts/understanding-ant-group/90a561fabc.jpg)
 
 The story of Alibaba is a crazy one, well-covered in a book I enjoyed a few years ago called, [Alibaba: The House that Jack Ma Built](https://www.goodreads.com/book/show/25817524-alibaba?ref=ryanrodenbaugh.com).
 
 There are several details covered in the book, specific to Alibaba’s funding history that give some additional context to the Ant Group / Ant Financial story.
 
-### ****From Alibaba to Ant Group****
+### From Alibaba to Ant Group
 
 A brief backstory on Alibaba and its funding history that sets up the Ant Group story:
 
@@ -40,7 +40,7 @@ A brief backstory on Alibaba and its funding history that sets up the Ant Group 
 
 > Around the time of Alibaba’s 2014 IPO, Son was asked what it was that prompted him to bet on Jack back in 2000: “It was the look in his eye, it was an ‘animal smell.’ . . . It was the same when we invested in Yahoo . . . when they were still only five to six people. **I invested based on my sense of smell.”**
 
-![Why Masayoshi Son Invested $20 Million in a Young Jack Ma - YouTube](https://cdn.substack.com/image/fetch/w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fbucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com%2Fpublic%2Fimages%2F693796c5-f461-4701-acd0-907405b0cb28_480x360.jpeg)
+![Why Masayoshi Son Invested $20 Million in a Young Jack Ma - YouTube](/assets/posts/understanding-ant-group/ad54c7d4cb.jpg)
 
 (Masa’s sense of smell yielded Softbank about $200,000,000,000 on the Alibaba investment)
 
@@ -61,7 +61,7 @@ Localism, FTW!
 
 Given all of Alibaba’s fundraising, particularly it’s **early** stock sale to Goldman Sachs, the share structure of Alibaba, at the time of its IPO [was](https://www1.hkexnews.hk/listedco/listconews/sehk/2007/1023/ltn20071023003.htm?ref=ryanrodenbaugh.com):
 
-![](https://cdn.substack.com/image/fetch/w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fbucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com%2Fpublic%2Fimages%2F181f6366-7429-4d6c-bc62-84f7a5881930_1466x614.png)
+![](/assets/posts/understanding-ant-group/90911d7fda.jpg)
 
 Jack Ma owned a much smaller % of his company than many of his peers in the Chinese tech industry. It’s hard to find the exact number, but of that 31.7% owned by management and employees, Jack Ma seems to have owned about 8% total of Alibaba.
 
@@ -88,7 +88,7 @@ And while Alibaba is Ant’s largest customer, the % of revenues have been comin
 
 This controversy over foreign ownership makes me think of the current [TikTok/US Government](https://twitter.com/RyanRodenbaugh/status/1307911007063269377?s=20&ref=ryanrodenbaugh.com) kerfuffle. But instead of China not wanting foreign ownership of its payment companies (AliPay), it’s the US that does not want Chinese ownership of TikTok.
 
-******Alipay —> Ant Financial —> Ant Group******
+**Alipay —> Ant Financial —> Ant Group**
 
 Ant Group is a tech-enabled financial services company. It offers a wide range of financial services along with Super App functionality built around China’s top payments platform.
 
@@ -96,7 +96,7 @@ Ant Group describes its business as the “Alipay Platform” which encompasses 
 
 The Ant Group S1 breaks its business out relatively straightforward. Payments at the center of everything, surrounded by core “digital finance” offerings including investment tech, credit tech, and insurance tech. Surrounding that inner circle includes all the other apps (mobility, municipal, local, and other) that give Alipay its Super App functionality.
 
-![](https://cdn.substack.com/image/fetch/w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fbucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com%2Fpublic%2Fimages%2Fb02489e9-ad2a-47b0-9921-c871caf03a4e_1690x898.png)
+![](/assets/posts/understanding-ant-group/3ed9df9da5.jpg)
 
 As the company went from being a single product company, Alipay (2003) —> Ant Financial (2014) —> Ant Group (2020), its products and types of offerings grew as well.
 
@@ -112,11 +112,11 @@ Over time, they added other functionality including the ability to pay not just 
 
 Beyond that, it is the “digital daily life services” ecosystem built around Alipay payments that gives Alipay its Super App characteristics.
 
-![Alipay, Ant Group's flagship superapp](https://cdn.substack.com/image/fetch/w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fbucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com%2Fpublic%2Fimages%2F809febcd-1410-45d5-a1b0-6bc8a922d60e_700x983.png)
+![Alipay, Ant Group's flagship superapp](/assets/posts/understanding-ant-group/572a7a4afc.png)
 
 Like other Super Apps we’ve studied in this newsletter, Alipay offers popular applications (ridesharing, home cleaning, pay bills) all within the Alipay home screen. I spoke to some friends in China to get an understanding of where one might use Alipay vs WeChat Pay. WeChat pay seems to be used in low transfer value situations (e.g., send a friend some money) and that its more common to use Super App functionality of WeChat, whereas Alipay is for bigger purchases and other financial focused transactions (wealth management paying bills, etc.).
 
-![](https://cdn.substack.com/image/fetch/w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fbucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com%2Fpublic%2Fimages%2F0bbf03f4-cf1a-40b5-82e4-967eb969a1ea_1174x1214.png)
+![](/assets/posts/understanding-ant-group/e6fa6c0ecc.jpg)
 
 Overall, Alipay’s Super App functionality seems to be useful.
 
@@ -124,7 +124,7 @@ They state in their S1 that between June 2019 and 2020 that over 60% of users ca
 
 One of the things I find most powerful about Super Apps we’ve studied is their ability to empower small business owners. Alipay is no exception. They’ve helped to digitize many merchants, giving them new tools to market, create loyalty programs, organize promotions, and interact with users. All built around the experience of payments.
 
-### ******Ant Group Today******
+### Ant Group Today
 
 Today, Ant Group generates 99% of its revenue through four business lines that corresponded to RMB 52 billion ($7.6 billion) in revenue for 2019.
 
@@ -133,13 +133,13 @@ Today, Ant Group generates 99% of its revenue through four business lines that c
 3.  Investment/Asset management (14.1% of revenue)
 4.  Insurance (7.4% of revenue)
 
-#### ****Payments****
+#### Payments
 
 QR code payments in China are synonymous with Alipay (and WeChat Pay). Ant Group maintains a duopoly in this market alongside Tencent’s WeChat. In the twelve months preceding June 30, 2020, the total transactions across the Alipay Platform totaled RMB118 Trillion ($17 Trillion, more than China’s 2019 GDP)
 
 In 2010, Alipay [launched](https://www.mobileworldlive.com/money/news-money/alipay-launches-mobile-wallet?ref=ryanrodenbaugh.com) an updated mobile app that would allow users to make in-person (“online to offline” as they call it) payments using QR codes. This was the catalyst that would transform China into the QR-code payment-enabled country that we read so much about today.
 
-![Get Alipay – Learn about Alipay](https://cdn.substack.com/image/fetch/w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fbucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com%2Fpublic%2Fimages%2Fafd5a6b9-4b29-4d15-9a9b-0c0d7a761dce_500x500.jpeg)
+![Get Alipay – Learn about Alipay](/assets/posts/understanding-ant-group/1cb9d80226.jpg)
 
 Ant Group also has the coveted position of being the promoted payment option on Alibaba’s massive online properties including Taobao, Tmall, and 1688.com.
 
@@ -153,7 +153,7 @@ Outside of China, the payments business is tougher for Ant Group. They “only�
 
 Looking at the rest of Ant’s products, payments were just the opening move. Payments became the way to attract consumers with no marketing spend and to build a giant ecosystem around the app, enabling the rest of the products to grow.
 
-#### ****Credit Tech****
+#### Credit Tech
 
 Working with over 100 bank and trust companies, Alipay’s credit offering has a credit balance of RMB1.7 trillion ($255 billion) across its SMB and consumer customers. This makes them the largest credit provider in China for consumers and SMBs. 98% of that credit is underwritten by their financial partners.
 
@@ -174,9 +174,9 @@ The Ant Group teams works closely with their banking partners to “utilize more
 
 An overview of how that process works:
 
-![](https://cdn.substack.com/image/fetch/w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fbucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com%2Fpublic%2Fimages%2Ffc540fd6-def3-4d39-815c-92c4dc87bea7_723x407.png)
+![](/assets/posts/understanding-ant-group/c0a30764a2.jpg)
 
-#### ****Investment Tech (Asset Management)****
+#### Investment Tech (Asset Management)
 
 Working with 170+ asset managers, Alipay has an investment AUM from customers of RMB4.1 trillion ($603 billion). This makes them the largest investment platform in China.
 
@@ -200,7 +200,7 @@ From the S1,
 
 > In investments, we operate the largest investment platform by AUM in China for consumers to shop for investment products, providing unparalleled reach to partner asset managers. This platform substantially lowers the cost of investment product distribution and ensures a superior user experience. Investment managers also value our AI capabilities on the platform, providing intelligent matching of investment products against investor’s risk tolerance, for it is critical to ensure product suitability and sustainable industry growth.
 
-#### ****Insurance Tech****
+#### Insurance Tech
 
 At this point, nothing to be surprised about, but working with ~90 insurance institutions, Alipay is the largest insurance platform in China as well with about RMB 52 billion ($7 billion) in premiums and contributions.
 
@@ -232,11 +232,11 @@ Build a product in-house (for investment: Yu’ebao w/ Tianhong, for insurance: 
 
 Pretty brilliant and repeatable playbook for other financial verticals. It also seems to stand in contrast to the western approach of starting off with partners and then building their own products to own the whole vertical stack.
 
-### ****Ant Abroad****
+### Ant Abroad
 
 [CB Insights](https://www.youtube.com/watch?v=zv7KcRh2QjY&ref=ryanrodenbaugh.com) points out that Ant has made many investments into international payment companies.
 
-![](https://cdn.substack.com/image/fetch/w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fbucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com%2Fpublic%2Fimages%2F93a41356-c506-4f7a-9760-442813e20dbd_1804x936.png)
+![](/assets/posts/understanding-ant-group/97ba290864.jpg)
 
 One could imagine the calculus that has made Chinese tech conglomerates (namely Tencent and Alibaba/Ant Group) so dominant as investors is a belief of localization > globalization.
 
@@ -244,14 +244,14 @@ The upbringing of companies like Tencent and Ant Group where the Chinese governm
 
 In that same CB insights presentation, they call out a quote from Alibaba co-founder, Joe Tsai on Ant Group’s broader vision to be a technology partner to many different financial platforms, offering global, interoperable infrastructure.
 
-![](https://cdn.substack.com/image/fetch/w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fbucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com%2Fpublic%2Fimages%2Fe5518535-878f-47a0-bbe2-9b928a6cda04_468x253.png)
+![](/assets/posts/understanding-ant-group/cc84250c9b.jpg)
 
-#### ****Random facts:****
+#### Random facts:
 
 1.  Alipay payment fraud loss rate was less than 0.0006 bps in the twelve months ended June 30, 2020, which was the lowest payment fraud loss rate among digital payments providers whose total payment volume exceeded US$500 billion in 2019, according to iResearch
 2.  Between December 31, 2019, and June 30, 2020, Alipay added 52 million monthly active users bringing their MAU total to 711 million.
 
-### ****Conclusion****
+### Conclusion
 
 The case for investing in Ant is strong. It’s a household name throughout China, is growing its higher-margin sectors (e.g., credit) very quickly, and has unique distribution throughout one of the world’s largest markets.
 
@@ -261,4 +261,5 @@ In the comments, please let me know what you think about this article and Ant Gr
 
 As always, thanks for reading!!!! 😁
 
-## DM on X or Faracster if you would like to discuss any of these ideas (@ryanrodenbaugh)
+DM on X or Farcaster if you would like to discuss any of these ideas (@ryanrodenbaugh)
+{: .note}

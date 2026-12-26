@@ -5,12 +5,13 @@ category: east-meets-west
 ---
 
 _This post originally appeared on Substack as a part of my newsletter, [East Meets West](https://eastmeetswest.substack.com/?ref=ryanrodenbaugh.com)._
+{: .note}
 
 Grab is a Singapore-headquartered Southeast Asian SuperApp. The company is best known for its ride-hailing services throughout Southeast Asia (SEA) but also offers dozens of other services including payments, delivery services, and a suite of financial products.
 
 The company was started in 2012 as a project at Harvard Business School. Grab is Southeast Asia’s most and the world’s [10th](https://www.cbinsights.com/research-unicorn-companies?ref=ryanrodenbaugh.com) most highly valued private technology company. Grab was Southeast Asia’s first “decacorn” company and has grown to be the biggest mobile technology company in the region. It is valued at ~$14 billion.
 
-## ****Team****
+## Team
 
 [Anthony Tan](https://www.linkedin.com/in/anthony-tan/?ref=ryanrodenbaugh.com) (Co-Founder/CEO):
 
@@ -34,7 +35,7 @@ Interestingly, because McKinsey sponsored her MBA, she had to return to McKinsey
 
 She returned to Grab full-time in 2015, assuming the role of COO. She is a noted introvert, a complement to Anthony’s extroverted personality.
 
-## ****Amount Raised and Investors/Board Members****
+## Amount Raised and Investors/Board Members
 
 Grab has raised $9.9 billion over many rounds of funding and from many investors.
 
@@ -47,7 +48,7 @@ Notable Grab Board Members Include:
 1.  [Andy Mills](https://www.linkedin.com/in/andy-mills-33750640/?ref=ryanrodenbaugh.com): Andy is the former CEO of Thomson Financial. He met Anthony Tan at a Christian Fellowship that Anthony attended when Andy was speaking. Andy is an active Christian and in Anthony’s [words](https://e27.co/first-venture-11-says-anthony-tan-traded-comics/?ref=ryanrodenbaugh.com) _“\[Andy\] is to some extent not only responsible for my spiritual growth but for the growth of GrabTaxi too”_
 2.  [Dara Khosrowshahi](https://www.linkedin.com/in/dara-khosrowshahi-70949862/?ref=ryanrodenbaugh.com): Dara is the CEO of Uber and joined Grab’s board after Uber took a 27.5% stake in Grab (_spoiler_!).
 
-## ****History****
+## History
 
 When Anthony Tan was at Harvard, he saw the success that Uber was beginning to have in the US and was thinking about how he could bring that to Malaysia. Sound familiar? Anthony and Nadiem, founder of Gojek (covered in the last issue) met while doing their MBAs at HBS.
 
@@ -95,15 +96,15 @@ In 2018, Grab [surpassed](https://www.bloomberg.com/news/articles/2018-07-10/gra
 
 By October of 2019, Grab was operating in 339 cities across 8 SEA [countries](https://www.ft.com/content/26268bfe-40a8-11e9-b896-fe36ec32aece?ref=ryanrodenbaugh.com). The Grab app had been [downloaded](https://assets.grab.com/wp-content/uploads/media/Grab-Corporate-Profile-Oct-2019.pdf?ref=ryanrodenbaugh.com) over 166 million times and had over 9 million drivers and merchants on the platform.
 
-## ****Product****
+## Product
 
 Similar to Gojek, when you open the Grab app, there are a lot of services fighting for your attention. To use the comparison to an operating system, if you look at the bottom dock of the Grab app, the features that sit there are activity history, payments, chat, and settings -- showing the focus they have on payments and the newer chat feature. Chat seems like an awkward feature to have in an app focused on services, but WeChat’s success in building a product in the opposite direction (chat first then paid services) seems to make other SuperApps feel the need to tack the feature on eventually.
 
-![](https://cdn.substack.com/image/fetch/w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fbucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com%2Fpublic%2Fimages%2F62766474-538f-4323-bc09-f7a6d3439b30_803x1600.png)
+![](/assets/posts/emw-what-is-grab/463ed4d33c.jpg)
 
 Grab has relied on partnerships and their third-party app platform to build out a lot of their services. They have many common services such as transportation (everything from cars to geographically unique options such as a ‘Thone Bane’ in Myanmar), good delivery, parcel delivery, and grocery delivery.
 
-![](https://cdn.substack.com/image/fetch/w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fbucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com%2Fpublic%2Fimages%2Fb1d9aaa2-8e6b-4c8c-ac49-c99abd82344f_1260x880.png)
+![](/assets/posts/emw-what-is-grab/b7778584af.jpg)
 
 Some more unique offerings they have:
 
@@ -125,7 +126,7 @@ Through GrabPay you can link your debit or credit card, top up your e-wallet wit
 In November of 2017, they made a big jump by rolling out GrabPay for third-party merchants. Similar to Chinese payment companies, GrabPay users became able to pay for in-person purchases with [QR codes](https://techcrunch.com/2017/11/01/grab-takes-a-big-step-into-digital-payments/?ref=ryanrodenbaugh.com).
 
 ![A screenshot of a cell phone
-Description automatically generated](https://cdn.substack.com/image/fetch/w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fbucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com%2Fpublic%2Fimages%2F59d1a5d8-bd92-473c-be26-fa3445b2c2e6_659x392.png)
+Description automatically generated](/assets/posts/emw-what-is-grab/f5a8295b85.jpg)
 
 One of the most important features Grab offers to its GrabPay users is an easy way to move money in and out of the financial system. In markets like Indonesia (where Grab is partnered with OVO to offer GrabPay), users can top up their accounts with cash via their driver for no fees! This option is cheaper than ATM/bank [transfers](https://www.pymnts.com/news/international/2017/grabpay-middle-economy-cnp-transactions/?ref=ryanrodenbaugh.com).
 
@@ -159,7 +160,7 @@ High-level, Grab has done international expansion better than Gojek. And it does
 
 For a granular look at Grab’s product offerings follow [this link](https://docs.google.com/document/d/1MxAUxf-lJnpHWs3HwjpUK13yM825HFXQzW9RabtgaLs/edit?ref=ryanrodenbaugh.com) to my additional write-up on the topic.
 
-## ****Competitors****
+## Competitors
 
 Per App Annie’s data [reported](https://www.ft.com/content/04e0523c-2256-11ea-b8a1-584213ee7b2bmi?ref=ryanrodenbaugh.com) in the Financial Times, Gojek is beating Grab in Gojek’s home market of Indonesia (which makes sense since Gojek has focused most of their efforts on Indonesia). Grab is winning in every other Southeast Asian market.
 
@@ -169,19 +170,19 @@ While Grab and Gojek have a lot of overlapping services (transport, insurance, f
 
 Each company has raised a ton of money from a great set of institutional and strategic investors.
 
-![A graphic with no description](https://cdn.substack.com/image/fetch/w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fbucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com%2Fpublic%2Fimages%2Fd72d8dca-4400-4a4d-af89-6b04d03a1097_700x578.png)
+![A graphic with no description](/assets/posts/emw-what-is-grab/9541dc7c45.png)
 
 [Overall](https://www.ft.com/content/04e0523c-2256-11ea-b8a1-584213ee7b2b?ref=ryanrodenbaugh.com), “Gojek operates in 207 cities across four countries in Southeast Asia, 203 of which are in Indonesia. Grab is present in 339 cities across eight countries, and the majority, 224, are also in Indonesia.”
 
 I would be remiss to look at the competition for Grab without talking about Uber and Lyft.
 
-## ****Lyft****
+## Lyft
 
 In 2015-2016, Lyft was partnering with Asian ridesharing companies to create (what the media called) an “anti-Uber alliance”. Lyft partnered with Ola (India), Grab (SEA), and Didi (China) to offer Lyft users traveling abroad the ability to book rides in India, SEA, and China using Ola, Grab, and Didi’s services directly through the Lyft app (and vice versa).
 
 The partnerships with Didi and Grab were called off after Uber left China and SEA and took ownership of stakes in Didi and Grab.
 
-## ****Uber****
+## Uber
 
 Doing all this work on Gojek and Grab gives me an incredible respect for Travis Kalanick’s call to expand rapidly into all of these global markets and then also gives me great respect for Dara Khosrowshahi’s call to exit all these markets via buying large stakes in competitors.
 
@@ -189,7 +190,7 @@ Uber stock is basically an index of all global ride-hailing companies (27.5% of 
 
 > _“Uber seemed to invest just enough to prevent rivals like Grab from tipping the market to their platform \[…\] Uber’s response was reasonable – it invested just enough to prevent these well-funded local players from tipping its markets. By doing so, Uber maximized the value of its business with the minimum investment. When consolidation came, Uber was able to secure a large percentage of Grab’s equity – reportedly 27.5%– in exchange for exiting the market. Arguably, Uber learnt the lesson in China, where it exited the market with 17.7 percent of Didi’s business. Thus, Uber will benefit from the Asian ride-sharing market growth long into the future._”
 
-## ****Acquisitions and Investments****
+## Acquisitions and Investments
 
 [GrabVentures](https://ventures.grab.com/?ref=ryanrodenbaugh.com)
 
@@ -225,7 +226,9 @@ When Grab raised billions of dollars in 2019, they said they were planning to us
 
 Grab is notably less acquisitive than its competitor Gojek. As a result, Grab has a smaller product/service offering than Gojek (which built most of its services out via acquisition). Grab also seems to be pushing their third-party platform more than Gojek, in an effort to partner with other companies rather than buy them.
 
-## ****Know-your-customer isn’t just a Compliance Standard****
+## Commentary
+
+## Know-your-customer isn’t just a Compliance Standard
 
 For a lot of companies looking at Southeast Asia today, I think they envision the same kind of opportunities that an entrepreneur looking at China 10 or 20 years ago would have seen. A country (countries) with growing wealth, coming online quickly via smartphones, and a nascent payment landscape.
 
@@ -243,7 +246,7 @@ Uber’s flaw -- and Grab’s success -- in Southeast Asia was largely defined b
 
 Know-your-customer isn’t just a compliance standard. It is a fundamental tenet of good business.
 
-## ****The Expansion Race in Southeast Asia****
+## The Expansion Race in Southeast Asia
 
 Grab currently operates in:
 
@@ -265,14 +268,14 @@ This puts Gojek’s 2015 move very clear to me. From my Gojek post:
 Launch dates in SEA countries:
 
 ![A screenshot of a cell phone
-Description automatically generated](https://cdn.substack.com/image/fetch/w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fbucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com%2Fpublic%2Fimages%2Ffe398a82-1550-4518-8253-b7db7876109f_770x388.png)
+Description automatically generated](/assets/posts/emw-what-is-grab/1644571570.jpg)
 
 In Indonesia, Grab is competing against native Gojek. To show how much they want to win Indonesia, in 2019, Grab committed to investing $2 billion into its Indonesia expansion. This is on top of $1 billion that Grab is said to have already invested into Indonesia. To make this expansion, they have the support of their investor and kingmaker, Masayoshi Son, who said, _“Indonesia’s technology sector has huge potential. I’m very happy to be investing US$2 billion into the future of Indonesia through Grab.”_
 
 In Indonesia, both Gojek and Grab use green as their uniform color, which can be confusing.
 
 ![A group of people riding on the back of a motorcycle
-Description automatically generated](https://cdn.substack.com/image/fetch/w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fbucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com%2Fpublic%2Fimages%2F4386d444-2abb-4752-9b47-c60ca054236c_682x454.jpeg)
+Description automatically generated](/assets/posts/emw-what-is-grab/290af3b629.jpg)
 
 ## **The _Straussian_ Reading of Business and Product**
 
@@ -305,6 +308,7 @@ One of my favorite [stories](https://www.scmp.com/tech/article/2157177/how-grabs
 
 And to wrap this post up, a fun TikTok comparing Grab and Gojek:
 
-![](https://cdn.substack.com/image/upload/w_728,c_limit/l_twitter_play_button_rvaygk,w_120/xacapobxrko3uenfxy9g)
+![](/assets/posts/emw-what-is-grab/48b4af8e8d.jpg)
 
-## DM on X or Faracster if you would like to discuss any of these ideas (@ryanrodenbaugh)
+DM on X or Farcaster if you would like to discuss any of these ideas (@ryanrodenbaugh)
+{: .note}

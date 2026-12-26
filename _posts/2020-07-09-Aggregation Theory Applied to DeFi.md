@@ -6,8 +6,9 @@ date: 2020-07-09
 ---
 
 _This post originally appeared on [Deribit Insights](https://insights.deribit.com/market-research/aggregation-theory-applied-to-defi/?ref=ryanrodenbaugh.com) and was co-authored with [Baptiste Vauthey](https://twitter.com/thabaptiser?ref=ryanrodenbaugh.com)._
+{: .note}
 
-![](https://ryanrodenbaugh.com/content/images/2020/07/image.png)
+<!-- missing image: https://ryanrodenbaugh.com/content/images/2020/07/image.png -->
 
 We’ve been thinking a lot lately about how the DeFi space _could_ evolve and how it could follow trends from the broader tech industry.
 
@@ -49,7 +50,7 @@ The first platform to become ‘THE DeFi platform’ will monopolize the market.
 
 #### We propose a few paths for how a DeFi project could become an aggregator:
 
-**Path One**
+### Path One
 
 A platform could turn into more of a ‘trusted marketplace’ or app store for DeFi financial opportunities. The platform connects users with any number of financial opportunities and is giving some “stamp of approval” to the protocols they support, saying to users that, to the best of their ability, they verified that the code is legit and checked the audits.
 
@@ -63,7 +64,7 @@ Another company that has done this is Salesforce. Salesforce captured users, and
 
 A DeFi aggregator with a large user base would be in a perfect position to provide APIs and SDKs for DeFi protocols to integrate with them.
 
-**Path Two**
+### Path Two
 
 The above suggestions bring up a question about scale. Will DeFi have as many apps as Amazon does third-party merchants or as Salesforce does in AppExchange? Unlikely. The way for a platform to account for this is to put forwards a ‘freemium’ model.
 
@@ -102,9 +103,10 @@ Everything comes with risk. If you were using Instadapp, which was using dex.blu
 
 The more layers away the user is from their own money, the more likely it is for a security flaw to exist. Additionally, it becomes more and more difficult for aggregators to audit the entire ecosystem when things become more and more intertwined. The BZX hack was a great example of what happens when multiple pieces of DeFi get mixed together.
 
-![](https://insights.deribit.com/wp-content/uploads/2020/07/0-days-without-disaster-deribit-defi.jpg)
+<!-- missing image: https://insights.deribit.com/wp-content/uploads/2020/07/0-days-without-disaster-deribit-defi.jpg -->
 
 Image Source: Deribit remake of ‘The Simpsons – Nuclear scene’ (Fox Broadcasting Corp.)
+{: .caption}
 
 Looking at 1inch trades, the money usually flows like this for a DAI to USDT trade:
 
@@ -125,4 +127,5 @@ Second, In Ethereum’s current form, gas costs make aggregation prohibitively e
 
 The silver lining here for a DeFi aggregator is that in many ways, they’d be able to create a better user-experience and more easily monetize by becoming more centralized. But, in most cases, this defies why these teams began building these projects. Finding the balance between building sustainable business models and remaining decentralized will be one of the most interesting things to follow over the coming years.
 
-## DM on X or Faracster if you would like to discuss any of these ideas (@ryanrodenbaugh)
+DM on X or Farcaster if you would like to discuss any of these ideas (@ryanrodenbaugh)
+{: .note}

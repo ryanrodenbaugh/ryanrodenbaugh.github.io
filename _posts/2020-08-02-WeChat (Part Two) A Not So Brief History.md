@@ -5,6 +5,7 @@ category: east-meets-west
 ---
 
 __This post originally appeared on Substack as a part of my newsletter,__ [__East Meets West__](https://eastmeetswest.substack.com/?ref=ryanrodenbaugh.com)__.__
+{: .note}
 
 
 If you’re reading this post, but haven’t read **[WeChat (Part 1): A Not So Brief History](https://eastmeetswest.substack.com/p/wechat-a-not-so-brief-history?ref=ryanrodenbaugh.com),** you should check that out first!
@@ -21,15 +22,16 @@ As of late 2019, China had 851 million smartphone users, accounting for 26% of t
 
 Talk about a massive TAM…
 
-![](https://cdn.substack.com/image/fetch/w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fbucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com%2Fpublic%2Fimages%2Fc913a427-dfa3-4b17-a253-60484ef923f3_1098x698.png)
+![](/assets/posts/wechat-part-two-a-not-so-brief-history/aae3cc3837.jpg)
 
 There is a bit of a chicken and egg question in my mind. It seems to me that WeChat rode the wave of mobile phones and mobile internet in China, but I’d also be willing to wager that part of the reason that mobile internet (compared to desktop internet) is so popular in China is because of the sophistication and breadth of mobile apps, WeChat being the most relevant. There’s some positive reinforcing loop here.
 
 Besides riding the smartphone wave, WeChat, along with their duopoly competitor, Alipay, crested and then rode the payments wave.
 
-![](https://cdn.substack.com/image/fetch/w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fbucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com%2Fpublic%2Fimages%2F63c1976f-942c-47dd-9a73-88f451b26cbe_646x616.png)
+![](/assets/posts/wechat-part-two-a-not-so-brief-history/ed3d8a8a09.png)
 
 ([Source](https://walkthechat.com/the-cross-border-payment-war-of-wechat-pay-and-alipay/?ref=ryanrodenbaugh.com))
+{: .caption}
 
 CB Insights points out [that](https://www.cbinsights.com/research/ant-financial-alipay-fintech/?ref=ryanrodenbaugh.com), “These growing use cases for mobile payments in the everyday lives of Chinese consumers catapulted China’s mobile payment volume from $1T in 2015 to $15.5T in 2017, with WeChat Pay and Alipay making up a whopping 92% of China’s total mobile payment volume as of Q3’17.”
 
@@ -39,7 +41,7 @@ In terms of WeChat Pay via QR codes, China also notably [skipped](https://strate
 
 In my view, another chicken and egg situation. Did the fact that China ‘skipped’ the era of plastic cards allow WeChat Pay and Alipay to flourish or did China skip plastic cards because of WeChat Pay and Alipay?
 
-## ****Expanding Finance:****
+## Expanding Finance:
 
 To be a truly generalizable Super App, I believe you need to own your user’s wallet. This is part of a larger thesis on Super Apps that I’ll talk about in my next post.
 
@@ -53,9 +55,10 @@ Six years later, in 2019, FinTech offerings drove $11.9 billion (22% of) Tencent
 
 WalkTheChat [estimates](https://walkthechat.com/%c2%a5800-billion-wechat-mini-program-transaction-volume-in-2019-tencent-annual-report/?ref=ryanrodenbaugh.com) what the WeChat Pay growth looks like over time:
 
-![](https://cdn.substack.com/image/fetch/w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fbucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com%2Fpublic%2Fimages%2F11a37b5d-8cd5-4421-b990-24f699ae337e_1024x756.png)
+![](/assets/posts/wechat-part-two-a-not-so-brief-history/3c30033760.jpg)
 
 ([Source](https://walkthechat.com/%c2%a5800-billion-wechat-mini-program-transaction-volume-in-2019-tencent-annual-report/?ref=ryanrodenbaugh.com))
+{: .caption}
 
 Besides the QR code payments that WeChat is well known for, they also offer FinTech products that include wealth management, consumer lending, insurance, and remittances, among many others.
 
@@ -69,17 +72,19 @@ WeChat Pay also has a deep integration with “WeBank”, one of China’s first
 
 Like most countries, China has restrictions on banking licenses and consumer deposits. WeChat Pay (which is not a bank) has limits about how much you are able to transact annually (I believe ~30,000 USD), but once you hit that limit, WeChat [recommends](https://www.linkedin.com/pulse/wechats-first-serious-move-promote-webank-why-its-matthew-brennan/?ref=ryanrodenbaugh.com) you to set-up an account with WeBank.
 
-![](https://cdn.substack.com/image/fetch/w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fbucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com%2Fpublic%2Fimages%2Fbcfec9c1-ec12-4808-88ed-e700e7631ae8_562x500.jpeg)
+![](/assets/posts/wechat-part-two-a-not-so-brief-history/62d0f32c22.jpg)
 
 ([Source](https://www.linkedin.com/pulse/wechats-first-serious-move-promote-webank-why-its-matthew-brennan/?ref=ryanrodenbaugh.com))
+{: .caption}
 
 As Matthew Brennan further points out, in China, the way WeChat Pay initially worked was that the user connected their bank account/bank card ([UnionPay](https://en.wikipedia.org/wiki/UnionPay?ref=ryanrodenbaugh.com)) with WeChat Pay and then made transactions.
 
 In the new flow with WeBank, everything stays within the Tencent ecosystem and the bank account is no longer Union Bank, but rather WeBank! Perhaps the western comparison would be, instead of Apple partnering with Goldman Sachs to offer Apple Card, imagine if they were the largest shareholder in a neobank that they routed users to set up deposit accounts at.
 
-![](https://cdn.substack.com/image/fetch/w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fbucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com%2Fpublic%2Fimages%2F6fef88c2-a651-4d4b-a736-7cf2b1fa2884_1280x720.jpeg)
+![](/assets/posts/wechat-part-two-a-not-so-brief-history/195bde951c.jpg)
 
 ([Source](https://www.linkedin.com/pulse/wechats-first-serious-move-promote-webank-why-its-matthew-brennan/?ref=ryanrodenbaugh.com))
+{: .caption}
 
 Many readers will be familiar with the very high customer acquisition costs for fintech companies. Well, imagine if you could launch your ‘neobank’ as an integration with your country’s most used application. That’s the WeBank secret [sauce](https://www.chinainternetwatch.com/22405/wechat-digital-bank-card/?ref=ryanrodenbaugh.com).
 
@@ -87,7 +92,7 @@ Many readers will be familiar with the very high customer acquisition costs for 
 
 > _Tencent has totally integrated this digital bank card with WeChat, which is commonly used by [963 million monthly active users](https://www.chinainternetwatch.com/22174/tencent-q2-2017/?ref=ryanrodenbaugh.com). The money in users’ WeChat accounts, and even other banks deposits, can be transferred to the WeBank’s account, and enjoy more than 4% annual interest rate.”_
 
-## ****Don’t Be Afraid to Cannibalize Yourself****
+## Don’t Be Afraid to Cannibalize Yourself
 
 In part one, I shared the crystal-ball like quote from Pony Ma:
 
@@ -99,7 +104,7 @@ I’m reading the book [No Filter](https://www.goodreads.com/book/show/50772888-
 
 Pony Ma of Tencent, on the other hand, showed that he meant this quote when he began taking resources away from Tencent’s very successful desktop messaging app QQ and investing all of Tencent’s vast resources behind WeChat.
 
-## ****So** _**Much Money**_ **They Can’t Ignore You****
+## So _Much Money_ They Can’t Ignore You
 
 WeChat basically failed at _WINNING_ international markets with the same kind of ubiquity they have in China. Even in neighboring countries throughout Southeast Asia or in India where WeChat made a concentrated push, Facebook, WhatsApp, and apps local to each of those individual country rule.
 
@@ -111,11 +116,12 @@ Tourist hubs like Las Vegas and New York have also embraced WeChat Pay because�
 
 As early as 2016, WeChat allowed users to convert their RMB into currencies including USD, GBP, HKD, EUR, etc. to be able to spend at foreign merchants.
 
-![Caesars punts on WeChat Pay to win over Chinese gamblers in Las Vegas](https://cdn.substack.com/image/fetch/w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fbucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com%2Fpublic%2Fimages%2F3ed54955-16ac-4129-afff-7c2db88ecf9b_500x282.jpeg)
+![Caesars punts on WeChat Pay to win over Chinese gamblers in Las Vegas](/assets/posts/wechat-part-two-a-not-so-brief-history/347c501c00.jpg)
 
 ([Source](https://calvinayre.com/2017/08/10/casino/caesars-punts-wechat-pay-win-chinese-gamblers-las-vegas/?ref=ryanrodenbaugh.com))
+{: .caption}
 
-## ****WeChat and Apple:****
+## WeChat and Apple:
 
 To give some more perspective into WeChat’s global influence, let’s take a look at their relationship with Apple. In many ways, **WeChat is the operating system of the phone in China**. On Android, Apple, or Huawei’s new OS, WeChat is the **same app** with the same functionality.
 
@@ -148,13 +154,13 @@ Here are some [statistics](https://www.theinformation.com/articles/how-tencents-
 
 > _At the same time, the number of iOS apps downloaded in China in 2019 has fallen 12% from a peak of 9.3 billion in 2017, according to Sensor Tower. That compares with an increase of 22% to 7.1 billion apps downloaded in the U.S. over the same period. And developers are making fewer new apps for iPhone users in China. The number of iOS apps available in China as of February was down 20% from a peak of 1.84 million in 2018, Chinese government data shows. Meanwhile, App Store revenue growth in China has slowed to 11% in 2019 from triple-digit growth rates in 2015 and 2016, according to analytics firm App Annie._
 
-## ****Mobile, Mobile, Mobile****
+## Mobile, Mobile, Mobile
 
 I remember the first time I ever saw the WeChat app was in college. The girl next to me had the desktop app up and it was the ugliest Mac App I had ever seen. But to be frank, I don’t think Tencent cares that much about their desktop experience. In fact, WeChat did not launch a Mac desktop app [until](https://thenextweb.com/apps/2014/02/28/messaging-service-wechat-launches-a-native-os-x-client-making-the-mac-its-first-desktop-platform/?ref=ryanrodenbaugh.com) 2014 and didn’t launch its Windows app [until](https://thenextweb.com/apps/2015/01/28/wechat-finally-arrives-desktop-windows-users/?ref=ryanrodenbaugh.com) 2015.
 
 WeChat, unlike many Western apps I use, has a notably worse desktop experience than mobile experience because the app is meant for mobile consumption. The desktop version doesn’t include mini-programs, moments, payments, or any of the other features that make WeChat so powerful. The desktop app is simply, a messaging client.
 
-## ****Copy, Copy, Copy****
+## Copy, Copy, Copy
 
 While writing part one. I changed my view on how ‘innovative’ WeChat actually is.
 
@@ -168,13 +174,13 @@ I was pretty surprised writing part one how many of their features they copied f
 
 And this leads to my next observation…
 
-## ****Tencent and Seizing the means of…distribution?****
+## Tencent and Seizing the means of…distribution?
 
 Tencent does a lot of things really well. At the top of that list is investing in other companies, especially those that are core to the WeChat ecosystem.
 
 Here are some of the third-party apps prominently featured on WeChat’s “WeChat Pay” tab
 
-![](https://cdn.substack.com/image/fetch/w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fbucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com%2Fpublic%2Fimages%2Ff4c323fc-cfce-48c8-be33-fe0132954963_878x1186.png)
+![](/assets/posts/wechat-part-two-a-not-so-brief-history/9c228aa232.jpg)
 
 Can you guess what’s in common about all of the companies powering these services? In most cases, Tencent is one of the company’s largest shareholders.
 
@@ -208,11 +214,12 @@ On that note, it’s tough to imagine WeChat succeeding without Tencent. 3 parts
 2.  WeChat has been able to focus on making a well-loved product (minimize ads, not focus on screen time, etc.) because profitability has been less urgent as they can rely on the backing of Tencent (Note: WeChat/WeChat Pay is now a huge part of Tencent’s future and revenue, but was not in early days)
 3.  Many of the deep integrations and “king making” is as a result of Tencent’s balance sheet. WeChat would not have been able to buy billion-dollar stakes in companies as a standalone company themselves. It’s interesting to think about WhatsApp through this lens as well, where if Facebook does things right, WhatsApp: Facebook as WeChat: Tencent.
 
-## ****Allen Zhang****
+## Allen Zhang
 
-![](https://cdn.substack.com/image/fetch/w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fbucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com%2Fpublic%2Fimages%2F1289691e-58d4-4cc1-917f-a39ed22591c0_1860x1046.jpeg)
+![](/assets/posts/wechat-part-two-a-not-so-brief-history/e53c0d2bfe.jpg)
 
 ([Source](https://www.theinformation.com/articles/how-tencents-wechat-poses-creeping-threat-to-apple?ref=ryanrodenbaugh.com))
+{: .caption}
 
 What is WeChat without Allen Zhang?
 
@@ -230,9 +237,10 @@ A similar sentiment came across when he was [describing](http://expatadvisorscom
 
 Compared to an app like Facebook with relatively low ‘usefulness’, WeChat lists its second principle as usefulness.
 
-![](https://cdn.substack.com/image/fetch/w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fbucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com%2Fpublic%2Fimages%2Fbc15abbc-4896-4a54-9249-487f00599850_1113x435.png)
+![](/assets/posts/wechat-part-two-a-not-so-brief-history/6252482bc5.png)
 
 ([Source](https://blog.wechat.com/2019/03/18/what-is-wechats-dream-wechat-founder-allen-zhang-explains/?ref=ryanrodenbaugh.com))
+{: .caption}
 
 Reading about WeChat, it does seem that the design of the product has the same ‘key man risk’ that Apple had with Steve Jobs and then Jony Ive. Decision making at WeChat is very top-down, where yes, Allen encourages ideas from the team, but the final decision for everything related to the product rests on his shoulders. As is [described](https://hbr.org/2019/10/the-kind-of-creative-thinking-that-fueled-wechats-success?ref=ryanrodenbaugh.com) in a good HBR article:
 
@@ -244,9 +252,10 @@ In 2019, at the annual WeChat conference (like an Apple product launch event), A
 
 > “Think for a second, how much time do you spend on WeChat every day? Do you spend more time with your closest family and friends, or with WeChat? If WeChat was a person, certainly it would be your best friend, that’s why you’re willing to spend so much time on it.”
 
-![](https://cdn.substack.com/image/fetch/w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fbucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com%2Fpublic%2Fimages%2F302f5686-91a6-4d3c-bbf4-6a83f6592501_932x1186.png)
+![](/assets/posts/wechat-part-two-a-not-so-brief-history/2d59620c6e.jpg)
 
 ([Source](https://www.youtube.com/watch?v=0-EzxRXmRiE&ref=ryanrodenbaugh.com))
+{: .caption}
 
 ## **Closing**
 
@@ -254,26 +263,30 @@ It’s interesting to think about what’s next for WeChat. Since WeChat has not
 
 As [TechCrunch](https://techcrunch.com/2019/01/10/the-next-phase-of-wechat/?ref=ryanrodenbaugh.com) points out, even though WeChat’s monthly active user figures are staggering, WeChat’s year-over-year growth is now approaching single-digit percentages. This is to be expected as they’re probably at or near peak saturation in China and their international expansion has not gone well.
 
-![wechat growth](https://cdn.substack.com/image/fetch/w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fbucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com%2Fpublic%2Fimages%2F8348e554-af5c-4fd0-92a8-dcce337e7951_1300x1810.jpeg)
+![wechat growth](/assets/posts/wechat-part-two-a-not-so-brief-history/a47556b70e.jpg)
 
 One thing is for sure, WeChat has influenced LOTS of other technology company founders and we will see companies attempting to copy its strategies for years to come. See photos below 🤣
 
-![](https://cdn.substack.com/image/fetch/w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fbucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com%2Fpublic%2Fimages%2F9c2a1ef7-1754-4f73-a248-f89c08164723_764x536.png)
+![](/assets/posts/wechat-part-two-a-not-so-brief-history/ae1e0ce35d.jpg)
 
 ([Source](https://entrackr.com/2020/07/exclusive-paytm-launches-paytm-mini-programs/?utm_source=Tech+in+Asia+Main+List&utm_campaign=bf6a89d27b-20200709_Daily_nonsub_news&utm_medium=email&utm_term=0_7f08f27dbf-bf6a89d27b-53107369&goal=0_7f08f27dbf-bf6a89d27b-53107369&mc_cid=bf6a89d27b))
 
-![](https://cdn.substack.com/image/fetch/w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fbucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com%2Fpublic%2Fimages%2F2e0c713b-5e3f-4b36-adad-e22b82aa4dd8_990x725.png)
+![](/assets/posts/wechat-part-two-a-not-so-brief-history/5521a393ea.jpg)
 
 ([Source](https://www.nytimes.com/2019/03/07/technology/facebook-zuckerberg-wechat.html?ref=ryanrodenbaugh.com))
+{: .caption}
 
-![](https://cdn.substack.com/image/fetch/w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fbucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com%2Fpublic%2Fimages%2F3b1132a0-80e7-4184-8127-8129403b4c31_1154x573.png)
+![](/assets/posts/wechat-part-two-a-not-so-brief-history/4ac78be913.jpg)
 
 ([Source](https://www.theinformation.com/articles/snap-plans-expanded-developer-platform-that-echoes-wechat?ref=ryanrodenbaugh.com))
+{: .caption}
 
-![](https://cdn.substack.com/image/fetch/w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fbucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com%2Fpublic%2Fimages%2Fedd7af59-bf8c-4ca3-bfe2-63cb0b00cd25_1109x405.png)
+![](/assets/posts/wechat-part-two-a-not-so-brief-history/8e04d3af12.png)
 
 ([Source](https://www.bloomberg.com/news/articles/2018-07-10/grab-opens-its-app-in-an-attempt-to-build-a-tencent-like-service?sref=hyzbRjRU&ref=ryanrodenbaugh.com))
+{: .caption}
 
 My next issue will be a dissection of what exactly makes a Super App, the history of “Super Apps” (spoiler, it starts before WeChat), and what companies are poised to become Super Apps. My next issue might be 1 week late as (1) while I have a massive outline for my next post, I predict it’s going to be difficult to condense my ideas (2) I am taking a brief vacation and want to try and minimize screen time
 
-## DM on X or Faracster if you would like to discuss any of these ideas (@ryanrodenbaugh)
+DM on X or Farcaster if you would like to discuss any of these ideas (@ryanrodenbaugh)
+{: .note}

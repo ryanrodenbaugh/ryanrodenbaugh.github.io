@@ -5,6 +5,7 @@ category: east-meets-west
 ---
 
 _This post originally appeared on Substack as a part of my newsletter, [East Meets West](https://eastmeetswest.substack.com/?ref=ryanrodenbaugh.com)._
+{: .note}
 
 Coupang’s S1 presents a compelling and succinct mission:
 
@@ -62,7 +63,7 @@ Reminiscent of Amazon’s core business, Coupang is a complex logistics organiza
 
 Coupang was founded in 2010 by Bom Kim after dropping out of HBS in the same year.
 
-![Bom Kim - TechTycoons](https://cdn.substack.com/image/fetch/w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fbucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com%2Fpublic%2Fimages%2F9b60f6d0-d969-44d9-8170-a2cd0f7aab1e_930x620.jpeg)
+![Bom Kim - TechTycoons](/assets/posts/the-coupang-ipo/f4456868d9.jpg)
 
 Kim’s story reminds me of Gojek’s Nadiem Makarim (HBS ’11) and Grab’s Anthony Tan (HBS ’11) who had similar stories of being at HBS, seeing the innovation American companies like Uber, DoorDash, Amazon, etc., and deciding to bring that back to their respective home countries.
 
@@ -122,9 +123,10 @@ While Coupang isn’t a Super App in the way we’ve described other apps in thi
 
 Most notably, Coupang is missing a prevalent payment system for its home country. It does operate a ‘one-tap’ pay product, but that is more along the lines of what you’d find in Amazon’s app (i.e., can be used within its closed ecosystem) and not a generalized payments product like AliPay, WeChat Pay, Grab Pay, etc. that can be used at merchants all over the home country. I don’t know enough about Korea to write intelligently about whether or not the market is primed for Coupang to offer that service, but it does not seem as if any other digital player has won that market.
 
-![](https://cdn.substack.com/image/fetch/w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fbucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com%2Fpublic%2Fimages%2Fc98c0d18-e0fa-427e-ace8-2ff65771a6c3_1600x1136.png)
+![](/assets/posts/the-coupang-ipo/bfb2d18c50.jpg)
 
 Source: [Statistia](https://www.statista.com/statistics/1061986/south-korea-most-commonly-used-mobile-payment-providers/?ref=ryanrodenbaugh.com)
+{: .caption}
 
 Data from Statista [shows](https://www.statista.com/statistics/1061986/south-korea-most-commonly-used-mobile-payment-providers/?ref=ryanrodenbaugh.com),
 
@@ -200,4 +202,5 @@ I look forward to following Coupang for the years to come!
 
 As always, thanks for reading!
 
-## DM on X or Faracster if you would like to discuss any of these ideas (@ryanrodenbaugh)
+DM on X or Farcaster if you would like to discuss any of these ideas (@ryanrodenbaugh)
+{: .note}

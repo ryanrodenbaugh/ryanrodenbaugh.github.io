@@ -1,8 +1,21 @@
 ---
 layout: default
 ---
-<a class="muted small" href="/">{{ site.title | escape }}</a>
-<h1>{{ page.title | escape }}</h1>
-{{ content }}
-<p class="muted small">First published on {{ page.date | date: "%B %-d, %Y" }}</p>
-{%- include footer.html -%}
+{%- assign category = page.categories | first -%}
+<article>
+  <h1>{{ page.title | escape }}</h1>
+  <p class="meta">
+    <time datetime="{{ page.date | date: '%Y-%m-%d' }}">{{ page.date | date: "%B %-d, %Y" }}</time>
+    {%- case category -%}
+      {%- when "east-meets-west" %} · <a href="/east-meets-west/">East Meets West</a>
+      {%- when "crypto" %} · <a href="/crypto/">Crypto</a>
+      {%- when "life" %} · <a href="/life/">Life</a>
+      {%- when "random" %} · <a href="/random/">Random</a>
+    {%- endcase %}
+  </p>
+  {{ content | replace: '<img ', '<img loading="lazy" ' }}
+</article>
+<nav class="post-nav" aria-label="More posts">
+  {% if page.previous %}<a class="previous" href="{{ page.previous.url | relative_url }}"><span>← Older</span>{{ page.previous.title | escape }}</a>{% endif %}
+  {% if page.next %}<a class="next" href="{{ page.next.url | relative_url }}"><span>Newer →</span>{{ page.next.title | escape }}</a>{% endif %}
+</nav>

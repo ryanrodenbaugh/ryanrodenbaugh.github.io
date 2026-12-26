@@ -5,9 +5,9 @@ categories: life
 date: 2024-01-01
 ---
 
-# Lindy Blog Posts
+## Lindy Blog Posts
 
-## Sort by Controversial / Scissor Statements
+### Sort by Controversial / Scissor Statements
 **Author**: SlateStarCodex  
 [Sort by Controversial](https://slatestarcodex.com/2018/10/30/sort-by-controversial/)
 
@@ -15,7 +15,7 @@ This short story helped me understand the current media and social media climate
 
 **Related Reading**: [Different Worlds](https://slatestarcodex.com/2017/10/02/different-worlds/)
 
-## The "Cigarettes Are Bad" of Our Generation
+### The "Cigarettes Are Bad" of Our Generation
 **Source**: [Reddit Discussion](https://www.reddit.com/r/AskReddit/comments/6t1ntr/what_will_be_the_turns_out_cigarettes_are_bad_for/)
 
 A fascinating discussion about what current habits or technologies might turn out to be harmful in hindsight. Top responses include:
@@ -27,7 +27,7 @@ A fascinating discussion about what current habits or technologies might turn ou
 - Loss of ability to focus for extended periods (thanks, Facebook)
 - Lack of children's play affecting development and socialization
 
-## We Shouldn't Always Feel Comfortable: Why 'To Kill a Mockingbird' Matters
+### We Shouldn't Always Feel Comfortable: Why 'To Kill a Mockingbird' Matters
 **URL**: [Education Week Blog Post](http://blogs.edweek.org/teachers/intersection-culture-and-race-in-education/2017/10/we-shouldnt-always-feel-comfortable-why-mockingbird-matters.html)
 
 > A good education should, inherently, cause us discomfort. Part of the 'enlightening experience' built into the definition of the word 'education' itself is shining light into the darkness of our own ignorance. When has that ever felt good?
@@ -36,15 +36,15 @@ Change is difficult, but it's all around us and **it is not slowing down**. If a
 
 > A person's success in life can be measured by the number of uncomfortable conversations he or she is willing to have. - Tim Ferriss(?)
 
-## On Cultures That Build
+### On Cultures That Build
 **URL**: [Scholars Stage Blog Post](https://scholars-stage.blogspot.com/2020/06/on-cultures-that-build.html)
 
-### Key Insights
+#### Key Insights
 
-**On American Social Life**:
+_On American Social Life_:
 > In the 21st century, the main question in American social life is not 'how do we make that happen?' but 'how do we get management to take our side?' This is a learned response, and a culture which has internalized it will not be a culture that 'builds.'
 
-**On Chinese Governance**:
+_On Chinese Governance_:
 > Even now both the Party and the state bureaucracies that canvas the Chinese hinterland are highly decentralized; these government and Party units are given a great deal of room for experimentation and in many realms are practically independent from outside control.
 
 ## Essential Reading List

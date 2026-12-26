@@ -6,6 +6,7 @@ date: 2020-08-27
 ---
 
 _This post originally appeared in the [Bankless newsletter](https://bankless.substack.com/p/the-bear-case-for-yield-farming?ref=ryanrodenbaugh.com) on August 27, 2020 and was co-authored with [Baptiste Vauthey](https://twitter.com/thabaptiser?ref=ryanrodenbaugh.com). You might also consider subscribing to [Bankless](http://bankless.substack.com/?ref=ryanrodenbaugh.com), one of the top paid newsletters on Substack._
+{: .note}
 
 ___
 
@@ -35,7 +36,7 @@ So is this the best way to approach this?
 
 Let’s walk through some examples of incentive mechanisms that have been attempted in crypto and then get more granular on DeFi-specific case studies.
 
-#### ****Gemini and GUSD****
+#### Gemini and GUSD
 
 A straightforward example of incentives gone wrong comes from stablecoin issuer Gemini ($GUSD). In January of 2019, as GUSD was near its all-time high, [The Block](https://www.theblockcrypto.com/daily/6352/gemini-gave-trading-firms-a-stablecoin-discount-and-it-caused-big-headaches-for-one-of-its-rivals?ref=ryanrodenbaugh.com) wrote:
 
@@ -43,7 +44,7 @@ A straightforward example of incentives gone wrong comes from stablecoin issuer 
 
 As rebates dried up, so did GUSD’s market cap.
 
-![](https://cdn.substack.com/image/fetch/w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fbucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com%2Fpublic%2Fimages%2F9fe94338-d340-49c5-9cad-f8132474a2f9_1205x635.png)
+![](/assets/posts/the-bear-case-for-yield-farming/696d3a0a24.png)
 
 GUSD’s death spiral is almost literally a case of what Bill Gurley of Benchmark Capital [refers to](https://abovethecrowd.com/2011/05/24/all-revenue-is-not-created-equal-the-keys-to-the-10x-revenue-club/?ref=ryanrodenbaugh.com) as selling “$1 for $0.85”. Bill writes:
 
@@ -51,7 +52,7 @@ GUSD’s death spiral is almost literally a case of what Bill Gurley of Benchmar
 
 One way to think about what was happening with GUSD was that people did not want GUSD, but they wanted the incentive that GUSD was offering.
 
-#### ****FCoin****
+#### FCoin
 
 FCoin, founded by Huobi’s former CTO, was once the hottest exchange in crypto. As far as we can tell, they brought the concept of “transaction fee mining” to the crypto ecosystem. Transaction fee mining was like Yield Farming V1 (_but way more centralized and scammy_).
 
@@ -71,7 +72,7 @@ In practice, what caused this scheme to fail was that FCoin was minting new toke
 
 This constant inflation decreased the token value for existing holders, giving holders more of an incentive to sell as soon as they received the FT dividend.
 
-#### ****DeFi****
+#### DeFi
 
 Encouraging an active community via voting rights isn’t anything new. MKR has been doing this since late 2017.
 
@@ -107,9 +108,9 @@ As we covered in a prior post for [Deribit Insights](https://insights.deribit.co
 
 **Sadly, users do NOT look at risk enough.** It’s easy to get caught up in a frenzy when you’re reading Tweets about 1,000% returns, but then you wind up further down the risk spectrum, until:
 
-![](https://cdn.substack.com/image/fetch/w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fbucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com%2Fpublic%2Fimages%2Fe295b78e-afb9-404e-81fd-3892c423d21d_880x466.png)
+![](/assets/posts/the-bear-case-for-yield-farming/d2de9f9474.png)
 
-#### ****Conclusion****
+#### Conclusion
 
 All that said, we remain excited about everything happening in DeFi and realize that right now we are probably in the “_as long as the music is playing, you’ve got to get up and dance”_ phase of yield farming.
 
@@ -119,4 +120,5 @@ The Silicon Valley startup accelerator Y Combinator goes by the simple [motto](h
 
 But, when the music stops, is the product still something that people want?
 
-## DM on X or Faracster if you would like to discuss any of these ideas (@ryanrodenbaugh)
+DM on X or Farcaster if you would like to discuss any of these ideas (@ryanrodenbaugh)
+{: .note}

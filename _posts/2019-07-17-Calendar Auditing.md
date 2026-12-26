@@ -7,7 +7,7 @@ date: 2019-07-17
 
 I listened to Keith Rabois’s “How to Operate” ([Video](https://www.youtube.com/watch?v=6fQHLK1aIBs&ref=ryanrodenbaugh.com), [Transcript](https://genius.com/Keith-rabois-lecture-14-how-to-operate-annotated?ref=ryanrodenbaugh.com)) a while back and learned about the simple concept of a “Calendar Audit”.
 
-****Keith Rabois:****
+**Keith Rabois:**
 
 > _Actually, what I would recommend is doing what I call a calendar audit. And track what you spend your time on in a month. How much is editing, how much is writing, etc. And optimize it over time._
 > 
@@ -23,6 +23,7 @@ When you ‘zap’ the info from GCal to Sheets, you can port over any of the GC
 
 You can slice and dice the sheet however you want. I’ve been ranking my meets, but have not really found it useful so I will probably stop doing that. You can also add more different levels of categories for example: ‘Recruiting’, ‘Business Development’, ’Fundraising’ and then a separate column something like: ‘Recruiting - Engineers’, ‘Recruiting - Executives’, etc. depending on how granular you would like to get.  
 
-![image](https://66.media.tumblr.com/3f8264418356839e2a1bf1cb4e16b185/5149b6440d87f52f-8c/s500x750/112237b38790b9e16c72dc12f98b74bc4716fc08.png)
+![image](/assets/posts/calendar-auditing/074f98db1e.png)
 
-## DM on X or Faracster if you would like to discuss any of these ideas (@ryanrodenbaugh)
+DM on X or Farcaster if you would like to discuss any of these ideas (@ryanrodenbaugh)
+{: .note}

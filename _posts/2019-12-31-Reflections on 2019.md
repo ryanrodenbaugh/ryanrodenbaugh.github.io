@@ -22,16 +22,17 @@ Reflections on 2019
 
 Random…
 
--   Favorite Movie: [Parasite](https://t.umblr.com/redirect?z=https%3A%2F%2Fwww.youtube.com%2Fwatch%3Fv%3D5xH0HfJHsaY&t=Mzg3NmEyNmJjMWE4Yzk2MTg3YjdiZWEzMWU0NThkOTg2OTU0ZGExZCwyeFd4enM1Sg%3D%3D&b=t%3AokV1QflKCp7Agf216l_L8Q&p=https%3A%2F%2Fryanrodenbaugh.com%2Fpost%2F189987583482%2Freflections-on-2019&m=1&ref=ryanrodenbaugh.com)
--   Favorite Book I read this Year: [Cable Cowboy: John Malone and the Rise of the Modern Cable Business](https://t.umblr.com/redirect?z=https%3A%2F%2Fwww.goodreads.com%2Fbook%2Fshow%2F679418.Cable_Cowboy&t=NWU4NzA0MGU4MzJhNWVhMzUyNDM0NjZiYjZiNjQwZjI3NGEyY2QyYSwyeFd4enM1Sg%3D%3D&b=t%3AokV1QflKCp7Agf216l_L8Q&p=https%3A%2F%2Fryanrodenbaugh.com%2Fpost%2F189987583482%2Freflections-on-2019&m=1&ref=ryanrodenbaugh.com)
--   Favorite Book I read this year (that was written in 2019): [Dignity by Chris Arnade](https://t.umblr.com/redirect?z=https%3A%2F%2Fwww.goodreads.com%2Fbook%2Fshow%2F38796298-dignity&t=YzQ0MmExMzcxYmYxNWFiZmVjMzRhYTY4MDE1M2ZmYmU3YTBlODA3MiwyeFd4enM1Sg%3D%3D&b=t%3AokV1QflKCp7Agf216l_L8Q&p=https%3A%2F%2Fryanrodenbaugh.com%2Fpost%2F189987583482%2Freflections-on-2019&m=1&ref=ryanrodenbaugh.com)
--   Favorite New Podcast: [The Portal by Eric Weinstein](https://t.umblr.com/redirect?z=https%3A%2F%2Fwww.youtube.com%2Fchannel%2FUCR85PW_B_7_Aisx5vNS7Gjw&t=ZDIyMDgzMGQ0YTQ3ZmE2ZGFmNzg3MTllMTk2NDI2YzVjNGU0NzBkNywyeFd4enM1Sg%3D%3D&b=t%3AokV1QflKCp7Agf216l_L8Q&p=https%3A%2F%2Fryanrodenbaugh.com%2Fpost%2F189987583482%2Freflections-on-2019&m=1&ref=ryanrodenbaugh.com)
--   Favorite TV Show: It’s not necessarily a TV show, but with the lines now blurred, my favorite new ‘show’ was Netflix’s [Love, Death & Robots](https://t.umblr.com/redirect?z=https%3A%2F%2Fen.wikipedia.org%2Fwiki%2FLove%2C_Death_%2526_Robots&t=ZDY3MDY3NTU5NTNhYjRhYWYxMTRjYTY3NTAxOTBmMjA2YzJmOWZkNSwyeFd4enM1Sg%3D%3D&b=t%3AokV1QflKCp7Agf216l_L8Q&p=https%3A%2F%2Fryanrodenbaugh.com%2Fpost%2F189987583482%2Freflections-on-2019&m=1&ref=ryanrodenbaugh.com), an “adult animated science fiction anthology web television”
+-   Favorite Movie: [Parasite](https://www.youtube.com/watch?v=5xH0HfJHsaY)
+-   Favorite Book I read this Year: [Cable Cowboy: John Malone and the Rise of the Modern Cable Business](https://www.goodreads.com/book/show/679418.Cable_Cowboy)
+-   Favorite Book I read this year (that was written in 2019): [Dignity by Chris Arnade](https://www.goodreads.com/book/show/38796298-dignity)
+-   Favorite New Podcast: [The Portal by Eric Weinstein](https://www.youtube.com/channel/UCR85PW_B_7_Aisx5vNS7Gjw)
+-   Favorite TV Show: It’s not necessarily a TV show, but with the lines now blurred, my favorite new ‘show’ was Netflix’s [Love, Death & Robots](https://en.wikipedia.org/wiki/Love,_Death_%26_Robots), an “adult animated science fiction anthology web television”
 -   Favorite place I visited: Shanghai x3 (doesn’t have the same tourist value as e.g., Beijing, but super comfortable, fun, and beautiful city to live)
--   Favorite music video: [Bop by DaBaby](https://t.umblr.com/redirect?z=https%3A%2F%2Fwww.youtube.com%2Fwatch%3Fv%3D28hYUZMufDg&t=OGY5MmYwN2JlNmEyNmNkNWMxMGQ2NzQxZTk5MTQzNjg2NjM4NmE2ZiwyeFd4enM1Sg%3D%3D&b=t%3AokV1QflKCp7Agf216l_L8Q&p=https%3A%2F%2Fryanrodenbaugh.com%2Fpost%2F189987583482%2Freflections-on-2019&m=1&ref=ryanrodenbaugh.com)
--   Favorite musical artists that I discovered this year: [Four Tet](https://t.umblr.com/redirect?z=https%3A%2F%2Fwww.youtube.com%2Fwatch%3Fv%3DpeHvj5TedFI%26list%3DPLD8lj82m2VI7t_WK0-Ja2Ze6-NCiApszE%26index%3D4&t=ZmVmMjFkM2Y1NWFiODY0OGEzNzNhNGFmOWNhYWU1MWY1ODUwNjI4NywyeFd4enM1Sg%3D%3D&b=t%3AokV1QflKCp7Agf216l_L8Q&p=https%3A%2F%2Fryanrodenbaugh.com%2Fpost%2F189987583482%2Freflections-on-2019&m=1&ref=ryanrodenbaugh.com) / [Tourist](https://t.umblr.com/redirect?z=https%3A%2F%2Fwww.youtube.com%2Fwatch%3Fv%3DlBwtKSrFyjI&t=YmVmNDY4NGJiNzljMGVmNWRiMmE2OGY5ZTcyNTRhM2RjMjBjMmI1NywyeFd4enM1Sg%3D%3D&b=t%3AokV1QflKCp7Agf216l_L8Q&p=https%3A%2F%2Fryanrodenbaugh.com%2Fpost%2F189987583482%2Freflections-on-2019&m=1&ref=ryanrodenbaugh.com) / [Peggy Gou](https://t.umblr.com/redirect?z=https%3A%2F%2Fwww.youtube.com%2Fwatch%3Fv%3DSlbVgjFvE3I&t=ZTVkNWQ2NDdjMzNhZTIyMGM4ZWZjMzcwNzAzYmFmY2JiNjNmZTBlZSwyeFd4enM1Sg%3D%3D&b=t%3AokV1QflKCp7Agf216l_L8Q&p=https%3A%2F%2Fryanrodenbaugh.com%2Fpost%2F189987583482%2Freflections-on-2019&m=1&ref=ryanrodenbaugh.com)
+-   Favorite music video: [Bop by DaBaby](https://www.youtube.com/watch?v=28hYUZMufDg)
+-   Favorite musical artists that I discovered this year: [Four Tet](https://www.youtube.com/watch?v=peHvj5TedFI&list=PLD8lj82m2VI7t_WK0-Ja2Ze6-NCiApszE&index=4) / [Tourist](https://www.youtube.com/watch?v=lBwtKSrFyjI) / [Peggy Gou](https://www.youtube.com/watch?v=SlbVgjFvE3I)
 
-## DM on X or Faracster if you would like to discuss any of these ideas (@ryanrodenbaugh)
+DM on X or Farcaster if you would like to discuss any of these ideas (@ryanrodenbaugh)
+{: .note}
 
   
 

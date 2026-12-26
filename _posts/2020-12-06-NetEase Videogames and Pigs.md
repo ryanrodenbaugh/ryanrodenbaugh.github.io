@@ -5,6 +5,7 @@ category: east-meets-west
 ---
 
 _This post originally appeared on Substack as a part of my newsletter, [**East Meets West**](https://eastmeetswest.substack.com/?ref=ryanrodenbaugh.com). Please follow that link to subscribe._
+{: .note}
 
 While researching an earlier post on [Tencent Music](https://eastmeetswest.substack.com/p/tencent-music?ref=ryanrodenbaugh.com), I kept coming across their competitor, ‘NetEase Cloud Music’. I had heard of NetEase in the context of China’s big internet companies, but I had no clue what the company did.
 
@@ -14,7 +15,7 @@ ___
 
 Before Ma Huateng (Pony Ma) and Jack Ma, there was Ding Lei. By 2003, at 32 years old, he was China’s first internet billionaire and (for a time) the richest man in China.
 
-![Ding Lei: NetEase to come home with listings - CGTN](https://cdn.substack.com/image/fetch/w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fbucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com%2Fpublic%2Fimages%2Fcdbdfc22-4b67-4ad7-8e23-2ca2df44f090_1920x1080.jpeg)
+![Ding Lei: NetEase to come home with listings - CGTN](/assets/posts/netease-videogames-and-pigs/eb72c2d652.jpg)
 
 Ding founded NetEase in 1997 after a few stints in engineering roles in China’s telecom industry. At the founding, the idea was to “develop large-scale distributed software systems for use on the Internet in China” ❓.
 
@@ -32,9 +33,10 @@ ___
 
 Following the IPO, Ding decided to move the company into developing games. After acquiring a China-based game software developer in 2001, the company began developing massively multiplayer online role-playing games (MMORPGs).
 
-![](https://cdn.substack.com/image/fetch/w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fbucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com%2Fpublic%2Fimages%2F8e12d627-7901-4473-a2f7-07307a9aa690_1594x1212.png)
+![](/assets/posts/netease-videogames-and-pigs/49c1ce62f5.jpg)
 
 Some of NetEase’s highlighted games
+{: .caption}
 
 In late 2001, the company released Fantasy Westworld Journey, which over the next few years became the most popular game in China.
 
@@ -62,11 +64,11 @@ NetEase’s revenues are heavily reliant on gaming:
 -   2% e-learning (Youdao), and
 -   18% from “Innovative businesses and others” which includes _‘NetEase Cloud Music’_, _‘CC live streaming’_, and private-label e-commerce site, ‘_Yanxuan’_
 
-![](https://cdn.substack.com/image/fetch/w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fbucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com%2Fpublic%2Fimages%2F2e695ce3-3692-4971-ad56-95f874674ac5_2180x744.png)
+![](/assets/posts/netease-videogames-and-pigs/36296ccd90.jpg)
 
 Tencent, on the other hand, is more diversified with only about [~30%](https://static.www.tencent.com/uploads/2020/04/02/ed18b0a8465d8bb733e338a1abe76b73.pdf?ref=ryanrodenbaugh.com) of its total revenues coming from gaming.
 
-### ****Games and JVs****
+### Games and JVs
 
 In gaming, NetEase pursues a strategy similar to Tencent that I covered in my [Tencent Music](https://eastmeetswest.substack.com/p/tencent-music?ref=ryanrodenbaugh.com) issue,
 
@@ -74,23 +76,25 @@ In gaming, NetEase pursues a strategy similar to Tencent that I covered in my [T
 
 NetEase, like Tencent, is great at partnering with non-Chinese companies and being a partner (through a JV or similar structure) to the many businesses that wish to access the Chinese market.
 
-![](https://cdn.substack.com/image/fetch/w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fbucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com%2Fpublic%2Fimages%2F7cf01e66-6f17-4b9a-940b-9cf1d618d33a_1608x906.png)
+![](/assets/posts/netease-videogames-and-pigs/e1ffe19147.jpg)
 
 Source: South Park, Comedy Central
+{: .caption}
 
 About 8% of NetEase’s annual revenues between 2017 – 2019 came from games licensed from third-party developers.
 
 Harkening back to the South Park photo above (that episode got the show [banned](https://www.scmp.com/video/china/3031973/south-park-creators-issue-mocking-apology-after-china-reportedly-bans-animated?ref=ryanrodenbaugh.com) from China), NetEase is also partnered with Marvel to develop games, television shows, and comics with Marvel characters for the Chinese audience.
 
-![](https://cdn.substack.com/image/fetch/w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fbucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com%2Fpublic%2Fimages%2F8f1aa460-ec3e-425d-8ac6-9c4cda4a046e_1938x1108.png)
+![](/assets/posts/netease-videogames-and-pigs/e740d49b3e.jpg)
 
 One of the first initiatives was _Marvel Super War,_ a _League of Legends_\-esque game using Marvel characters that was released in South Korea, Japan, Southeast Asia, India, and Australia.
 
 Beyond that, Marvel and NetEase worked together to create Marvel’s first Chinese superheroes. The characters were created by Chinese artists and writers, reviewed and approved by Marvel, and then introduced via a comic:
 
-![](https://cdn.substack.com/image/fetch/w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fbucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com%2Fpublic%2Fimages%2Ffb83d713-f2c0-4b3e-87c6-705c71827243_888x1238.png)
+![](/assets/posts/netease-videogames-and-pigs/8ea49d0ec5.jpg)
 
 Source: [QZ](https://qz.com/quartzy/1274379/here-are-marvels-first-chinese-superheroes/?ref=ryanrodenbaugh.com), [Marvel](https://marvel.fandom.com/wiki/Lin_Lie_(Earth-616)?ref=ryanrodenbaugh.com)
+{: .caption}
 
 Some other NetEase partnerships that bring foreign IP into China include:
 
@@ -122,7 +126,7 @@ As a Niko Partners report [highlights](https://nikopartners.com/netease-games-st
 
 ___
 
-### ****Spin-Offs****
+### Spin-Offs
 
 NetEase also has a history of selling off or IPO’ing its new bets. This strategy seems uncommon of the current crop of American tech companies. The only modern western example I can think of quickly that does this are the companies within Barry Diller’s IAC empire.
 
@@ -141,11 +145,11 @@ Among the ‘other bets’ (or as NetEase calls them, “Innovative businesses a
 -   NetEase News
 -   And still, 163.com which seems like a general ‘internet home page’ (like Yahoo.com) that offers links to news, shopping, entertainment, etc.
 
-### ****Online Education****
+### Online Education
 
 One of the big bets NetEase has made and that is broken out on its financials is Youdao which, at the highest level is a tech-enabled learning company. It has a wide suite of learning products and services.
 
-![](https://cdn.substack.com/image/fetch/w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fbucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com%2Fpublic%2Fimages%2F47070472-473a-4583-b210-87ce0f8dc834_1608x874.png)
+![](/assets/posts/netease-videogames-and-pigs/65266aaddc.jpg)
 
 Revenue comes from:
 
@@ -154,11 +158,12 @@ Revenue comes from:
 -   Device sales (4%)
 -   Premium services (9%) on e.g., Dictionary app, Note-taking app
 
-### ****Pigs:****
+### Pigs:
 
-![](https://cdn.substack.com/image/fetch/w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fbucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com%2Fpublic%2Fimages%2F5814fd36-ec14-4362-97e5-f1321925bf33_750x493.png)
+![](/assets/posts/netease-videogames-and-pigs/70eb5fd3d1.jpg)
 
 [Source](https://www.tabpear.com/articles/How-is-chinas-biggest-game-company-Netease-pig-farm?ref=ryanrodenbaugh.com)
+{: .caption}
 
 One thing that is immaterial to NetEase’s business, but that I felt the need to cover are Ding Lei’s pig farms, NetEase Weiyang.
 
@@ -187,9 +192,10 @@ This is something that other major companies in China have taken notice of:
 
 Long, pork! 🐷
 
-![](https://cdn.substack.com/image/fetch/w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fbucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com%2Fpublic%2Fimages%2F74336ca9-e6cc-4fd2-8c20-1b33eb4fa832_750x421.jpeg)
+![](/assets/posts/netease-videogames-and-pigs/1e916de254.jpg)
 
 [Source](https://www.tabpear.com/articles/How-is-chinas-biggest-game-company-Netease-pig-farm?ref=ryanrodenbaugh.com)
+{: .caption}
 
 ___
 
@@ -207,4 +213,5 @@ If NetEase continues its growth throughout SEA and Japan tied with a more monopo
 
 (Sorry for a lame conclusion this week! I was a bit stuck on how to best wrap this one up😅😅)
 
-## DM on X or Faracster if you would like to discuss any of these ideas (@ryanrodenbaugh)
+DM on X or Farcaster if you would like to discuss any of these ideas (@ryanrodenbaugh)
+{: .note}

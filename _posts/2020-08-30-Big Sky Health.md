@@ -13,13 +13,14 @@ Building three deserves to be studied.
 
 Below is the folder on my iPhone where I keep all of my health-related apps.
 
-![](https://ryanrodenbaugh.com/content/images/2020/08/image-12.png)
+<!-- missing image: https://ryanrodenbaugh.com/content/images/2020/08/image-12.png -->
 
 The three apps in the top row: Oak (meditation), Zero (fasting), and Less (alcohol tracking) are all owned/managed/created by the same (relatively unknown) company, [Big Sky Health](https://www.bigskyhealth.com/?ref=ryanrodenbaugh.com).
 
 As I see it, by owning these three apps, there are two big opportunities in front of Big Sky Health.
 
-1.
+1\.
+{: .number}
 
 If Big Sky is finding that the tactics for building one health app are repeatable, they should keep going down the list of popular health app categories and building their own, better versions, working with leading experts in each category.
 
@@ -29,7 +30,8 @@ So, in the same way that Zero works with Peter Attia, they could create a simila
 
 Big Sky could go down a list of popular health and fitness apps (diet tracking and weight loss, running and step tracking, etc.) and one-by-one pick off apps in which they feel they have an edge and bring in an expert to work with them as a "co-founder" (say, 5% equity for an advisor/board member-like commitment). One way to think about this would be, would endorsement of Kylie Jenner be worth giving up 5% of your make up brand? Most likely.  
 
-2.
+2\.
+{: .number}
 
 For health tracking nerds like myself (and the same goes for finance tracking nerds), a top complaint is always that your data lives in several silo'ed apps.
 
@@ -41,4 +43,5 @@ Right now, if I wanted to find an insight like this, I'd have to do a helluva lo
 
 That's all I've got for now. Just a brain dump of why I think Big Sky Health is an awesome company and all of the opportunity in front of them. Something I'll be exploring on [my Substack](https://eastmeetswest.substack.com/?ref=ryanrodenbaugh.com) soon is the idea of Super Apps in Asia. Apps like WeChat, Gojek, Grab, act as the operating system of the phone for their users. Through an app like WeChat, users can text, call, post social updates, make payments, shop, and more. It's unlikely an app like this ever takes off in the US (for reasons I'll explore on my substack), but I believe that "verticalized Super Apps" (or Super Apps for X) have a ton of potential. I'd love to see Big Sky Health develop into a **Super App for Health** that is a unified app where all of my health data can live and lead to highly specific, personalized, and contextualized insights.
 
-## DM on X or Faracster if you would like to discuss any of these ideas (@ryanrodenbaugh)
+DM on X or Farcaster if you would like to discuss any of these ideas (@ryanrodenbaugh)
+{: .note}

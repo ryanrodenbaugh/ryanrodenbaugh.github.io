@@ -3,9 +3,11 @@ layout: post
 title: Cash App as a Super App $SQ
 category: east-meets-west
 ---
-_This post originally appeared on Substack as a part of my newsletter, [**East Meets West**](https://eastmeetswest.substack.com/?ref=ryanrodenbaugh.com)_
 
-![](https://ryanrodenbaugh.com/content/images/2021/01/Frame-8.png)
+_This post originally appeared on Substack as a part of my newsletter, [**East Meets West**](https://eastmeetswest.substack.com/?ref=ryanrodenbaugh.com)_
+{: .note}
+
+<!-- missing image: https://ryanrodenbaugh.com/content/images/2021/01/Frame-8.png -->
 
 This is the second issue in a sporadic mini-series covering the Super App ambitions of American tech companies. This issue will focus on $SQ and the Cash App
 
@@ -22,9 +24,10 @@ I’ve come to think of these as ‘narrow super apps’. While there are great 
 The Cash App is already well on its way to becoming a _narrow_ “Super App for Finance” (aka… a Bank) with offerings that include p2p payments, checking accounts, debit cards, stock and crypto investing, and pilots including [microlending](https://techcrunch.com/2020/08/12/square-cash-app-borrowing/?ref=ryanrodenbaugh.com).
 
 ![Text
-Description automatically generated](https://cdn.substack.com/image/fetch/w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fbucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com%2Fpublic%2Fimages%2F5a872192-253a-4a97-907f-079965513d3e_1095x753.png)
+Description automatically generated](/assets/posts/cash-app-as-a-super-app-sq/9db2d76d7f.jpg)
 
 [Source](https://www.pymnts.com/news/banking/2020/fdic-approves-square-for-banking-license/?ref=ryanrodenbaugh.com)
+{: .caption}
 
 I have no doubt that Cash App’s financial offerings will continue to expand until they have all the offerings you’d expect of a legacy bank like Chase (besides the physical branches, of course) .
 
@@ -65,7 +68,7 @@ It’s a tougher sell to get established businesses to pay a _Super App tax_ in 
 > Have a completely open product line where ANYONE can create their own app within your app (WeChat: Mini programs)
 
 ![Diagram
-Description automatically generated](https://cdn.substack.com/image/fetch/w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fbucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com%2Fpublic%2Fimages%2Fb621416a-2fdd-4f6f-aa56-e978a804c7bd_1600x552.png)
+Description automatically generated](/assets/posts/cash-app-as-a-super-app-sq/4226267d78.jpg)
 
 For the Cash App, there may be a few formal partnership-type integrations (#2 in my framework) that sit naturally on top of the Cash App.
 
@@ -75,11 +78,13 @@ Instead of the boost just activating a discount within a debit card, they could 
 
 > “WeChat also tried something with McDonald's where you could buy a coupon voucher within WeChat and then show the QR code to your McDonalds Cashier to redeem the offer.”
 
+That identical flow could happen with Cash App where users show a coupon to get a discount before paying. This would help get users familiar with the behavior of using the app, rather than just a debit card as a primary payment method.
+
 A potential flow could be there is e.g., a Shake Shack mini-program within the Cash App, when you activate a _‘Shake Shack Boost’_, it could launch into a menu where you add to cart → receive 10% discount → pay with Cash App → is delivered via a delivery partner (more on that later).
 
 That said, it’s just as likely to me that Cash App skips this step and focuses more on its existing base of small/medium-sized businesses allowing online and in-person merchants to have their stores live on top of the Cash App.
 
-![](https://cdn.substack.com/image/fetch/w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fbucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com%2Fpublic%2Fimages%2F00528993-ec82-4ac4-8604-4238bab6456a_2025x1655.png)
+![](/assets/posts/cash-app-as-a-super-app-sq/e86d3c7479.jpg)
 
 Oversimplifying a bit, in my WeChat issue, I [described](https://eastmeetswest.substack.com/p/wechat-a-not-so-brief-history?ref=ryanrodenbaugh.com) mini-programs as _“a storefront built on top of a payments app, rather than a payment experience built into a website.”_ In line with Square’s roots of building hardware and software for merchants to streamline their operations, I envision a similar opportunity of ‘storefronts on top of the Cash App’.
 
@@ -92,17 +97,19 @@ ___
 Mini-programs were the first thing I thought of when I saw that the Cash App launched a clothing line.
 
 ![Graphical user interface, application
-Description automatically generated](https://cdn.substack.com/image/fetch/w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fbucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com%2Fpublic%2Fimages%2Fd49f502a-320e-40e9-9734-41ac42c227cc_876x795.png)
+Description automatically generated](/assets/posts/cash-app-as-a-super-app-sq/49ee10b7c1.jpg)
 
 [Source](https://www.theverge.com/tldr/2020/12/3/22151590/cash-app-launching-branded-clothing-line?ref=ryanrodenbaugh.com)
+{: .caption}
 
 While it’s possible this clothing line was nothing more than a customer acquisition strategy, I see hints of what shops on the Cash App could look like.
 
 If you go to [shop.cash.app](https://shop.cash.app/?ref=ryanrodenbaugh.com) on desktop, when you reach ‘payment information’ you can scan a QR code from your Cash App to quickly pay without needing to manually enter your payment information. (Check it out for yourself. It’s smooth)
 
-![](https://cdn.substack.com/image/fetch/w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fbucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com%2Fpublic%2Fimages%2Ff159c974-849a-4071-a8d0-208b2c5a556d_1390x448.png)
+![](/assets/posts/cash-app-as-a-super-app-sq/464d6a2bc3.jpg)
 
 Screenshots
+{: .caption}
 
 ### **Weebly and Website Builders**
 
@@ -120,7 +127,7 @@ While Weebly does [not](https://twitter.com/saraduit/status/1343257140358615041?
 
 More generally, according to [BuiltWith.com](https://trends.builtwith.com/cms/Weebly?ref=ryanrodenbaugh.com), it is the _4th most popular Simple Website Builder on the Entire Internet._
 
-![](https://cdn.substack.com/image/fetch/w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fbucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com%2Fpublic%2Fimages%2F81c10c30-c51c-4d3b-abbf-4d7d3075db4a_635x208.png)
+![](/assets/posts/cash-app-as-a-super-app-sq/5bbc0726b9.jpg)
 
 With a market cap of $100 billion+, Square has the ability to make some acquisitions, and expanding its site builder footprint to additional e-commerce properties could be a worthy target. Many of the top e-commerce website builders are already accounted for. Let us assume that WooCommerce (owned by WordPress creator, Automattic), Magento (owned by Adobe), and public companies Shopify, Wix, BigCommerce are not available for sale.
 
@@ -132,9 +139,10 @@ As was [reported](https://tech.co/news/square-squarespace-partnership-2019-11?re
 
 > _This should excite small and medium-sized businesses, as we think Square offers some of the best POS hardware on the market, while Squarespace is one of the best website builders and ecommerce platforms out there._
 
-![](https://cdn.substack.com/image/fetch/w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fbucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com%2Fpublic%2Fimages%2F883aafff-dd5f-4e67-bd06-00350afb8c8c_1484x486.png)
+![](/assets/posts/cash-app-as-a-super-app-sq/3bec65fdae.jpg)
 
 _(Wouldn’t even need to change the logos or names that much)_
+{: .caption}
 
 While Square has a strong ‘offline’ presence with its terminals and footprint in the retail and restaurant industries, it’s ‘online’ payments penetration leaves a lot to be desired.
 
@@ -154,7 +162,7 @@ Like how WeChat and Alipay have interoperable hardware all throughout China, man
 
 Adding the option for all Square PoS hardware to be able to accept payment via a Cash App QR code seems like a quick path to widespread merchant adoption.
 
-![](https://cdn.substack.com/image/fetch/w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fbucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com%2Fpublic%2Fimages%2F784e285d-e23e-43d5-afb7-441935054439_774x402.png)
+![](/assets/posts/cash-app-as-a-super-app-sq/49a0758bf2.jpg)
 
 Square already acts as the operating system for small and medium-sized in-person businesses throughout the US. Square’s merchant business offers a wide range of services including, but not limited to:
 
@@ -170,22 +178,23 @@ Square already acts as the operating system for small and medium-sized in-person
 \+ All their hardware devices (card reader, the terminal, the register)
 
 ![Graphical user interface, application
-Description automatically generated](https://cdn.substack.com/image/fetch/w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fbucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com%2Fpublic%2Fimages%2F0270dd1f-f85a-45b8-b96a-6cfbb53715de_930x601.png)
+Description automatically generated](/assets/posts/cash-app-as-a-super-app-sq/baf3efa3db.jpg)
 
 Grab and Gojek have both made merchants a core focus in terms of having a closed-loop system of people selling things, people delivering things, and people consuming things all while using their app’s native payment offerings.
 
 Square can capitalize on a similar flywheel in which more merchants using Square’s payment solutions means more opportunities to convert employees to set up direct deposit to the Cash App, which leads to:
 
-![](https://cdn.substack.com/image/fetch/w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fbucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com%2Fpublic%2Fimages%2F384db194-cf76-4639-b91a-405a120c6421_1600x1427.png)
+![](/assets/posts/cash-app-as-a-super-app-sq/7a1b8a5e68.jpg)
 
 _(Cut me some slack. I’m new to the [Sprezzatura charts](https://twitter.com/dwr/status/1296839956153774081?s=20&ref=ryanrodenbaugh.com))_
+{: .caption}
 
 ### **QR Codes**
 
 Generally, it seems like any previous ambitions Square had involving QR codes have been sped up as a result of COVID-19.
 
 ![Graphical user interface, website
-Description automatically generated](https://cdn.substack.com/image/fetch/w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fbucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com%2Fpublic%2Fimages%2F3d1aceef-454e-4359-8e9a-135cafbb0431_893x808.png)
+Description automatically generated](/assets/posts/cash-app-as-a-super-app-sq/a2dbcaa728.jpg)
 
 From Square’s [website](https://squareup.com/us/en/townsquare/qr-code-generator?ref=ryanrodenbaugh.com) in November 2020
 
@@ -196,7 +205,7 @@ When a customer scans a QR code from a Square point-of-sale device, they can ent
 As a response to COVID, it seems Square has also introduced self-serve ordering where a customer sits down, scans a code, and orders without talking to a server. This is done for safety reasons but could lead to an enduring behavior change for restaurant ordering.
 
 ![Website
-Description automatically generated](https://cdn.substack.com/image/fetch/w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fbucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com%2Fpublic%2Fimages%2F35290c9a-2002-4a07-a1d7-9a1317d85221_1299x647.png)
+Description automatically generated](/assets/posts/cash-app-as-a-super-app-sq/e8f6e5ec8f.jpg)
 
 Using the _Cash App Store_ as a benchmark, that same level of ease should be included for any merchants using Square’s PoS system with QR codes.
 
@@ -228,9 +237,10 @@ _(That precise flow is one I ran into at a fast-casual restaurant in Shenzhen, C
 
 Square’s adoption with millions of merchants, puts them in a particularly competitive position to drive change at scale for restaurants in the “post-COVID world”.
 
-![](https://cdn.substack.com/image/fetch/w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fbucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com%2Fpublic%2Fimages%2F185399ba-58dc-4ee6-9b52-5286b04a80eb_906x524.png)
+![](/assets/posts/cash-app-as-a-super-app-sq/cbe1a7af1d.jpg)
 
 [Source](https://www.flickr.com/photos/kongharald/33442101433?ref=ryanrodenbaugh.com)
+{: .caption}
 
 ### **Delivery:**
 
@@ -246,9 +256,10 @@ At present, there are two paths for merchants to manage delivery via Square:
 
 1.  A merchant’s Square terminal aggregates all the different delivery service APIs so that you don’t have a scenario like the photo below
 
-![](https://cdn.substack.com/image/fetch/w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fbucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com%2Fpublic%2Fimages%2Fa8718469-b1c0-43f7-816b-cbc42afb5792_620x465.png)
+![](/assets/posts/cash-app-as-a-super-app-sq/6c3916c9bf.jpg)
 
 ([Source](https://www.mercurynews.com/2018/02/06/heres-why-this-french-restaurant-owner-trashed-a-half-dozen-food-delivery-tablets/?ref=ryanrodenbaugh.com))
+{: .caption}
 
 1.  More interesting is the June 2020 announcement of “[On-Demand Delivery for Square Online Store sellers](https://squareup.com/us/en/press/on-demand-delivery-sos?ref=ryanrodenbaugh.com)”
 
@@ -262,7 +273,7 @@ Square grows with their merchants (and charges for value-added services). If a m
 
 Square is able to charge its standard processing fees, a flat $1.50 per on-demand delivery fee, AND commoditize the delivery aspect to companies that specialize in that. Interestingly, Square’s first partner on this is Postmates (not DoorDash/Caviar).
 
-![](https://cdn.substack.com/image/fetch/w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fbucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com%2Fpublic%2Fimages%2F16fdd62d-7af4-43d6-af30-02bdfbd08a58_3776x2655.png)
+![](/assets/posts/cash-app-as-a-super-app-sq/e00b1c1d73.jpg)
 
 While it would be a challenge for an established app like DoorDash to live on top of the Cash App, I could imagine the Cash App offering a “restaurant” tab in their app that shows you local restaurants (only those using Square Merchant services) and you can order, check out via Cash App, and have it delivered via a suite of competing delivery vendors (Postmates, Caviar) all within the Cash App.
 
@@ -275,7 +286,7 @@ I think it’s tough for any one of the delivery platforms to engender real cust
 While writing this I thought to myself, what would stop other neo-Banks from copying this playbook? Revolut, for example, has very public ambitions of being a “financial Super App”.
 
 ![Graphical user interface, application
-Description automatically generated](https://cdn.substack.com/image/fetch/w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fbucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com%2Fpublic%2Fimages%2F8e7d7b58-276d-406a-b0f0-a7c8251af14f_1179x549.png)
+Description automatically generated](/assets/posts/cash-app-as-a-super-app-sq/31e7079d41.jpg)
 
 However, what no other competitor has is an existing network of millions of merchants already using their payments services.
 
@@ -294,4 +305,5 @@ At a time when small and medium-sized businesses are struggling, the Cash App co
 
 If you liked this article, please consider giving it a “❤️” on Substack or sharing it with friends!
 
-## DM on X or Faracster if you would like to discuss any of these ideas (@ryanrodenbaugh)
+DM on X or Farcaster if you would like to discuss any of these ideas (@ryanrodenbaugh)
+{: .note}

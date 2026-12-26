@@ -25,4 +25,5 @@ Benefits I get from meditation (and that I broadly think 'Type A' people will en
 
 _P.S., There is a little bit of science dabbled throughout my above points, but mostly those are my anecdotal benefits from the practice._
 
-## DM on X or Faracster if you would like to discuss any of these ideas (@ryanrodenbaugh)
+DM on X or Farcaster if you would like to discuss any of these ideas (@ryanrodenbaugh)
+{: .note}
