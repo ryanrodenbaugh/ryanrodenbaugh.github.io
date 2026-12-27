@@ -9,20 +9,20 @@ _This post originally appeared on Substack as a part of my newsletter, [**East M
 
 Follow me on Twitter: @ryanrodenbaugh
 
-### Today’s Rundown
+## Today’s Rundown
 
 1.  A history of peer-to-peer (P2P) lending and financial bubbles in China
 2.  An overview of Lufax, which survived the bubble and just went public in the US
 
 The history of P2P lending in China is riddled with conflicting information, tough to understand regulations, and many pieces are still unfolding
 
-### Introduction
+## Introduction
 
 On October 29, 2020, [Lufax](https://finance.yahoo.com/quote/LU/?ref=ryanrodenbaugh.com), a Chinese online lender, raised $2.4 billion in one of 2020’s largest U.S. IPOs. The company is valued at $40 billion+.
 
 The 13-years between the start of the peer-to-peer (P2P) lending industry in China and the Lufax IPO are a true rollercoaster.
 
-![](/assets/posts/a-history-of-china-s-p2p-bubble-and-lufax/5fd5c4bd52.jpg)
+![Chart of the number of P2P lending firms in China, peaking in 2017](/assets/posts/a-history-of-china-s-p2p-bubble-and-lufax/5fd5c4bd52.webp){: width="680" height="340"}
 
 Compiled #s from 6 sources
 {: .caption}
@@ -58,11 +58,11 @@ At its height, Ezubo had raised RMB 59 billion (US$9 billion) from nearly 1,000,
 
 As the Beijing police said:
 
-> _“Ezubo had lured investors with promises of high-interest payouts from leasing projects. It quoted company officials saying 95% of the advertised investment projects were falsified and calling Ezubo “a downright Ponzi scheme.”_
+> “Ezubo had lured investors with promises of high-interest payouts from leasing projects. It quoted company officials saying 95% of the advertised investment projects were falsified and calling Ezubo “a downright Ponzi scheme.”
 
 As the WSJ showed at the time, investors lined up at government offices to try and get recourse for their lost funds
 
-![](/assets/posts/a-history-of-china-s-p2p-bubble-and-lufax/7cb1a38fda.jpg)
+![Ezubo investors lined up beside police in Beijing](/assets/posts/a-history-of-china-s-p2p-bubble-and-lufax/7cb1a38fda.webp){: width="680" height="452"}
 
 Today, Ezubo’s founders are serving life sentences in prison while 25 former employees are serving sentences of 3-15 years. At the time of arrest, the company had failed to meet repayments on RMB 38 billion (US$5.7 billion).
 
@@ -81,7 +81,7 @@ Ezubo seemed to be a case of #2.
 
 Again, from the [WSJ](https://www.wsj.com/articles/china-calls-lending-platform-ezubo-a-7-6-billion-ponzi-scheme-1454313780?ref=ryanrodenbaugh.com):
 
-> _“prosecutors said that Ezubo didn’t invest the money it collected, but rather used it to pay down earlier debt—and to fund lavish lifestyles for \[the CEO\] and several female executives. **Mr. Ding \[the CEO\] allegedly gave one favored colleague a 130 million-yuan ($19.7 million) villa in Singapore, a pink diamond worth 12 million-yuan ($1.8 million), luxury cars and 550 million yuan ($82.5 million) in cash.**”_
+> “prosecutors said that Ezubo didn’t invest the money it collected, but rather used it to pay down earlier debt—and to fund lavish lifestyles for \[the CEO\] and several female executives. **Mr. Ding \[the CEO\] allegedly gave one favored colleague a 130 million-yuan ($19.7 million) villa in Singapore, a pink diamond worth 12 million-yuan ($1.8 million), luxury cars and 550 million yuan ($82.5 million) in cash.**”
 
 **Really**, not even trying.
 
@@ -129,7 +129,7 @@ And then most recently, Lufax ([NYSE: LU](https://www.google.com/finance/quote/L
 
 Yirendai, PPDAI, and Qudian — which all went public between 2015 and 2017 — are down between 80-100% from their 2017 highs.
 
-![](/assets/posts/a-history-of-china-s-p2p-bubble-and-lufax/ba9dd73605.jpg)
+![Stock chart of steep price declines from 2017 to 2020](/assets/posts/a-history-of-china-s-p2p-bubble-and-lufax/ba9dd73605.webp){: width="680" height="392"}
 
 Lufax is impressive in its ability to go through several reinventions to be able to thrive in a way that the other companies above have not been able to, but it still faces steep headwinds.
 
@@ -148,7 +148,7 @@ These included:
 1.  WenYing-An-e - an unsecured P2P loan with an average maturity of 1-3 years, a minimum investment amount of $1,500, and a project annualized interest rate of 7.84%+
 2.  WenYing-AnYe - a “real-estate-mortgaged” investment product with an average maturity of 3-12 months, an investment minimum of $37,500, and a projected interest rate of 7.5%-7.8%
 
-![](/assets/posts/a-history-of-china-s-p2p-bubble-and-lufax/65024754e4.jpg)
+![Chinese advertisement for a Lufax investment service](/assets/posts/a-history-of-china-s-p2p-bubble-and-lufax/65024754e4.webp){: width="680" height="175"}
 
 1.  FuYing RenSheng – An investment product for senior citizens with a minimum investment amount of $150, a projected annual rate of return of 5.5%, and a 3-12-month duration
 2.  “Exclusive Wealth Management” – An investment product for preferred members with a 15K minimum, 1-12-month duration, and expected annual returns of 15-20%.
@@ -163,21 +163,21 @@ In 2017 when the Chinese government added requirements that businesses become me
 
 As shown below, starting in 2017, the percentage of loans funded by Lufax vs third-parties went from about 50/50 in 2017 to nearly 100/0 in 2019.
 
-![](/assets/posts/a-history-of-china-s-p2p-bubble-and-lufax/7e85ea2932.jpg)
+![Table of Lufax retail credit and wealth management metrics](/assets/posts/a-history-of-china-s-p2p-bubble-and-lufax/7e85ea2932.webp){: width="680" height="269"}
 
 Source: Public filings
 {: .caption}
 
 **Today, Lufax is the second largest (non-bank) provider of consumer and small business loans in China, behind only Ant Group.**
 
-![](/assets/posts/a-history-of-china-s-p2p-bubble-and-lufax/382f3b8815.jpg)
+![Ranking of non-traditional lenders in retail and small business credit](/assets/posts/a-history-of-china-s-p2p-bubble-and-lufax/382f3b8815.webp){: width="680" height="262"}
 
 Source: Oliver Wyman report cited in Lufax public filings
 {: .caption}
 
 **In the (non-bank) wealth management business, they are the third-largest in China behind Ant Group and Tencent’s Licaitong (both covered in earlier issues on [Ant](https://eastmeetswest.substack.com/p/understanding-ant-group?ref=ryanrodenbaugh.com) and [WeChat](https://eastmeetswest.substack.com/p/wechat-part-2?ref=ryanrodenbaugh.com)).**
 
-![](/assets/posts/a-history-of-china-s-p2p-bubble-and-lufax/c8a7fffa90.jpg)
+![Ranking of non-traditional wealth managers by client assets](/assets/posts/a-history-of-china-s-p2p-bubble-and-lufax/c8a7fffa90.webp){: width="680" height="119"}
 
 Source: Oliver Wyman report cited in Lufax public filings
 {: .caption}
@@ -190,7 +190,7 @@ The worst dimension on which Lufax is different than the FinTech offerings from 
 
 Lufax employs about 5x as many total employees as Ant does with most of them in sales and marketing. Lufax also employs only about 1/10 the number of tech and R&D employees as Ant Group does.
 
-![](/assets/posts/a-history-of-china-s-p2p-bubble-and-lufax/932981744b.jpg)
+![Table comparing Ant Group and Lufax headcount by function](/assets/posts/a-history-of-china-s-p2p-bubble-and-lufax/932981744b.webp){: width="680" height="235"}
 
 Source: Each company’s public filings
 {: .caption}
@@ -207,7 +207,7 @@ The direct sales seem to work though, with 45% of Lufax’s 2019 loans (USD $33 
 
 Generally good for companies like Lufax is the fact that household debt is quickly rising in China. The increased propensity for consumers in China to take on debt along with small businesses potentially needing loans while rebounding from COVID could be a boon for Lufax’s business.
 
-![](/assets/posts/a-history-of-china-s-p2p-bubble-and-lufax/3dfe318968.jpg)
+![Chart of household debt in China and the US](/assets/posts/a-history-of-china-s-p2p-bubble-and-lufax/3dfe318968.webp){: width="680" height="445"}
 
 [Source: Rhodium Group](https://rhg.com/research/china-household-debt/?ref=ryanrodenbaugh.com#:~:text=China's%20recent%20household%20debt%20expansion,2008.)
 {: .caption}

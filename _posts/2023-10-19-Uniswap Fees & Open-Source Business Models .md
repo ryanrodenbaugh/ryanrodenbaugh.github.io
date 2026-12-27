@@ -22,7 +22,7 @@ Uniswap Labs's clear ownership of the frontend and mobile wallet has not stopped
 
 In the crypto industry, there is a lack of precedent for a Labs company charging for services on top of an open-source protocol they also built. This makes it challenging to determine the correct approach. To make an informed judgment, let's explore the historical open-source business models and their relevance to crypto.
 
-![(Mock Up. Not real, obviously)](/assets/posts/uniswap-fees-open-source-business-models/1616e505df.jpg)
+![(Mock Up. Not real, obviously)](/assets/posts/uniswap-fees-open-source-business-models/1616e505df.webp){: width="455" height="560"}
 
 (Mock Up. Not real, obviously)
 {: .caption}
@@ -37,9 +37,10 @@ Types of Open Source Contributions:
 
 Open-source projects can be categorized into four buckets:
 
-![(Many of the ideas in this section come from Working in Public: The Making and Maintenance of Open Source Software by Nadia Eghbal, which I would recommend!)](/assets/posts/uniswap-fees-open-source-business-models/5e90cd647c.png)
+![(Many of the ideas in this section come from Working in Public: The Making and Maintenance of Open Source Software by Nadia Eghbal, which I would recommend!)](/assets/posts/uniswap-fees-open-source-business-models/5e90cd647c.webp){: width="680" height="297"}
 
 *(Many of the ideas in this section come from Working in Public: The Making and Maintenance of Open Source Software by Nadia Eghbal, which I would recommend!)*
+{: .caption}
 
 Most crypto projects aspire to be federations (which are characterized as being many-to-many interactions) but get stuck relying on one core team and wind up as stadiums (or worse, toys). 
 
@@ -69,7 +70,7 @@ The software that perhaps best embodies the term "open source" is Bitcoin. With 
 
 This feels unique to Bitcoin given how many businesses drive revenue from Bitcoin (Square, Bitmex, Coinbase) or where individuals have had massive wealth generated as a result of Bitcoin (Chaincode, Brink). There are decent financial incentives to fund continued development. But it is still far from perfect.
 
-![(Source)](/assets/posts/uniswap-fees-open-source-business-models/e654e54bbd.jpg)
+![(Source)](/assets/posts/uniswap-fees-open-source-business-models/e654e54bbd.webp){: width="475" height="192"}
 
 ([Source](https://twitter.com/mikeinspace/status/1469377581015355397))
 {: .caption}
@@ -107,7 +108,7 @@ Over the past 20 years though this has begun to change with a flourishing in OSS
 
 Diving into commercialization efforts, [a16z lays out](https://future.a16z.com/open-source-community-commercialization/) the three stages:
 
-![Uniswap Fees & Open-Source Business Models ](/assets/posts/uniswap-fees-open-source-business-models/145f53f90b.jpg)
+![Andreessen Horowitz slide on open source through the ages](/assets/posts/uniswap-fees-open-source-business-models/145f53f90b.webp){: width="680" height="382"}
 
 ### Open Source 0.0 - The Free Software Era (the 1970s-1990s)
 
@@ -146,7 +147,7 @@ For example, WordPress doesn't have a token that needs to accrue value. From a "
 
 This is a legitimate challenge if the same team is responsible for the maximization of the company equity value and the token value. Inevitably, there will be a conflict. 
 
-![Source](/assets/posts/uniswap-fees-open-source-business-models/cc6967402d.jpg)
+![Source](/assets/posts/uniswap-fees-open-source-business-models/cc6967402d.webp){: width="593" height="372"}
 
 [Source](https://twitter.com/RyanRodenbaugh/status/1661555180737908740)
 {: .caption}
@@ -195,7 +196,7 @@ The Oku UI has far more capabilities than the Uniswap.org UI and will potentiall
 
 In 2021, Compound Labs launched Compound Treasury, which was intended to be a bridge for non-crypto financial institutions to use protocols like Compound. While this product did not take off, the spirit of it was great and conceptually was the best attempt I've seen to build a business on top of a protocol that "grows the pie". 
 
-![Uniswap Fees & Open-Source Business Models ](/assets/posts/uniswap-fees-open-source-business-models/2e6d24f41e.jpg)
+![Current tweet about its Compound Treasury partnership](/assets/posts/uniswap-fees-open-source-business-models/2e6d24f41e.webp){: width="598" height="381"}
 
 For example, Current (a NeoBank app in the US) was going to give users access to Compound yields by integrating with Compound Treasury. This, on net, leads to more users, more deposits, and would be a huge win for the protocol. 
 

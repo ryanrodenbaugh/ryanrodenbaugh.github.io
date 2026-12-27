@@ -9,7 +9,7 @@ _This post originally appeared on Substack as a part of my newsletter, [East Mee
 
 Coupang’s S1 presents a compelling and succinct mission:
 
-> _To create a world where customers wonder ‘How did I ever live without Coupang?’_
+> To create a world where customers wonder ‘How did I ever live without Coupang?’
 
 This one will live in my ‘_memorable mission bank_’ along with other companies whose missions’ you can probably recall without searching (Google, Stripe, SpaceX, Amazon)
 
@@ -17,13 +17,13 @@ Coupang is Korea’s first real blockbuster startup, 2021’s largest US IPO so 
 
 Reminiscent of Amazon’s core business, Coupang is a complex logistics organization that makes its money through e-commerce and on-demand delivery. Coupang is probably what Amazon would have been if it were founded during the mobile era. To use western analogs, Coupang’s is a combination of Amazon (e-commerce, proprietary logistics) + DoorDash (food and on-demand delivery) + Instacart (groceries).
 
-### **Fast facts:**
+## Fast facts
 
 -   The company is Korea’s third-largest employer. As of November 2020, they [employed](http://www.businesskorea.co.kr/news/articleView.html?idxno=55293&ref=ryanrodenbaugh.com) 43,171 people. They added 12,277 jobs in the first half of 2020, [offsetting](http://www.businesskorea.co.kr/news/articleView.html?idxno=51168&ref=ryanrodenbaugh.com) the 11,880 jobs lost in Korea due to COVID. Coupang’s drivers are full-time employees of the company
--   COVID lead to a breakout year with net retail sales going from US$5.7bn in 2019 —> US$11bn in 2020
+-   COVID lead to a breakout year with net retail sales going from US$5.7bn in 2019 → US$11bn in 2020
 -   They count roughly 33% of Korea’s adult population as customers / 30% of the country’s internet buyers
 
-### **What they’re known for:**
+## What they’re known for
 
 -   “Dawn and Same-Day Delivery” – Order as late as midnight, have items (including groceries) on your doorstep before 7 am
 -   Free next-day (or faster!) delivery for nearly 100% of orders
@@ -33,37 +33,37 @@ Reminiscent of Amazon’s core business, Coupang is a complex logistics organiza
 -   Rocket WOW Membership (a la Amazon Prime): offering free shipping, free returns, and same-day/one-day delivery for $2.50/month
 -   Coupang Pay - a newer payment offering to make in-app payments more convenient
 
-### **Quick Data:**
+## Quick Data
 
-#### Active customers:
+### Active customers
 
 -   2018: 9,163
 -   2019: 11,791
 -   2020: 14,850
 
-#### Net Revenues per active customer (USD)
+### Net Revenues per active customer (USD)
 
 -   2018: $127
 -   2019: $161
 -   2020: $256
 
-#### Net Sales (USD, in thousands):
+### Net Sales (USD, in thousands)
 
 -   2018: 3,779,129
 -   2019: 5,787,090
 -   2020: 11,045,096
 
-#### Net Profit/Loss (USD, in thousands):
+### Net Profit/Loss (USD, in thousands)
 
 -   2018: (1,097,532)
 -   2019: (698,799)
 -   2020: (474,895)
 
-### **History**
+## History
 
 Coupang was founded in 2010 by Bom Kim after dropping out of HBS in the same year.
 
-![Bom Kim - TechTycoons](/assets/posts/the-coupang-ipo/f4456868d9.jpg)
+![Bom Kim - TechTycoons](/assets/posts/the-coupang-ipo/f4456868d9.webp){: width="680" height="453"}
 
 Kim’s story reminds me of Gojek’s Nadiem Makarim (HBS ’11) and Grab’s Anthony Tan (HBS ’11) who had similar stories of being at HBS, seeing the innovation American companies like Uber, DoorDash, Amazon, etc., and deciding to bring that back to their respective home countries.
 
@@ -81,7 +81,7 @@ By 2015, the company had raised about US$400mm, crossed US$1bn in sales, and was
 
 It’s at this point that people (investors, the media, consumers) began drawing comparisons to Amazon. Coupang embarked on building their own logistics network, called Rocket Delivery so that they could “delight customers” by owning the experience end-to-end and guaranteeing delivery times. Kim recounted this period and shift by [saying](https://www.cnbc.com/2019/12/04/coupang-harvard-dropout-bom-kim-built-koreas-most-valuable-start-up.html?ref=ryanrodenbaugh.com):
 
-> _“What seemed like a curse at that time — that we had to build this entire infrastructure, and build the technology to integrate it all, end-to-end, by ourselves, from scratch — ended up becoming a huge blessing,”_
+> “What seemed like a curse at that time — that we had to build this entire infrastructure, and build the technology to integrate it all, end-to-end, by ourselves, from scratch — ended up becoming a huge blessing,”
 
 Rocket Delivery is one of the core differentiators of Coupang that has allowed them to surpass the competition. Coupang’s CEO has referred to the Rocket **Deliverymen** as ‘the weapon that Amazon doesn’t have’. In the early [days](https://restofworld.org/2020/the-cost-of-convenience/?ref=ryanrodenbaugh.com), “to win over female customers in their 20s and 30s — a key demographic — Coupang Men handed out flowers and handwritten cards, snapped photos of packages to confirm delivery, and would know not to ring the doorbell at homes with babies.”
 
@@ -93,13 +93,13 @@ One of the reasons Coupang is able to offer its customers such crazy delivery sp
 
 As Goodwater highlights, “So while South Korea has the same amount of land as Indiana, its actual usable land area is actually closer to that of Rhode Island.”
 
-### **Korea and Super Apps?**
+## Korea and Super Apps?
 
 While on the surface, Korea is a small country (population of 50mm), the opportunity reminds me of a question I received from a reader a while back.
 
 A subscriber asked,
 
-> _“what is the scale of the market that makes sense as a precondition to build a SuperApp or at least worthwhile in the direction of SuperApp? US, China and Southeast Asia are large markets. What about Israel, Italy or Korea? Are these markets big enough to sustain SuperApp to make the investment in building one worthwhile?”_
+> “what is the scale of the market that makes sense as a precondition to build a SuperApp or at least worthwhile in the direction of SuperApp? US, China and Southeast Asia are large markets. What about Israel, Italy or Korea? Are these markets big enough to sustain SuperApp to make the investment in building one worthwhile?”
 
 I responded:
 
@@ -123,7 +123,7 @@ While Coupang isn’t a Super App in the way we’ve described other apps in thi
 
 Most notably, Coupang is missing a prevalent payment system for its home country. It does operate a ‘one-tap’ pay product, but that is more along the lines of what you’d find in Amazon’s app (i.e., can be used within its closed ecosystem) and not a generalized payments product like AliPay, WeChat Pay, Grab Pay, etc. that can be used at merchants all over the home country. I don’t know enough about Korea to write intelligently about whether or not the market is primed for Coupang to offer that service, but it does not seem as if any other digital player has won that market.
 
-![](/assets/posts/the-coupang-ipo/bfb2d18c50.jpg)
+![Chart of most used payment apps in South Korea](/assets/posts/the-coupang-ipo/bfb2d18c50.webp){: width="680" height="483"}
 
 Source: [Statistia](https://www.statista.com/statistics/1061986/south-korea-most-commonly-used-mobile-payment-providers/?ref=ryanrodenbaugh.com)
 {: .caption}
@@ -134,7 +134,7 @@ Data from Statista [shows](https://www.statista.com/statistics/1061986/south-kor
 
 As we’ve described Super Apps in the past in this newsletter, Kakao and Naver seem to be the only companies that meet that bar, but it’s not a clear-cut winner in the same ways we’ve discussed other apps. We should not rule out Coupang’s ability to become a Super App, but it is not a clearly stated goal for the company.
 
-### **Softbank’s Big Win**
+## Softbank’s Big Win
 
 Masa got a nice section in my piece on [Ant Group](https://eastmeetswest.substack.com/p/understanding-ant-group?ref=ryanrodenbaugh.com) and he is worth highlighting again today.
 
@@ -154,21 +154,21 @@ Let’s not forget DoorDash, Grab, Didi, and many others.
 
 In speaking to Barron’s, Lydia Jett (Softbank’s rep on the Coupang board) said:
 
-> _SoftBank did not sell any shares in the offering, and Jett says in an interview with Barron’s that the company intends to be a long-term investor, as it has been with Alibaba. More than 20 years after its initial investment, SoftBank’s remains the single largest holder in Alibaba._
+> SoftBank did not sell any shares in the offering, and Jett says in an interview with Barron’s that the company intends to be a long-term investor, as it has been with Alibaba. More than 20 years after its initial investment, SoftBank’s remains the single largest holder in Alibaba.
 
 💎🤚🏻💎
 
-### **X for Country**
+## X for Country
 
 The #1 reason I wanted to write about Asian tech companies was I believed it would be helpful for people in the west to understand the business models of Asian technology companies. I think my issue on [Tencent Music](https://eastmeetswest.substack.com/p/tencent-music?ref=ryanrodenbaugh.com) was the best version of this.
 
 From the East Meets West [about page](https://eastmeetswest.substack.com/about?ref=ryanrodenbaugh.com):
 
-> _In Zero to One, Peter Thiel said, "The easiest way for China to grow is to relentlessly copy what has already worked in the West.”_
+> In Zero to One, Peter Thiel said, "The easiest way for China to grow is to relentlessly copy what has already worked in the West.”
 > 
-> _At some point, that was true._
+> At some point, that was true.
 > 
-> _However, I don’t think it’s true anymore. Already, Western technology companies, especially consumer-focused companies, are looking to China and SEA to copy ideas coming from Asia’s best entrepreneurs._
+> However, I don’t think it’s true anymore. Already, Western technology companies, especially consumer-focused companies, are looking to China and SEA to copy ideas coming from Asia’s best entrepreneurs.
 > 
 > _**More often, we will see western technology companies “relentlessly copy what has already worked in the \[East\]”**_
 
@@ -182,7 +182,7 @@ Harkening back to Rocket Internet, there is something to be said for companies t
 
 In recent YC batches, you see a lot of ‘X for Country’ and even though Rocket Internet was viewed as a copycat in its heyday, there is a lot of validity to this strategy.
 
-### Coupang’s Future:
+## Coupang’s Future
 
 There are many reasons to be a long-term optimist on Coupang. As one Seeking Alpha writer [highlights](https://seekingalpha.com/article/4406367-coupang-beat-amazon-in-south-korea-lucrative-investment?ref=ryanrodenbaugh.com):
 

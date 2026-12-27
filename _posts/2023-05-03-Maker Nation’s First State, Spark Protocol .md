@@ -36,7 +36,7 @@ A key aspect of this plan is shifting much of MakerDAO's complexity away from th
 
 SubDAOs are smaller, specialized DAOs that maintain strong connections to the MakerDAO core. Crucially, these SubDAOs can also launch their own tokens, creating new incentive opportunities for users and additional potential for builders.
 
-![Source](/assets/posts/maker-nation-s-first-state-spark-protocol/e82f5713d9.jpg)
+![Source](/assets/posts/maker-nation-s-first-state-spark-protocol/e82f5713d9.webp){: width="517" height="128"}
 
 [Source](https://forum.makerdao.com/t/the-simple-pitch-for-metadaos/15865?u=ryanrodenbaugh)
 {: .caption}
@@ -67,7 +67,7 @@ Spark Protocol will grow the DAI supply by treating DAI as a 'first-class citize
 
 Spark will have its own lending engine and be connected to MakerDAO via a [D3M](https://github.com/makerdao/dss-direct-deposit#direct-deposit-module-for-maker). Spark's goal is not to replace Maker core vaults, but to provide an option for users who want to lend out their collateral for more yield.
 
-![Source](/assets/posts/maker-nation-s-first-state-spark-protocol/520d31c8a6.jpg)
+![Source](/assets/posts/maker-nation-s-first-state-spark-protocol/520d31c8a6.webp){: width="680" height="275"}
 
 [Source](https://forum.makerdao.com/t/announcing-phoenix-labs-and-spark-protocol/19731)
 {: .caption}
@@ -80,9 +80,9 @@ With the [DSR](https://vote.makerdao.com/polling/QmV3oNeX) currently sitting at 
 
 Compare this to, for example, the borrow costs for stables on AAVE V3
 
-![Maker Nation’s First State, Spark Protocol ](/assets/posts/maker-nation-s-first-state-spark-protocol/a8b862783b.jpg)
+![Maker Nation’s First State, Spark Protocol ](/assets/posts/maker-nation-s-first-state-spark-protocol/a8b862783b.webp){: width="680" height="128"}
 
-![Maker Nation’s First State, Spark Protocol ](/assets/posts/maker-nation-s-first-state-spark-protocol/00321a70cf.jpg)
+![Maker Nation’s First State, Spark Protocol ](/assets/posts/maker-nation-s-first-state-spark-protocol/00321a70cf.webp){: width="680" height="36"}
 
 To understand how this all fits together and grasp the broader vision of what makes SubDAOs and Spark Protocol exciting, let's go back to 2021.
 
@@ -107,21 +107,21 @@ With new products including EtherDAI and Spark Protocol on the horizon, we’re 
 
 Almost exactly one year after Mariano’s initial post, he revisited the idea of “Maker Nation” in the context of AAVE’s stablecoin, GHO.
 
-![Maker Nation’s First State, Spark Protocol ](/assets/posts/maker-nation-s-first-state-spark-protocol/7ae0a4f6f6.jpg)
+![Maker Nation’s First State, Spark Protocol ](/assets/posts/maker-nation-s-first-state-spark-protocol/7ae0a4f6f6.webp){: width="602" height="560"}
 
 He further expands on his argument and ultimately hints at what Spark would announce a few months later:
 
-![Maker Nation’s First State, Spark Protocol ](/assets/posts/maker-nation-s-first-state-spark-protocol/9c60a49391.jpg)
+![Maker Nation’s First State, Spark Protocol ](/assets/posts/maker-nation-s-first-state-spark-protocol/9c60a49391.webp){: width="680" height="267"}
 
 While the term 'Super App' is overused, Mariano envisioned MakerDAO as a comprehensive suite of financial protocols and applications with all value flowing back to $MKR holders.
 
 These ideas would eventually be codified via the Constitution and Endgame plan, with Spark being a step towards multiple semi-independent brands and protocols building while still connected to Maker Nation.
 
-![Maker Nation’s First State, Spark Protocol ](/assets/posts/maker-nation-s-first-state-spark-protocol/fccba1669c.jpg)
+![Maker Nation’s First State, Spark Protocol ](/assets/posts/maker-nation-s-first-state-spark-protocol/fccba1669c.webp){: width="680" height="427"}
 
 According to Mariano, it seems Spark is on the right track. At the very least, it got him back on the forums!
 
-![Maker Nation’s First State, Spark Protocol ](/assets/posts/maker-nation-s-first-state-spark-protocol/21ca144959.jpg)
+![Maker Nation’s First State, Spark Protocol ](/assets/posts/maker-nation-s-first-state-spark-protocol/21ca144959.webp){: width="680" height="190"}
 
 ## What Makes Money in DeFi?
 
@@ -139,11 +139,11 @@ The sectors that generate the most revenue (and retain the most earnings*) are:
 
 As Steakhouse Financial highlights in MakerDAO: 2022 Financial Results and Retrospective, MakerDAO earned 65mm in revenues in 2022, with 46mm worth of expenses.
 
-![Maker Nation’s First State, Spark Protocol ](/assets/posts/maker-nation-s-first-state-spark-protocol/c475a92982.jpg)
+![Maker Nation’s First State, Spark Protocol ](/assets/posts/maker-nation-s-first-state-spark-protocol/c475a92982.webp){: width="680" height="248"}
 
 MakerDAO is one of the few (if not the only) crypto protocols with positive net earnings (especially when considering token spend).  This [analysis](https://newsletter.banklesshq.com/p/which-defi-protocols-are-profitable) from Bankless is a bit old but is still directionally accurate.
 
-![Maker Nation’s First State, Spark Protocol ](/assets/posts/maker-nation-s-first-state-spark-protocol/1f7fbf7e4c.png)
+![Maker Nation’s First State, Spark Protocol ](/assets/posts/maker-nation-s-first-state-spark-protocol/1f7fbf7e4c.webp){: width="680" height="355"}
 
 MakerDAO is unique in that it has generated fees for years without token emissions. This has allowed it to build a significant economic moat, which could enable it to add higher-margin businesses like Spark Protocol.
 
@@ -187,7 +187,7 @@ SubDAOs create both new “economics” and incentives for people who want to bu
 
 SubDAOs open up space for talented teams to come in and build something that capitalizes on MakerDAO’s structural advantages. They leverage MakerDAO’s network to get off the ground and incentivize new users with new tokens without diluting $MKR holders.
 
-![Source](/assets/posts/maker-nation-s-first-state-spark-protocol/b4c295e605.jpg)
+![Source](/assets/posts/maker-nation-s-first-state-spark-protocol/b4c295e605.webp){: width="416" height="560"}
 
 [Source](https://medium.com/pov-crypto/makerdao-the-decentralized-global-reserve-bank-98e174a53369)
 {: .caption}

@@ -25,7 +25,7 @@ This article will focus a lot on WhatsApp and other Facebook attempts at buildin
 
 ## “The Facebook Company”
 
-![](/assets/posts/aspiring-super-app-series-1-whatsapp-facebook/cf3cc4cf50.jpg)
+![Facebook company logo with its family of apps](/assets/posts/aspiring-super-app-series-1-whatsapp-facebook/cf3cc4cf50.webp){: width="450" height="85"}
 
 The company that has the most public ambitions to become a Super App is The Facebook Company (yes, that’s what it calls itself now) along with many of its subsidiary properties.
 
@@ -65,7 +65,7 @@ As [Bloomberg](https://www.bloomberg.com/news/features/2017-06-28/tencent-rules-
 
 > “In early 2014, **Tencent was interested in buying the messaging service [WhatsApp](https://www.bloomberg.com/quote/0350539Z:US?ref=ryanrodenbaugh.com).** An acquisition would have shocked the world and given Tencent immediate global reach. But as they neared the final stages of an agreement, \[Pony Ma, Tencent’s Co-founder/CEO\], who took an interest in the deal, had to undergo back surgery, which delayed a visit to Silicon Valley to negotiate with founder Jan Koum. Mark Zuckerberg then swooped in and [acquired](https://www.bloomberg.com/news/articles/2014-02-19/facebook-buys-mobile-messenger-whatsapp-for-19-billion?ref=ryanrodenbaugh.com) WhatsApp for $19 billion, more than twice what Tencent had considered paying.”
 
-![](/assets/posts/aspiring-super-app-series-1-whatsapp-facebook/e34b046e64.gif)
+![The Godfather scene captioned with an offer he can't refuse](/assets/posts/aspiring-super-app-series-1-whatsapp-facebook/e34b046e64.webp){: width="244" height="260"}
 
 It’s possible that the deal would not have happened, but WhatsApp would have been the perfect acquisition for Tencent. As WeChat struggled to expand globally, WhatsApp would have been the unlock for Tencent’s ambitions outside of China.
 
@@ -83,7 +83,7 @@ While WhatsApp has more global users than WeChat (2 billion for WhatsApp vs 1.2 
 
 As far back as 2018, WhatsApp had a peer-to-peer payment [functionality](https://techcrunch.com/2018/02/08/whatsapp-has-launched-person-to-person-payments-into-beta-in-india/?ref=ryanrodenbaugh.com) within WhatsApp for Indian users. Today, WhatsApp is running many financial pilots in India [including](https://techcrunch.com/2020/07/22/whatsapp-to-pilot-projects-to-deliver-credit-insurance-and-pension-to-users-in-india/?ref=ryanrodenbaugh.com) “offer credit, insurance, and pension products to lower-income individuals and those in rural areas in India and help to digitize local small and medium-sized businesses.”
 
-![](/assets/posts/aspiring-super-app-series-1-whatsapp-facebook/413c946ce4.jpg)
+![Webex slide on WhatsApp's partnership plans](/assets/posts/aspiring-super-app-series-1-whatsapp-facebook/413c946ce4.webp){: width="680" height="375"}
 
 ([Source](https://techcrunch.com/2020/07/22/whatsapp-to-pilot-projects-to-deliver-credit-insurance-and-pension-to-users-in-india/?ref=ryanrodenbaugh.com))
 {: .caption}
@@ -98,7 +98,7 @@ WhatsApp Business launched in January 2018 and by January 2019 had [5M businesse
 
 By July of 2020, WhatsApp said the number of businesses using it had grown 10x to [50M businesses](https://blog.whatsapp.com/new-ways-to-reach-a-business-on-whatsapp?ref=ryanrodenbaugh.com) with [15M](https://tech.economictimes.indiatimes.com/news/mobile/whatsapp-for-business-now-has-15-million-users-in-india/76876501?utm_source=Tech+in+Asia+Main+List&utm_campaign=23ac657833-20200710_Daily_nonsub_news&utm_medium=email&utm_term=0_7f08f27dbf-23ac657833-53107369&goal=0_7f08f27dbf-23ac657833-53107369&mc_cid=23ac657833) of those users in India. They also announced a business push to allow users to scan QR codes to interact with businesses along with allowing businesses to display catalogs of their inventory on WhatsApp (and making that sharable to other FB-owned platforms like Facebook.com and Instagram).
 
-![](/assets/posts/aspiring-super-app-series-1-whatsapp-facebook/b5e3c0cbdb.jpg)
+![WhatsApp Business app page with a sample bakery catalog](/assets/posts/aspiring-super-app-series-1-whatsapp-facebook/b5e3c0cbdb.webp){: width="680" height="368"}
 
 In absolute numbers, India is the world’s second most unbanked country (with 191 million adults without a bank account). As a percentage of its total population, that’s only about 11% though, which is not too high. The growth in banked % of the population is in part due to drastic measures from the government to decrease the country’s reliance on cash (via the controversial process of [demonetization](https://www.strategy-business.com/article/What-Happened-after-India-Eliminated-Cash?gko=1fea8&ref=ryanrodenbaugh.com)).
 
@@ -128,7 +128,7 @@ In Brazil, Facebook has enabled P2P transactions, using, as Mark [says](https://
 
 They’re also allowing individuals to make payments within WhatsApp chat with small businesses’ WhatsApp business accounts (photo on the right below)
 
-![](/assets/posts/aspiring-super-app-series-1-whatsapp-facebook/764359ece7.jpg)
+![WhatsApp chats with in-app payments in Brazilian reais](/assets/posts/aspiring-super-app-series-1-whatsapp-facebook/764359ece7.webp){: width="560" height="560"}
 
 In WhatsApp dominated markets like India and Brazil, **there are standalone businesses building their companies on-top of WhatsApp**. Some examples include:
 
@@ -172,7 +172,7 @@ Facebook likely did not have the opportunity to invest in a ride-hailing company
 
 Something I should have mentioned earlier… Here’s the [list](https://www.internetworldstats.com/top20.htm?ref=ryanrodenbaugh.com) of countries with the highest number of internet users.
 
-![](/assets/posts/aspiring-super-app-series-1-whatsapp-facebook/8009a40ba1.png)
+![Chart of the top 20 countries by internet users, 2019](/assets/posts/aspiring-super-app-series-1-whatsapp-facebook/8009a40ba1.png){: width="380" height="560"}
 
 Since Facebook/WhatsApp has no real entry point into China, India and Brazil make a lot of sense.
 
@@ -182,7 +182,7 @@ As far back as 2015, Messenger attempted to add Super App functionality. At the 
 
 I just spent 10 minutes digging through all the settings and extra features in Messenger and I don’t think the feature still exists.
 
-![](/assets/posts/aspiring-super-app-series-1-whatsapp-facebook/55b6451635.png)
+![Uber logo beside the Facebook Messenger icon](/assets/posts/aspiring-super-app-series-1-whatsapp-facebook/55b6451635.webp){: width="680" height="329"}
 
 But it’s an idea of what Messenger as a Super App could look like.
 
@@ -190,7 +190,7 @@ As I alluded to earlier, Messenger is a bigger platform than I recognized. In Ja
 
 Even though Facebook Messenger is still growing, it is losing its #1 position in many markets, in all [cases](https://www.similarweb.com/corp/blog/mobile-messaging-app-map-january-2019/?ref=ryanrodenbaugh.com) to… WhatsApp.
 
-![](/assets/posts/aspiring-super-app-series-1-whatsapp-facebook/0f0b3ec063.jpg)
+![World map of the most popular messaging app by country](/assets/posts/aspiring-super-app-series-1-whatsapp-facebook/0f0b3ec063.webp){: width="629" height="560"}
 
 If The Facebook Company wanted to take a bet on building a Super App for the US, it seems like Messenger would be the horse to bet on, though as an overall global strategy, WhatsApp seems to be the better investment.
 
@@ -198,15 +198,15 @@ I won’t write a ton more here because I think product-wise, Messenger would lo
 
 ## Facebook.com
 
-![](/assets/posts/aspiring-super-app-series-1-whatsapp-facebook/bb656c490f.jpg)
+![Two articles comparing Facebook with WeChat](/assets/posts/aspiring-super-app-series-1-whatsapp-facebook/bb656c490f.webp){: width="680" height="255"}
 
 The media has not been shy about covering Mark Zuckerberg’s ambitions to turn Facebook.com into a WeChat-style Super App
 
-![](/assets/posts/aspiring-super-app-series-1-whatsapp-facebook/56d1120342.jpg)
+![Google search results for Facebook WeChat](/assets/posts/aspiring-super-app-series-1-whatsapp-facebook/56d1120342.webp){: width="468" height="560"}
 
 And looking at the current Facebook.com mobile experience, it _appears_ to mimic some of the Super App ideals – in terms of offering many experiences within one app.
 
-![](/assets/posts/aspiring-super-app-series-1-whatsapp-facebook/792c75208d.jpg)
+![Facebook app menu with Marketplace, Dating, Gaming and Shop](/assets/posts/aspiring-super-app-series-1-whatsapp-facebook/792c75208d.webp){: width="276" height="560"}
 
 Unlike Super Apps such as WeChat, every one of those features in the Facebook app is owned and operated by Facebook.
 
@@ -243,27 +243,27 @@ Now, I’m not a big Instagram user (I do have an [account](https://www.instagra
 
 For the purpose of this article, I decided to play around with it a bit. Along the way, I became more skeptical of the product. First, it’s called “Facebook Shops”. I’m more optimistic about the future of Instagram if Facebook lets it maintain the ethos that made it successful in the first place.
 
-![](/assets/posts/aspiring-super-app-series-1-whatsapp-facebook/0c6601ede0.jpg)
+![Facebook Shops welcome pop-up about personalized ads](/assets/posts/aspiring-super-app-series-1-whatsapp-facebook/0c6601ede0.webp){: width="434" height="560"}
 
 When I went to a Tier 1 brand, the experience was excellent. Looking at this recent Zara photo, they tag all the things on the woman’s necklace and you can easily add to your cart and checkout.
 
-![](/assets/posts/aspiring-super-app-series-1-whatsapp-facebook/d2674eff82.jpg)
+![Zara Instagram post with shoppable price tags](/assets/posts/aspiring-super-app-series-1-whatsapp-facebook/d2674eff82.webp){: width="421" height="560"}
 
 When I went to a brand that I actually shop with, [Bearbottom Clothing](https://bearbottomclothing.com/?ref=ryanrodenbaugh.com), the experience was suboptimal.
 
 I was not able to add their clothing items directly to the Instagram shopping cart. I was redirected to the Bearbottom website to do my payment and checkout there. It’s possible that this is Bearbottom’s fault and they have not set up the right account yet.
 
-![](/assets/posts/aspiring-super-app-series-1-whatsapp-facebook/6b54ca2f56.jpg)
+![Instagram product page for Bearbottom shorts](/assets/posts/aspiring-super-app-series-1-whatsapp-facebook/6b54ca2f56.webp){: width="307" height="560"}
 
 The worst part though, from the brand perspective is that underneath the pair of shorts I clicked on was “similar items” from other retailers. If I’m a brand trying to sell on Instagram, the last thing I want to see if knock-off or competing products advertised beneath my own.
 
-![](/assets/posts/aspiring-super-app-series-1-whatsapp-facebook/7401424404.jpg)
+![Instagram grid of similar items to buy](/assets/posts/aspiring-super-app-series-1-whatsapp-facebook/7401424404.webp){: width="270" height="560"}
 
 And this is one of the reasons to be bearish on Facebook-owned products chances at becoming Super Apps. Facebook has an engrained culture and product ethos around advertising that could be antithetical to other apps living on top of their platforms.
 
 But for Instagram specifically, given how beautiful the feed can be, it seems like a prime app to e.g., connect to Uber Eats and easily allow you to order something from a photo.
 
-## **Closing Thoughts**
+## Closing Thoughts
 
 One other framing I thought of to describe Super Apps is that they’re basically like a government collecting sales tax. Say Tencent takes a 10% cut of Didi rides hailed through WeChat. Didi won ride-hailing in China, in part because of the Tencent investment/WeChat native integration (support from the “government” in my analogy) so paying the Super App tax is worth it. It’s a bit like trading profit margin for distribution. **Thoughts?**
 

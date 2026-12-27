@@ -20,11 +20,11 @@ To confidently write **this** post, I needed to spend time studying existing sup
 
 Gojek’s engineering blog [provides](https://www.gojek.io/superapp/?ref=ryanrodenbaugh.com#:~:text=A%20Super%20App%20is%20many,for%20a%20mobile%2Dfirst%20generation) the most succinct definition of a Super App,
 
-> _“A Super App is **many apps within an umbrella app**. It’s an Operating System that unbundles the tyranny of apps. It’s a portal to the internet for a mobile-first generation”_
+> “A Super App is **many apps within an umbrella app**. It’s an Operating System that unbundles the tyranny of apps. It’s a portal to the internet for a mobile-first generation”
 
 While these days there are many Super Apps (and many companies trying to be Super Apps), the term Super App is most often associated with [WeChat](https://eastmeetswest.substack.com/p/wechat-a-not-so-brief-history?ref=ryanrodenbaugh.com), the massively popular Chinese Super App. In the context of WeChat, you will often hear it described as the “one app to rule them all”
 
-![One Ring - The One Wiki to Rule Them All - Fandom](/assets/posts/how-to-build-a-super-app/cdb54a5fbb.jpg)
+![One Ring - The One Wiki to Rule Them All - Fandom](/assets/posts/how-to-build-a-super-app/cdb54a5fbb.webp){: width="680" height="453"}
 
 The "One Ring to Rule Them All" from Lord of the Rings
 {: .caption}
@@ -37,7 +37,7 @@ Does the name Mike Lazaridis mean anything to you? Mike is the founder of Resear
 
 In 1999 BlackBerry debuted one of the world’s first smartphones, the [BlackBerry 850](https://www.pocket-lint.com/phones/news/137319-farewell-blackberry-os-here-are-the-23-best-blackberry-phones-that-changed-the-world?ref=ryanrodenbaugh.com).
 
-![A history of BlackBerry in nine iconic handsets (and one 'meh' tablet):  Photos - ZDNet](/assets/posts/how-to-build-a-super-app/fa03eacce7.jpg)
+![A history of BlackBerry in nine iconic handsets (and one 'meh' tablet):  Photos - ZDNet](/assets/posts/how-to-build-a-super-app/fa03eacce7.webp){: width="300" height="225"}
 
 By 2010, the Blackberry was on top of the world
 
@@ -49,17 +49,17 @@ By 2010, the Blackberry was on top of the world
 
 In 2010, about half of [every smartphone](https://www.youtube.com/watch?v=awoB1aeZFYc&ref=ryanrodenbaugh.com) shipped in the world was a BlackBerry device (see chart).
 
-![](/assets/posts/how-to-build-a-super-app/a8d955c073.jpg)
+![Pie chart of smartphone market share led by BlackBerry](/assets/posts/how-to-build-a-super-app/a8d955c073.webp){: width="586" height="314"}
 
 In a speech at Mobile World Congress 2010, Blackberry CEO, Mike Lazaridis introduced the concept of a **Super App.**
 
-![](/assets/posts/how-to-build-a-super-app/366a00fd9d.jpg)
+![Slide titled Super Apps for BlackBerry](/assets/posts/how-to-build-a-super-app/366a00fd9d.webp){: width="680" height="455"}
 
 Mike defined Super Apps as:
 
-> _"Super-apps are integrated with other apps, giving a seamless experience across the device. They're contextual - aware of things like your location and status"_
+> "Super-apps are integrated with other apps, giving a seamless experience across the device. They're contextual - aware of things like your location and status"
 
-> _“SuperApps are apps that once you start using them, you wonder how you ever previously lived without them”_
+> “SuperApps are apps that once you start using them, you wonder how you ever previously lived without them”
 
 Or as Crackberry.com [summarizes](https://crackberry.com/what-super-app?ref=ryanrodenbaugh.com):
 
@@ -88,6 +88,7 @@ In the rest of this issue, we will cover:
 _(Side note: Surprisingly, Blackberry still did about $1bn in revenue last year, but that’s down from a peak in 2011 of about $20bn)._
 
 (Sources: Mike’s full Super App presentation on YouTube: [Part 1](https://www.youtube.com/watch?v=afFa_AQ5ZKQ&ref=ryanrodenbaugh.com), [Part 2](https://www.youtube.com/watch?v=lJsIMLkFDcQ&ref=ryanrodenbaugh.com), [Part 3](https://www.youtube.com/watch?v=T-g-OpNmRIs&ref=ryanrodenbaugh.com))
+{: .caption}
 
 ## Characteristics of Super Apps
 
@@ -110,7 +111,7 @@ And one bonus characteristic:
 
 -   (This one is more tongue in cheek than serious) … For now, at least, Super Apps use the same design layout where the Super App **home screen resembles that of your phone’s home screen.** This isn’t a mandatory characteristic but is common throughout all Super Apps I’ve viewed. Below are the current or former home pages of Grab, Gojek, WeChat Pay, and Alipay. Notice that they look the same. Try searching “Paytm home screen” or “Meituan home screen”. You will find the exact same format. My guess is that one of these apps laid out this format first (I think Alipay) and then WeChat copied and then everyone copied WeChat. The more generous interpretation is that Super Apps recognize that they’re competing with your phone’s operating system (whether iOS or Android and their app stores’ apps) and they want their app home screen to resemble that of your phone home screen. ¯\\\_(ツ)\_/¯
 
-![](/assets/posts/how-to-build-a-super-app/2f9372fde3.jpg)
+![Screenshots of four super apps including Gojek and WeChat Pay](/assets/posts/how-to-build-a-super-app/2f9372fde3.webp){: width="680" height="318"}
 
 ## Benefits of SuperApp-Dom
 
@@ -122,13 +123,11 @@ Some potentially less obvious benefits:
 
 ## Why don’t we have Super Apps in the West?
 
-> _If you live in America, you’ve heard of Super Apps. If you live in Asia, you’ve used one._
+> If you live in America, you’ve heard of Super Apps. If you live in Asia, you’ve used one.
 
 If you look at Europe and North America, there are no dominant Super Apps. It’s impossible to say with certainty why Super Apps aren’t common in western countries (and I’ll specifically talk about America here since it’s the country I’m most familiar with), but here are my four hypotheses:
 
-1
-
-**It’s tough to build a Super App for a country with an established internet economy** (e.g., America). The current group of well-known Super Apps started in countries with underdeveloped internet economies. WeChat (China — at the time was underdeveloped), Gojek (Indonesia), Grab (Malaysia and southeast Asia), Alipay (China), Zalo (Vietnam), Paytm (India), and others.
+**1.** **It’s tough to build a Super App for a country with an established internet economy** (e.g., America). The current group of well-known Super Apps started in countries with underdeveloped internet economies. WeChat (China — at the time was underdeveloped), Gojek (Indonesia), Grab (Malaysia and southeast Asia), Alipay (China), Zalo (Vietnam), Paytm (India), and others.
 
 Part of this is due to the fact that there is already such a wide selection of apps in the United States that it would be tough for one app to consolidate all of those applications’ features into one (better!) “Super App” experience.
 
@@ -148,9 +147,7 @@ Uber, iMessage, and Twitter all do their individual jobs well. A new app that wa
 
 _(h/t Abheek Anand for guiding my thinking [here](https://disruptive.asia/super-app-talent/?ref=ryanrodenbaugh.com))_
 
-2
-
-Super Apps are mobile experiences and **most western countries are not mobile-first countries.**
+**2.** Super Apps are mobile experiences and **most western countries are not mobile-first countries.**
 
 Even though Indonesian internet usage is surging, reaching about [~65% of the population in 2019](https://www.thejakartapost.com/life/2019/05/18/indonesia-has-171-million-internet-users-study.html?ref=ryanrodenbaugh.com), only [about](https://www.statista.com/statistics/1084007/indonesia-share-of-population-using-a-computer-by-area/?ref=ryanrodenbaugh.com#:~:text=In%202018%2C%20approximately%2025.85%20percent,the%20internet%20is%20still%20increasing.) 26% of the population were using a computer as of 2018.
 
@@ -160,10 +157,7 @@ As America becomes a more mobile-first country (with younger generations leading
 
 On the individual app level, what are some new apps that have taken historically desktop-based experiences and turned them into mobile experiences for younger generations? This has been prevalent throughout the FinTech industry. There’s no better example than Robinhood turning your brokerage account into a sleek mobile experience. All the challenger/neo-banks fit these criteria of taking previously clunky, desktop experiences, and turning them into sleek mobile experiences.
 
-3\.
-{: .number}
-
-As I proposed in my [earlier WeChat issue](https://eastmeetswest.substack.com/p/wechat-part-2?ref=ryanrodenbaugh.com), _“To be a truly generalizable Super App, **you need to own your user’s wallet**.”_
+**3.** As I proposed in my [earlier WeChat issue](https://eastmeetswest.substack.com/p/wechat-part-2?ref=ryanrodenbaugh.com), _“To be a truly generalizable Super App, **you need to own your user’s wallet**.”_
 
 A key element of all the Super Apps I’ve previously covered is that they own or have a direct connection to users’ bank accounts. Part of this is due to the fact that in the countries these apps operate, the populations were largely unbanked or cash-dependent prior to the Super App’s solution. To some degree, companies like Gojek needed to help their users move into digital payments because it made it easier for them to process transactions. Also, compare this to the US where [only](https://www.fdic.gov/householdsurvey/?ref=ryanrodenbaugh.com) about 7% of the population is unbanked.
 
@@ -175,10 +169,7 @@ When you own your users’ deposits, benefits include:
 -   When offering users additional financial service products (loans, margin trading), you already have a vividly clear overview of their financial health and can provide best-in-class underwriting
 -   It decreases the barrier to users making additional transactions within your ecosystem’s products.
 
-4\.
-{: .number}
-
-It is important that Super Apps have **strong positive relations with the governments** of the countries they operate within. The leaders of countries with Super Apps, seem to really love them. The Indonesian President fired a cabinet member that appeared to be anti-Gojek and then appointed Gojek’s founder to his next cabinet. You can’t get much cozier than that. Well, unless you’re Tencent (WeChat’s owner). There are countless articles talking about censorship within WeChat at the behest of the Chinese government and I believe Tencent’s top executives are also official members of the CCP (as most top company execs must be in China).
+**4.** It is important that Super Apps have **strong positive relations with the governments** of the countries they operate within. The leaders of countries with Super Apps, seem to really love them. The Indonesian President fired a cabinet member that appeared to be anti-Gojek and then appointed Gojek’s founder to his next cabinet. You can’t get much cozier than that. Well, unless you’re Tencent (WeChat’s owner). There are countless articles talking about censorship within WeChat at the behest of the Chinese government and I believe Tencent’s top executives are also official members of the CCP (as most top company execs must be in China).
 
 In today’s political climate, it’s challenging to imagine an American or European leader going out of their way to promote a burgeoning Super App. Look at how western democracies have treated Facebook and Uber.
 
@@ -186,7 +177,7 @@ As we’ve covered in prior issues, Gojek and Grab have lots of pro-nationalist 
 
 From **[Uber v. Gojek (Nationalist Marketing & Gov't Relations)](https://eastmeetswest.substack.com/p/uber-v-gojek-nationalist-marketing?ref=ryanrodenbaugh.com):**
 
-> _Since early on, Gojek’s marketing language made strong nationalist appeals. As one example, the jackets for each country’s drivers have their national flags embroidered on them. They made an effort to align themselves with all of the countries that they operated in._
+> Since early on, Gojek’s marketing language made strong nationalist appeals. As one example, the jackets for each country’s drivers have their national flags embroidered on them. They made an effort to align themselves with all of the countries that they operated in.
 
 And that’s not all just marketing. Gojek appears to make meaningful contributions to Indonesia’s GDP and has increased the standard of living for its drivers. In the case of Grab, Malaysia notoriously had one of the most dangerous taxi industries in the world. While I haven’t seen exact measurements, it’s possible they’ve also increased foreigner’s willingness to visit the country (good for tourism, small businesses, taxes, etc.).
 
@@ -214,9 +205,9 @@ There are a number of western apps already trying to brand themselves as a Super
 
 Within the finance category, here are a few examples:
 
-![](/assets/posts/how-to-build-a-super-app/21a9341172.png)
+![Search result: M1 Finance, the finance super app](/assets/posts/how-to-build-a-super-app/21a9341172.webp){: width="680" height="116"}
 
-![](/assets/posts/how-to-build-a-super-app/9cbc94ace9.jpg)
+![Headline: Revolut launches a super app as it hits 12 million customers](/assets/posts/how-to-build-a-super-app/9cbc94ace9.webp){: width="680" height="171"}
 
 ([Source](https://www.altfi.com/article/6661_revolut-launches-new-super-app-as-it-hits-12m-customers?ref=ryanrodenbaugh.com))
 {: .caption}
@@ -227,7 +218,7 @@ Speaking about Revolut, another commentator [said](https://www.accountingweb.co.
 
 My reaction:
 
-![](/assets/posts/how-to-build-a-super-app/b4ae84977c.gif)
+![Older white-haired man in glasses looking sceptical](/assets/posts/how-to-build-a-super-app/b4ae84977c.webp){: width="200" height="135"}
 
 Now, you might be reading this and saying, isn’t a “Super App for X” just a “vertically-integrated app”. Well, yes and no.
 
@@ -239,7 +230,7 @@ In my [Gojek article](https://eastmeetswest.substack.com/p/gojek?ref=ryanrodenba
 
 [From](https://thelowdown.momentum.asia/building-a-strong-superapp-ecosystem-in-southeast-asia/?ref=ryanrodenbaugh.com) Aditi Sharma, Grab’s Director and Head of Startup Programs & Investments:
 
-> _“It is clear from the beginning that doing this all by ourselves is not entirely practical. Strategically it makes more sense for us to build a healthy ecosystem of partners around our users. “Hence we are constantly seeking quality partners in the ecosystem to work with on our everyday superapp vision,”_
+> “It is clear from the beginning that doing this all by ourselves is not entirely practical. Strategically it makes more sense for us to build a healthy ecosystem of partners around our users. “Hence we are constantly seeking quality partners in the ecosystem to work with on our everyday superapp vision,”
 
 The evolution from a regular app to a Super App looks something like this:
 
@@ -257,7 +248,7 @@ Revolut uses [DriveWealth](https://finovate.com/drivewealth-powers-commission-fr
 
 This is different than if Revolut users could click on “trading” in the Revolut app and it took them to a Robinhood or E-Trade UI that was built into Revolut.
 
-![](/assets/posts/how-to-build-a-super-app/f8fc7dd752.jpg)
+![Finance app menu with crypto, credit, insurance and wealth](/assets/posts/how-to-build-a-super-app/f8fc7dd752.webp){: width="330" height="560"}
 
 (Above is a photo of one of the Revolut UIs. Look familiar? 🤔🤔🤔🤔)
 {: .caption}

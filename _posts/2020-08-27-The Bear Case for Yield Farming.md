@@ -12,7 +12,7 @@ ___
 
 In July of 2007, the former CEO of Citigroup, Chuck Prince, infamously [said](https://www.ft.com/content/80e2987a-2e50-11dc-821c-0000779fd2ac?ref=ryanrodenbaugh.com) this about the subprime lending markets:
 
-> _“When the music stops, in terms of liquidity, things will be complicated. But as long as the music is playing, you’ve got to get up and dance. We’re still dancing”_
+> “When the music stops, in terms of liquidity, things will be complicated. But as long as the music is playing, you’ve got to get up and dance. We’re still dancing”
 
 Four months later, Chuck would step down due to poor financial performance related to collateralized debt obligation and mortgage-backed security-related losses. Fourteen months later, Lehman would file for bankruptcy, catalyzing the [great recession](https://bankless.substack.com/p/3-things-defi-can-learn-from-the?ref=ryanrodenbaugh.com).
 
@@ -36,23 +36,23 @@ So is this the best way to approach this?
 
 Let’s walk through some examples of incentive mechanisms that have been attempted in crypto and then get more granular on DeFi-specific case studies.
 
-#### Gemini and GUSD
+## Gemini and GUSD
 
 A straightforward example of incentives gone wrong comes from stablecoin issuer Gemini ($GUSD). In January of 2019, as GUSD was near its all-time high, [The Block](https://www.theblockcrypto.com/daily/6352/gemini-gave-trading-firms-a-stablecoin-discount-and-it-caused-big-headaches-for-one-of-its-rivals?ref=ryanrodenbaugh.com) wrote:
 
-> _To spur adoption, Gemini offered their Gemini dollar to some over-the-counter trading desks at a discount - meaning each $1 token could be bought for less than a dollar. However, traders spotted an arbitrage opportunity in the deal where they could buy the discounted GUSD and then exchange it for Paxos Standard, Paxos' stable coin, at the full dollar price - pocketing the difference._
+> To spur adoption, Gemini offered their Gemini dollar to some over-the-counter trading desks at a discount - meaning each $1 token could be bought for less than a dollar. However, traders spotted an arbitrage opportunity in the deal where they could buy the discounted GUSD and then exchange it for Paxos Standard, Paxos' stable coin, at the full dollar price - pocketing the difference.
 
 As rebates dried up, so did GUSD’s market cap.
 
-![](/assets/posts/the-bear-case-for-yield-farming/696d3a0a24.png)
+![Gemini Dollar market cap and volume chart](/assets/posts/the-bear-case-for-yield-farming/696d3a0a24.webp){: width="680" height="358"}
 
 GUSD’s death spiral is almost literally a case of what Bill Gurley of Benchmark Capital [refers to](https://abovethecrowd.com/2011/05/24/all-revenue-is-not-created-equal-the-keys-to-the-10x-revenue-club/?ref=ryanrodenbaugh.com) as selling “$1 for $0.85”. Bill writes:
 
-> _What if I had a business where I sold dollars for $0.85? What would my revenue growth look like? Obviously, you could grow this business to $ billions in revenue tomorrow. While this may be tongue in cheek, the real-world example of the “dollar for $0.85” metaphor is **any business where the value transfer to customers and suppliers and employees cannot be sustained at a positive profit**. The customer will be thrilled with any “below market” offering and will rush in to get all they can. In this case, **the growth was actually created by the demand for the unsustainable offering.**_
+> What if I had a business where I sold dollars for $0.85? What would my revenue growth look like? Obviously, you could grow this business to $ billions in revenue tomorrow. While this may be tongue in cheek, the real-world example of the “dollar for $0.85” metaphor is **any business where the value transfer to customers and suppliers and employees cannot be sustained at a positive profit**. The customer will be thrilled with any “below market” offering and will rush in to get all they can. In this case, **the growth was actually created by the demand for the unsustainable offering.**
 
 One way to think about what was happening with GUSD was that people did not want GUSD, but they wanted the incentive that GUSD was offering.
 
-#### FCoin
+## FCoin
 
 FCoin, founded by Huobi’s former CTO, was once the hottest exchange in crypto. As far as we can tell, they brought the concept of “transaction fee mining” to the crypto ecosystem. Transaction fee mining was like Yield Farming V1 (_but way more centralized and scammy_).
 
@@ -60,7 +60,7 @@ FCoin distributed 51% of its native tokens (“FT”) to users as a way to reimb
 
 In the FT [white paper](https://www.allcryptowhitepapers.com/fcoin-token-whitepaper/?ref=ryanrodenbaugh.com) (_which belongs in a cryptocurrency history museum_) they described this process as:
 
-> _“Most importantly, FCoin has pioneered the “Trans-Fee mining” model, **in which more than half of the platform’s total FTs will be rewarded to the community’s users** to offset 100% of their transaction costs. **In an unprecedented fashion, the FCoin community will distribute 80% of its revenue to FT holders.**”_
+> “Most importantly, FCoin has pioneered the “Trans-Fee mining” model, **in which more than half of the platform’s total FTs will be rewarded to the community’s users** to offset 100% of their transaction costs. **In an unprecedented fashion, the FCoin community will distribute 80% of its revenue to FT holders.**”
 
 This trading scheme made FCoin, at one point, the highest volume exchange in crypto.
 
@@ -72,7 +72,7 @@ In practice, what caused this scheme to fail was that FCoin was minting new toke
 
 This constant inflation decreased the token value for existing holders, giving holders more of an incentive to sell as soon as they received the FT dividend.
 
-#### DeFi
+## DeFi
 
 Encouraging an active community via voting rights isn’t anything new. MKR has been doing this since late 2017.
 
@@ -100,17 +100,17 @@ What Alameda showed here was that it would be possible to provide two assets tha
 
 Ideally, the whitelisting decision would have happened via some sort of governance mechanism, but since at the time, BAL was only a vanilla ERC-20 token, the decision had to happen in Discord.
 
-#### **Lastly, risk**
+## Lastly, risk
 
 As we covered in a prior post for [Deribit Insights](https://insights.deribit.com/market-research/aggregation-theory-applied-to-defi/?ref=ryanrodenbaugh.com), the growing complexity of yield farming incentives and DeFi’s “money legos” leaves users more vulnerable to hacks.
 
-> _The more layers away the user is from their own money, the more likely it is for a security flaw to exist. Additionally, it becomes more and more difficult for aggregators to audit the entire ecosystem when things become more and more intertwined. The BZX hack was a great example of what happens when multiple pieces of DeFi get mixed together._
+> The more layers away the user is from their own money, the more likely it is for a security flaw to exist. Additionally, it becomes more and more difficult for aggregators to audit the entire ecosystem when things become more and more intertwined. The BZX hack was a great example of what happens when multiple pieces of DeFi get mixed together.
 
 **Sadly, users do NOT look at risk enough.** It’s easy to get caught up in a frenzy when you’re reading Tweets about 1,000% returns, but then you wind up further down the risk spectrum, until:
 
-![](/assets/posts/the-bear-case-for-yield-farming/d2de9f9474.png)
+![Redacted chat messages about losing a portfolio](/assets/posts/the-bear-case-for-yield-farming/d2de9f9474.webp){: width="680" height="360"}
 
-#### Conclusion
+## Conclusion
 
 All that said, we remain excited about everything happening in DeFi and realize that right now we are probably in the “_as long as the music is playing, you’ve got to get up and dance”_ phase of yield farming.
 

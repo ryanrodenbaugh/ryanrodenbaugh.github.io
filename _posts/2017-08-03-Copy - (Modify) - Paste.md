@@ -8,7 +8,7 @@ date: 2017-08-03
 
 There was a comment I read on Producthunt.com a while back, that really stuck with me.  
 
-![image](/assets/posts/copy-modify-paste/3828159bcd.png)
+![Comment advising people to live their own lives rather than copy others](/assets/posts/copy-modify-paste/3828159bcd.webp){: width="500" height="98"}
 
 This comment was in reference to a product that showed you the morning routines of successful people (think: Bill Gates, Michelle Obama, etc.) and then allowed users to model their own routines off of these other people’s.
 

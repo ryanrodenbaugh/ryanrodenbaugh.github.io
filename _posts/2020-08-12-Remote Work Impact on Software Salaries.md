@@ -5,7 +5,8 @@ categories: random
 date: 2020-08-12
 ---
 
-1
+1.
+{: .number}
 
 In 2018, I attended a dinner where the topic was how “AI” how would impact workers. For most of the dinner, everyone focused on how blue-collar workers would be impacted by robotics and automation. Naturally, there was lots of talk about trucking being the #1 job in many states, how it was highly prone to automation, and how we should have a UBI to protect our most vulnerable.
 
@@ -15,7 +16,8 @@ Is it easier to have a machine / “AI” (i.e., some software) replace your plu
 
 Let’s think about how a shift to full remote work will impact salaries specifically for employees in the tech industry.
 
-2
+2.
+{: .number}
 
 Outsourcing "white collar" jobs is not new. Tons of low-level "white collar" jobs have been outsourced to save costs around routine tasks. As an example of what happens now for business-y roles, let's look at McKinsey and Company.
 
@@ -23,18 +25,19 @@ McKinsey (along with all other banks, consultancies, and accounting firms) [outs
 
 In Bangalore, it appears that McKinsey employs 1,500+ people in these kinds of roles. Here's a [JD](https://www.mckinsey.com/careers/search-jobs/jobs/teamleader-visualgraphicsmedia-40920?ref=ryanrodenbaugh.com) for a Team Leader in Bangalore. Per [Glassdoor](https://www.glassdoor.com/Salary/McKinsey-and-Company-Team-Leader-Bangalore-Salaries-EJI_IE2893.0,20_KO21,32_IL.33,42_IM1091.htm?ref=ryanrodenbaugh.com) (not perfect, of course), that team leader role, at the high end, pays ₹639k ($8,528) annually. So about 1/10 of a new grad hire in San Francisco.
 
-![](/assets/posts/remote-work-impact-on-software-salaries/13076459ed.png)
+![Salary listing for a team leader role in rupees](/assets/posts/remote-work-impact-on-software-salaries/13076459ed.webp){: width="667" height="89"}
 
 Source: Glassdoor
 {: .caption}
 
-3
+3.
+{: .number}
 
 While many business functions have been outsourced, there has been a strong aversion to this within software engineering roles.
 
 There are multiple reasons for this including (1) the most successful companies like Google and Facebook are well known for big campuses where proximity is viewed as a key to success (2) investors don't want to / don't like funding companies where software isn't core. An example:
 
-![](/assets/posts/remote-work-impact-on-software-salaries/e8f98de25c.png)
+![Paul Graham tweets on startups outsourcing software development](/assets/posts/remote-work-impact-on-software-salaries/e8f98de25c.webp){: width="446" height="560"}
 
 Source: [@paulg](https://twitter.com/paulg/status/1149331285090951168?s=20&ref=ryanrodenbaugh.com)
 {: .caption}
@@ -54,10 +57,12 @@ As an anecdotal counter to Paul Graham's tweets, here's a short story of how Goj
 > A short while later in late 2015/early 2016, Gojek acquired both of the outsourced firms, forming the basis of their India engineering staff.  The founders of both of those firms, Sidu Ponnappa and Ajey Gore would both join Gojek and are still with the company today. This seems to be a very intentional strategy for Gojek. To date, Gojek has acquired 3 Indian outsourced engineering firms along with one Indian AI-recruiting startup. These acquisitions have been the basis of their large Indian engineering offices.
 
 _Source: [Omitted text from my deep dive into Gojek](/east-meets-west/EMW-Gojek-Deep-Dive.html)_
+{: .caption}
 
 The "value-add" venture capital firm of the future might be the one that owns a developer shop in India or Ukraine 🤪
 
-4
+4.
+{: .number}
 
 In this section, I'll outline some real examples and put number behind my claims.
 
@@ -71,31 +76,31 @@ To add some more color to this, let’s use GitLab’s [salary calculator](https
 
 Gitlab pays an "expert" Backend Engineer in a manager role in Mumbai, India between $76,815 - $82,174
 
-![](/assets/posts/remote-work-impact-on-software-salaries/a6881b3eaa.png)
+![Salary calculator for a staff backend engineer in Mumbai](/assets/posts/remote-work-impact-on-software-salaries/a6881b3eaa.webp){: width="680" height="374"}
 
 For 3x as much, Gitlab could hire someone with similar credentials in San Francisco.
 
-![](/assets/posts/remote-work-impact-on-software-salaries/f71ffcfb97.png)
+![Salary calculator for a staff backend engineer in San Francisco](/assets/posts/remote-work-impact-on-software-salaries/f71ffcfb97.webp){: width="680" height="349"}
 
 For about 2.5x as much as the senior engineer in India, Gitlab could hire that person in a lower cost American city like Phoenix, AZ.
 
-![](/assets/posts/remote-work-impact-on-software-salaries/e83cb3a319.png)
+![Salary calculator for a staff backend engineer in Phoenix](/assets/posts/remote-work-impact-on-software-salaries/e83cb3a319.webp){: width="680" height="346"}
 
 Oh, and don't forget, if this hypothetical candidate lives in the United States, they get all the benefits listed below. From the Gitlab site, it appears that if they hired this person in India, they would not get these benefits (this is not at all a diss at GitLab. Just a matter-of-fact statement)
 
-![](/assets/posts/remote-work-impact-on-software-salaries/3afb205416.png)
+![List of United States employee benefits and their cost](/assets/posts/remote-work-impact-on-software-salaries/3afb205416.webp){: width="680" height="233"}
 
 4.3
 
 Now not all companies need to do this. For example, Facebook doesn't **NEED** to do this. Facebook mints money and has a very high margin business. But there are a lot of companies that have tight margins where cutting salaries by an average of 1/3 would do a lot for profitability and shareholders. The case in point is Uber.  
 
-![](/assets/posts/remote-work-impact-on-software-salaries/e639c97a98.png)
+![Article: Uber CEO wants to shift more engineering jobs to India](/assets/posts/remote-work-impact-on-software-salaries/e639c97a98.webp){: width="680" height="446"}
 
 Source: [The Information](https://www.theinformation.com/articles/uber-ceo-wants-to-shift-more-engineering-jobs-to-india-sparking-internal-debate?ref=ryanrodenbaugh.com), [@amir](https://twitter.com/amir?ref=ryanrodenbaugh.com)
 {: .caption}
 
-  
-5
+5.
+{: .number}
 
 **How does one survive and thrive in this world?**
 

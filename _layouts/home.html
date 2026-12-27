@@ -2,9 +2,23 @@
 layout: default
 ---
 <section class="intro">
-  <div>
-    {{ content }}
-  </div>
-  <img src="/assets/2024pfp_zima2.jpg" alt="Ryan Rodenbaugh" width="96" height="96">
+  <img src="/assets/2024pfp_zima2.jpg" alt="Line drawing of Ryan" width="80" height="80">
+  <h1>Ryan Rodenbaugh</h1>
+  {{ content }}
 </section>
+<div class="filters" role="group" aria-label="Filter by topic">
+  <button type="button" data-topic="" aria-pressed="true">All</button>
+  <button type="button" data-topic="crypto" aria-pressed="false">Crypto</button>
+  <button type="button" data-topic="east-meets-west" aria-pressed="false">East Meets West</button>
+  <button type="button" data-topic="life" aria-pressed="false">Life</button>
+  <button type="button" data-topic="random" aria-pressed="false">Random</button>
+</div>
 {% include post-list.html posts=site.posts %}
+<script>
+for (const button of document.querySelectorAll('.filters button')) {
+  button.addEventListener('click', () => {
+    for (const other of document.querySelectorAll('.filters button')) other.setAttribute('aria-pressed', other === button);
+    for (const row of document.querySelectorAll('.post-list li')) row.hidden = button.dataset.topic !== '' && row.dataset.topic !== button.dataset.topic;
+  });
+}
+</script>

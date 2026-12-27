@@ -18,7 +18,7 @@ In the excitement about the financial products RWA protocols can offer, few are 
 
 In this post, we will look at the fee models used by Centrifuge, TrueFi, Maple, Goldfinch, and Credix and compare the different models.
 
-![Source: Midjourney](/assets/posts/rwa-protocol-fee-comparison/8b3cdc0aa4.jpg)
+![Source: Midjourney](/assets/posts/rwa-protocol-fee-comparison/8b3cdc0aa4.webp){: width="557" height="560"}
 
 Source: Midjourney
 {: .caption}
@@ -33,7 +33,7 @@ There are 3 types of fees common in credit protocols:
 
 ### Overview of Current Credit Protocol Fee Structures
 
-![Sources: Goldfinch, Credix, Centrifuge, TrueFi, Maple UI](/assets/posts/rwa-protocol-fee-comparison/91340753a7.png)
+![Sources: Goldfinch, Credix, Centrifuge, TrueFi, Maple UI](/assets/posts/rwa-protocol-fee-comparison/91340753a7.png){: width="680" height="436"}
 
 Sources: [Goldfinch](https://docs.goldfinch.finance/goldfinch/protocol-mechanics/liquidityproviders#supplying-to-the-senior-pool), [Credix](https://docs.credix.finance/tokens/example-deal-senior-junior), [Centrifuge](https://gov.centrifuge.io/t/rfc-centrifuge-protocol-fees/5043/1), [TrueFi](https://docs.truefi.io/faq/truefi-protocol/for-developers/structured-credit-vaults#what-are-the-fees-on-structured-credit-vaults), Maple UI
 {: .caption}
@@ -94,9 +94,9 @@ Though 10 bps higher, this fee model is nearly identical to what Centrifuge prop
 
 When Maple launched in the summer of 2021, it [began](https://web.archive.org/web/20210621001307/https://maplefinance.gitbook.io/maple/protocol/pool-delegates/what-can-i-earn-as-a-pool-delegate) by allowing pool delegates to charge establishment (origination) and ongoing (performance) fees. These mirrored the fees that the protocol charged. From their [docs](https://web.archive.org/web/20210729215425/https://maplefinance.gitbook.io/maple/protocol/liquidity-providers/what-are-the-fees) at the time,
 
-> _Establishment Fees are paid by the Borrowers as a percentage of their loan amount. This fee is split between the Pool Delegate and Maple Treasury._
+> Establishment Fees are paid by the Borrowers as a percentage of their loan amount. This fee is split between the Pool Delegate and Maple Treasury.
 >
-> _Ongoing Fees are set by the Pool Delegate and deducted from the yield received by Lenders. It is paid to the Pool Delegate and the Maple Token holders who have staked that specific Lending Pool._
+> Ongoing Fees are set by the Pool Delegate and deducted from the yield received by Lenders. It is paid to the Pool Delegate and the Maple Token holders who have staked that specific Lending Pool.
 
 You can find a spreadsheet calculator Maple released at the time to simulate potential pool delegate returns [MPL Scenario Calculator](https://docs.google.com/spreadsheets/d/1EHmuIfcblViYBkxhzM7A-xCnz_5X0GrRc4E0t_z3rKU/edit#gid=1783034475)
 
@@ -112,7 +112,7 @@ In Maple's newest pool managed by AQRU there are:
 - 12.50% paid to the pool delegate
 - 2.5% paid to the protocol
 
-![Comparing Fees of Credit Protocols](/assets/posts/rwa-protocol-fee-comparison/02dd14e03d.png)
+![Comparing Fees of Credit Protocols](/assets/posts/rwa-protocol-fee-comparison/02dd14e03d.png){: width="476" height="560"}
 
 In earlier Maple pools, such as the "[M11 Credit - wETH pool](https://app.maple.finance/#/v2/lend/pool/0xfff9a1caf78b2e5b0a49355a8637ea78b43fb6c3)", borrower fees are 99 bps. Taking the Flow Traders loan initiated on November 23, 2022 (and paid back on December 23, 2022) there were:
 
@@ -130,7 +130,7 @@ For most of Maple's loans, it seems to be the case they had a fixed origination 
 
 From a fee perspective, Credix and Goldfinch are identical(ish). They both take a 10% 'performance fee' on capital repaid.
 
-![Source: Credix’s Docs](/assets/posts/rwa-protocol-fee-comparison/93137fa3f4.jpg)
+![Source: Credix’s Docs](/assets/posts/rwa-protocol-fee-comparison/93137fa3f4.webp){: width="620" height="466"}
 
 Source: [Credix’s Docs](https://docs.credix.finance/tokens/example-deal-senior-junior)
 {: .caption}
@@ -159,7 +159,7 @@ Unless protocols are going to focus only on 'high octane' credit opportunities (
 
 As we can see in the chart below, a typical $10mm 180-day loan generates somewhere between $20-$50k in fees for these protocols. Given that we don't expect fee margins to expand significantly from where they are today, credit protocols will need loan volumes in the billions of dollars to achieve long-term sustainability.
 
-![Comparing Fees of Credit Protocols](/assets/posts/rwa-protocol-fee-comparison/8fa4a2deac.jpg)
+![Comparing Fees of Credit Protocols](/assets/posts/rwa-protocol-fee-comparison/8fa4a2deac.webp){: width="680" height="551"}
 
 Balancing protocol fees, manager fees, and token holders have also proven challenging for many of these protocols. To date, no protocol has an ideal solution:
 

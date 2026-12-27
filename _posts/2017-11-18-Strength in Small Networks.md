@@ -27,7 +27,7 @@ One of the reasons that Snap flourished was because, as Evan Spiegel has talked 
 
 When you first make these social media sites you are excited and want to grow them fast, but now myself and others go and unfriend people. I am going out of my way to shrink my network and create a personal environment. I feel that a lot of people (unless they are trying to become “social media influencers”) follow the same trend. Patrick Collison (CEO, Stripe) noticed a similar trend (image below).
 
-![image](/assets/posts/strength-in-small-networks/5591dc4bb4.png)
+![Patrick Collison tweets about online activity moving into private groups](/assets/posts/strength-in-small-networks/5591dc4bb4.webp){: width="451" height="560"}
 
 Another example of this idea of limited networks comes from 21.co (now, earn.com). 21.co enables users to email list of subject matter experts 21.co/lists - rather than blasting giant mailing campaigns, paying an agency to survey dozens of households,  you can instead survey hundreds of SMEs on topics and receive answers directly from them.
 

@@ -15,7 +15,7 @@ ___
 
 Before Ma Huateng (Pony Ma) and Jack Ma, there was Ding Lei. By 2003, at 32 years old, he was China’s first internet billionaire and (for a time) the richest man in China.
 
-![Ding Lei: NetEase to come home with listings - CGTN](/assets/posts/netease-videogames-and-pigs/eb72c2d652.jpg)
+![Ding Lei: NetEase to come home with listings - CGTN](/assets/posts/netease-videogames-and-pigs/eb72c2d652.webp){: width="680" height="382"}
 
 Ding founded NetEase in 1997 after a few stints in engineering roles in China’s telecom industry. At the founding, the idea was to “develop large-scale distributed software systems for use on the Internet in China” ❓.
 
@@ -33,7 +33,7 @@ ___
 
 Following the IPO, Ding decided to move the company into developing games. After acquiring a China-based game software developer in 2001, the company began developing massively multiplayer online role-playing games (MMORPGs).
 
-![](/assets/posts/netease-videogames-and-pigs/49c1ce62f5.jpg)
+![NetEase games page showing ten popular titles](/assets/posts/netease-videogames-and-pigs/49c1ce62f5.webp){: width="680" height="517"}
 
 Some of NetEase’s highlighted games
 {: .caption}
@@ -64,19 +64,19 @@ NetEase’s revenues are heavily reliant on gaming:
 -   2% e-learning (Youdao), and
 -   18% from “Innovative businesses and others” which includes _‘NetEase Cloud Music’_, _‘CC live streaming’_, and private-label e-commerce site, ‘_Yanxuan’_
 
-![](/assets/posts/netease-videogames-and-pigs/36296ccd90.jpg)
+![Table of NetEase net revenue by segment, 2017 to 2019](/assets/posts/netease-videogames-and-pigs/36296ccd90.webp){: width="680" height="232"}
 
 Tencent, on the other hand, is more diversified with only about [~30%](https://static.www.tencent.com/uploads/2020/04/02/ed18b0a8465d8bb733e338a1abe76b73.pdf?ref=ryanrodenbaugh.com) of its total revenues coming from gaming.
 
-### Games and JVs
+## Games and JVs
 
 In gaming, NetEase pursues a strategy similar to Tencent that I covered in my [Tencent Music](https://eastmeetswest.substack.com/p/tencent-music?ref=ryanrodenbaugh.com) issue,
 
-> _“The road of foreign companies trying to enter China is littered with dead bodies. Having seen the failure of Google and Facebook to meaningfully enter China and the mixed results of younger companies like Uber, foreign companies realize that entering China directly is a battle that might not be worth fighting.”_
+> “The road of foreign companies trying to enter China is littered with dead bodies. Having seen the failure of Google and Facebook to meaningfully enter China and the mixed results of younger companies like Uber, foreign companies realize that entering China directly is a battle that might not be worth fighting.”
 
 NetEase, like Tencent, is great at partnering with non-Chinese companies and being a partner (through a JV or similar structure) to the many businesses that wish to access the Chinese market.
 
-![](/assets/posts/netease-videogames-and-pigs/e1ffe19147.jpg)
+![South Park characters on an airplane](/assets/posts/netease-videogames-and-pigs/e1ffe19147.webp){: width="680" height="383"}
 
 Source: South Park, Comedy Central
 {: .caption}
@@ -85,13 +85,13 @@ About 8% of NetEase’s annual revenues between 2017 – 2019 came from games li
 
 Harkening back to the South Park photo above (that episode got the show [banned](https://www.scmp.com/video/china/3031973/south-park-creators-issue-mocking-apology-after-china-reportedly-bans-animated?ref=ryanrodenbaugh.com) from China), NetEase is also partnered with Marvel to develop games, television shows, and comics with Marvel characters for the Chinese audience.
 
-![](/assets/posts/netease-videogames-and-pigs/e740d49b3e.jpg)
+![Marvel Super War promotional art](/assets/posts/netease-videogames-and-pigs/e740d49b3e.webp){: width="680" height="389"}
 
 One of the first initiatives was _Marvel Super War,_ a _League of Legends_\-esque game using Marvel characters that was released in South Korea, Japan, Southeast Asia, India, and Australia.
 
 Beyond that, Marvel and NetEase worked together to create Marvel’s first Chinese superheroes. The characters were created by Chinese artists and writers, reviewed and approved by Marvel, and then introduced via a comic:
 
-![](/assets/posts/netease-videogames-and-pigs/8ea49d0ec5.jpg)
+![Character design sheet from a Chinese mobile game](/assets/posts/netease-videogames-and-pigs/8ea49d0ec5.webp){: width="402" height="560"}
 
 Source: [QZ](https://qz.com/quartzy/1274379/here-are-marvels-first-chinese-superheroes/?ref=ryanrodenbaugh.com), [Marvel](https://marvel.fandom.com/wiki/Lin_Lie_(Earth-616)?ref=ryanrodenbaugh.com)
 {: .caption}
@@ -120,13 +120,13 @@ In terms of building lucrative in-house IP, I glossed over the fact earlier that
 
 As a Niko Partners report [highlights](https://nikopartners.com/netease-games-strategy-a-free-report/?ref=ryanrodenbaugh.com):
 
-> _Legacy titles get expansion packs and new content regularly to keep players engaged. Fantasy Westward Journey has become an evergreen IP for the company and its revenue grew at a double-digit rate in 2019, despite being 15 years old and an MMORPG –a genre that has lost momentum overall. More recently they have adapted the hit PC games for mobile, extending the lifecycle of the IP and increasing overall engagement and spend by reaching the much larger mobile gaming audience._
-
-> _The Fantasy Westward Journey IP has grown significantly since its mobile game release in 2015 and is set to grow further this year with a new title in the franchise, Fantasy Westward Journey 3D, which provides a new graphical style and additional gameplay features._
+> Legacy titles get expansion packs and new content regularly to keep players engaged. Fantasy Westward Journey has become an evergreen IP for the company and its revenue grew at a double-digit rate in 2019, despite being 15 years old and an MMORPG –a genre that has lost momentum overall. More recently they have adapted the hit PC games for mobile, extending the lifecycle of the IP and increasing overall engagement and spend by reaching the much larger mobile gaming audience.
+>
+> The Fantasy Westward Journey IP has grown significantly since its mobile game release in 2015 and is set to grow further this year with a new title in the franchise, Fantasy Westward Journey 3D, which provides a new graphical style and additional gameplay features.
 
 ___
 
-### Spin-Offs
+## Spin-Offs
 
 NetEase also has a history of selling off or IPO’ing its new bets. This strategy seems uncommon of the current crop of American tech companies. The only modern western example I can think of quickly that does this are the companies within Barry Diller’s IAC empire.
 
@@ -145,11 +145,11 @@ Among the ‘other bets’ (or as NetEase calls them, “Innovative businesses a
 -   NetEase News
 -   And still, 163.com which seems like a general ‘internet home page’ (like Yahoo.com) that offers links to news, shopping, entertainment, etc.
 
-### Online Education
+## Online Education
 
 One of the big bets NetEase has made and that is broken out on its financials is Youdao which, at the highest level is a tech-enabled learning company. It has a wide suite of learning products and services.
 
-![](/assets/posts/netease-videogames-and-pigs/65266aaddc.jpg)
+![Diagram of Youdao learning products and devices](/assets/posts/netease-videogames-and-pigs/65266aaddc.webp){: width="680" height="369"}
 
 Revenue comes from:
 
@@ -158,9 +158,9 @@ Revenue comes from:
 -   Device sales (4%)
 -   Premium services (9%) on e.g., Dictionary app, Note-taking app
 
-### Pigs:
+## Pigs
 
-![](/assets/posts/netease-videogames-and-pigs/70eb5fd3d1.jpg)
+![Cartoon of a laughing man with a NetEase laptop among pigs](/assets/posts/netease-videogames-and-pigs/70eb5fd3d1.webp){: width="680" height="447"}
 
 [Source](https://www.tabpear.com/articles/How-is-chinas-biggest-game-company-Netease-pig-farm?ref=ryanrodenbaugh.com)
 {: .caption}
@@ -171,11 +171,11 @@ China is the world’s largest supplier, producer, consumer, and importer of por
 
 Since 2011, NetEase has been building pig farms throughout China. As recounted on one [website](https://www.republikcitynews.online/behind-chinas-pork-miracle-how-technology-is-transforming-rural-hog-farming-environment/?ref=ryanrodenbaugh.com):
 
-> _The story began when Ding Lei, the company’s founder, was eating hotpot with friends and began to worry that the blood tofu, a traditional ingredient made of coagulated pigs’ blood, was synthetic. At that moment, Ding’s business plans turned from gaming into pig farming._
+> The story began when Ding Lei, the company’s founder, was eating hotpot with friends and began to worry that the blood tofu, a traditional ingredient made of coagulated pigs’ blood, was synthetic. At that moment, Ding’s business plans turned from gaming into pig farming.
 
 Today the company operates four major farms. In 2019, NetEase [agreed](https://www.wsj.com/articles/chinas-tech-industry-brings-home-the-bacon-11569300263?ref=ryanrodenbaugh.com) to invest US$211 million to build the fourth pig farm outside of Shanghai.
 
-> _Industrialized farming is an information business, and Weiyang declares itself to be combining “internet thinking and modern agriculture”. That means farming with the kind of detail and precision involved in developing software – a level of control over every microscopic variable along the way, such as pig stress levels._
+> Industrialized farming is an information business, and Weiyang declares itself to be combining “internet thinking and modern agriculture”. That means farming with the kind of detail and precision involved in developing software – a level of control over every microscopic variable along the way, such as pig stress levels.
 
 While Ding does not intend to make a ton of money with his pig farming operations, his goals [are](https://kr-asia.com/chinese-pig-farms-are-using-ai-solutions-to-fatten-profits?ref=ryanrodenbaugh.com) to, “revive Chinese livestock-rearing methods and to win **government** and consumer goodwill for NetEase.”
 
@@ -192,7 +192,7 @@ This is something that other major companies in China have taken notice of:
 
 Long, pork! 🐷
 
-![](/assets/posts/netease-videogames-and-pigs/1e916de254.jpg)
+![Pig in front of a Chinese flag and surveillance cameras](/assets/posts/netease-videogames-and-pigs/1e916de254.webp){: width="680" height="382"}
 
 [Source](https://www.tabpear.com/articles/How-is-chinas-biggest-game-company-Netease-pig-farm?ref=ryanrodenbaugh.com)
 {: .caption}

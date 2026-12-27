@@ -19,10 +19,7 @@ The three apps in the top row: Oak (meditation), Zero (fasting), and Less (alcoh
 
 As I see it, by owning these three apps, there are two big opportunities in front of Big Sky Health.
 
-1\.
-{: .number}
-
-If Big Sky is finding that the tactics for building one health app are repeatable, they should keep going down the list of popular health app categories and building their own, better versions, working with leading experts in each category.
+**1.** If Big Sky is finding that the tactics for building one health app are repeatable, they should keep going down the list of popular health app categories and building their own, better versions, working with leading experts in each category.
 
 In August 2019, Big Sky's fasting app Zero had 2.5M+ downloads when they brought Peter Attia in as a Co-Founder and Chief Medical Officer. For the uninitiated, Peter Attia is (in my view) the leading "public intellectual" when it comes to longevity and health. As a longtime fan of his work, he researches and speaks extensively on the benefits of fasting. There are only a few people with as big of an audience as Peter who talk as extensively on the benefits of the fasting. (And one of them, Rhonda Patrick, is also an advisor to Big Sky Health!)
 
@@ -30,10 +27,7 @@ So, in the same way that Zero works with Peter Attia, they could create a simila
 
 Big Sky could go down a list of popular health and fitness apps (diet tracking and weight loss, running and step tracking, etc.) and one-by-one pick off apps in which they feel they have an edge and bring in an expert to work with them as a "co-founder" (say, 5% equity for an advisor/board member-like commitment). One way to think about this would be, would endorsement of Kylie Jenner be worth giving up 5% of your make up brand? Most likely.  
 
-2\.
-{: .number}
-
-For health tracking nerds like myself (and the same goes for finance tracking nerds), a top complaint is always that your data lives in several silo'ed apps.
+**2.** For health tracking nerds like myself (and the same goes for finance tracking nerds), a top complaint is always that your data lives in several silo'ed apps.
 
 The holy grail for a health app is building a unified health app / dashboard where all of someone's health metrics live. To take this a step further would mean that not only are all of my health stats _viewable_ in one place, but more importantly are talking to each other to provide unique insights.
 

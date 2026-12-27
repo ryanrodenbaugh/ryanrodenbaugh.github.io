@@ -19,3 +19,4 @@ layout: default
   {% if page.previous %}<a class="previous" href="{{ page.previous.url | relative_url }}"><span>← Older</span>{{ page.previous.title | escape }}</a>{% endif %}
   {% if page.next %}<a class="next" href="{{ page.next.url | relative_url }}"><span>Newer →</span>{{ page.next.title | escape }}</a>{% endif %}
 </nav>
+<script src="{{ '/assets/zoom.js' | relative_url }}?v={{ site.time | date: '%s' }}" defer></script>

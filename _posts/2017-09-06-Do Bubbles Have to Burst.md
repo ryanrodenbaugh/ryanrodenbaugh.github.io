@@ -11,11 +11,11 @@ I find it hard to read anything from anyone these days that doesn’t believe we
 
 The aspect of the argument that does differ from person to person is when (if ever) exactly the bubble is going to pop. You have some people like [Chris Burniske](https://twitter.com/cburniske?lang=en&ref=ryanrodenbaugh.com) [saying](https://twitter.com/cburniske/status/905268996022435840?ref=ryanrodenbaugh.com) that we are only about 15% of the way to the true start of the bubble
 
-![image](/assets/posts/do-bubbles-have-to-burst/519e1fa9f3.png)
+![Chris Burniske tweet saying the real crypto bubble is still years away](/assets/posts/do-bubbles-have-to-burst/519e1fa9f3.webp){: width="500" height="266"}
 
 And then you have others like [Preston Byrne](https://twitter.com/prestonjbyrne?lang=en&ref=ryanrodenbaugh.com) giving the impression that we are much closer to a bursting bubble than many would believe.
 
-![image](/assets/posts/do-bubbles-have-to-burst/083244145e.png)
+![Text excerpt predicting the ICO bubble will pop](/assets/posts/do-bubbles-have-to-burst/083244145e.webp){: width="500" height="69"}
 
 To be explicitly clear, I don’t totally agree with either of them.
 
@@ -27,19 +27,19 @@ I agree that there has been a rapid escalation of asset prices in the crypto mar
 
 As the two charts below show, the amount of money raised via ICO in 2017 and the increase in the cryptocurrency market cap in the past year has been staggering.
 
-![image](/assets/posts/do-bubbles-have-to-burst/3e3155198a.png)
+![Bloomberg Crypto Rush chart of monthly money raised in ICOs, 2016 to 2017](/assets/posts/do-bubbles-have-to-burst/3e3155198a.webp){: width="500" height="265"}
 
-![image](/assets/posts/do-bubbles-have-to-burst/73e10b2527.png)
+![Total cryptocurrency market capitalization, September 2016 to September 2017](/assets/posts/do-bubbles-have-to-burst/73e10b2527.webp){: width="500" height="206"}
 
 However, I don’t believe this bubble's contraction will be that large. I especially don’t believe that investors who have been _conservative_ (as conservative as you can be when investing in a volatile asset class, that is) will be hit too badly, if at all. Over the past weekend, we saw a hit to basically every crypto when China unilaterally banned ICOs. However, as many noted on Twitter, it only (temporarily) erased gains from the previous week / month. If you are an investor who heard from your friends how much money they made over the past year in cryptos and then decide to plunge a large % of your personal wealth into cryptos, you are signing on for a lot of risks. If you have been conservatively investing early on in projects over time, you will probably be in a good place (even if this runup deflates).
 
 The other argument for why we are either a) not close to the bubble bursting yet or b) the bubble will never burst is because as Ian (and then Ryan and “Moonlaunch James”) [said](https://twitter.com/ianjohnlee/status/893877186205057024?ref=ryanrodenbaugh.com) on Twitter, cryptocurrencies still constitute such a small fraction of global “Money” (loosely defined):
 
-![image](/assets/posts/do-bubbles-have-to-burst/4f2a16c9f0.png)
+![Ian Lee tweet on Bitcoin's market cap crossing $50B](/assets/posts/do-bubbles-have-to-burst/4f2a16c9f0.webp){: width="464" height="560"}
 
 Or as [this chart points out](https://howmuch.net/articles/worlds-money-in-perspective):
 
-![image](/assets/posts/do-bubbles-have-to-burst/62d49bafa7.png)
+![HowMuch bubble chart putting the world's money into perspective](/assets/posts/do-bubbles-have-to-burst/62d49bafa7.webp){: width="500" height="394"}
 
 Cryptocurrencies, plain and simple, just aren’t touching as many people as the internet or housing bubble did at their peaks. For all of the hype that cryptocurrencies have received this year, they are still a very fringe investment class, they are small (relative to other investment classes), and they are not "too big to fail” in the way that the banks were in the 2008 financial crisis. If the cryptocurrency market went to ZERO tomorrow with no sign of recovery: I speculate that the people who would be most hurt would be (in this order):
 

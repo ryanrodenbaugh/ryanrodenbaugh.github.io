@@ -11,7 +11,7 @@ As people are trying to avoid leaving their homes, mobile ordering apps (e.g., I
 
 I also believe that companies like Chipotle that have invested in building their own mobile ordering apps will do well during this period. I used the Chipotle mobile app and it had a surprisingly exceptional UI. Aftership created a [Doordash API](https://docs.aftership.com/doordash-webhook-tracking-api) that companies can use to offer delivery to customers all within their own apps. Ubereats [offers](https://www.nytimes.com/2020/01/04/business/sweetgreen-salads.html) the same service so that restaurants can offer delivery in their own apps. This is great for large restaurant chains (Chipotle, McDonald’s, Starbucks, etc.) that want to own the user experience and data and can then outsource delivery without ever having to require a user to leave their mobile flow.
 
-### The rise of CloudGrocers:
+### The rise of CloudGrocers
 
 I wrote a longer post talking about how grocery stores should react to COVID and how they might change in the future [here](/random/Grocery-Stores.html). The question I keep asking is why are CloudKitchens coming to prominence but CloudGrocers are not? To borrow from my other post, the closest example of this idea is GoodEggs. GoodEggs has no physical storefronts and has an inventory of high-quality, organic, etc. products that you can have delivered to your home the same day. While they seem to be the only real player in this market, their products are [too expensive](https://twitter.com/RyanRodenbaugh/status/1247588324476256256?s=20&ref=ryanrodenbaugh.com) and do not appeal to a mainstream audience. What I imagine is possible is that existing chains like Safeway (or a startup) could buy up cheap warehouse space, stock inventory Costco-style, and then allow people to place orders online. Over time, they could augment with robotics to make the packaging of items seamless and inexpensive. It seems like what GoodEggs doesn’t have is their own inventory though. I imagine a startup that creates its own private label products (e.g, Safeway’s “Signature Select” or Whole Foods “365 Everyday Value”) and supplements with other manufacturer brands so that they own the whole value chain. They could either start doing delivery via Instacart or have delivery be a key part of their own company from the start. I have to imagine that in many cases, consumers don’t actually care whether they are buying private labels or Clorox. Consumers want the highest quality at the lowest cost. A ‘CloudGrocer’ could be uniquely positioned to deliver this.
 
@@ -23,7 +23,7 @@ A lot of shopping has already moved online and in the same vein as the last two 
 
 Inevitably, Amazon will continue to grow during COVID. The fact that they are still able to provide 2-day delivery on so many of their products, provide Amazon Fresh delivery via Whole Foods, keep their warehouses running, have a streaming video service, own Twitch (the [largest](https://research.ark-invest.com/ark-disrupt-issue-216?ecid=ACsprvt39nb3h1gsPk7q_-lHJRj2OfCBQOCgDMiMDaGau3JbRUOngONb3mOOe-htQ8onBB96avov&utm_campaign=Sunday%20Newsletter&utm_source=hs_email&utm_medium=email&utm_content=85765865&_hsenc=p2ANqtz--CYYheNNwZYyBkvHZTlR5zZxBibNA_9mxuY4R_l60FfIyS_yQ1hAjiro2zjB0zivG6i6WAmJkIGI6yLcEWcnzQ81IDog&_hsmi=85765865) live streaming service outside of China), have kept AWS running at full speed, and are now [creating video games](https://www.nytimes.com/2020/04/02/technology/amazon-making-video-games.html) is baffling. The Financial Times wrote an article titled, “[Amazon auditions to be ‘the new Red Cross’ in COVID-19 crisis](https://www.ft.com/content/220bf850-726c-11ea-ad98-044200cb277f)” that perfectly sums up the point.
 
-## Fitness and Health:
+## Fitness and Health
 
 ### The Decline of In-Person Gyms
 
@@ -41,7 +41,7 @@ I’ve discovered a new love of cooking during this quarantine. Most groups I am
 
 During COVID, I have found myself becoming extremely conscious of everything that I touch. I think it will be tough to rid myself of his consciousness. I can see a whole generation of people turning into permanent germaphobes. This could long-term be good for hand sanitizer and long-term bad for public places like gyms (as I touched on above). Steve points out that this could also manifest in some unexpected domains like dating, “The AIDS epidemic caused people to start practicing safe sex much more frequently and asking a partner about their history. That wasn’t done before.”
 
-## Startups:
+## Startups
 
 ### Digital Spaces Replace More Physical Spaces
 
@@ -74,7 +74,7 @@ I recently came across [Jumprope](https://www.jumprope.com/), a company that mak
 
 Since 2017 when I started following some of the 2nd order impacts of the gig economy, I began to recognize the importance of portable benefits for 1099 workers. I wrote more about portable benefits in my post on the [future of work](https://docs.google.com/document/d/1FOgbY0_9S7i5P7JbiRT-NoNEk3Bn4JWmK-8Ld_1r-Pg/edit#heading=h.ico4hfeyl110) (section 2.1). At the highest level, portable benefits allow 1099 workers, who may have multiple streams of income and no full-time employer to easily manage and contribute to their healthcare-related benefits. The idea here is that many people are working multiple contractor jobs that provide multiple income streams, but no fringe benefits and easy way to manage their benefits. Companies like Etsy have [proposed ideas](https://extfiles.etsy.com/advocacy/Etsy_EconomicSecurity_2016.pdf) such as enabling tax withholding for 1099 employees, streamlining flexible spending accounts, or creating a “Federal Benefits Portal, which would tie all benefits (retirement, health insurance, paid leave, tax-advantaged savings accounts, disability, etc.) to the individual, providing a single marketplace to view, choose and pay for their benefits, regardless of where or how they earn income. Companies like [Catch Benefits](https://www.catch.co/) are working on this now and I expect to see them continue to grow or for additional players to pop up in this space. What I would be really impressed with would be seeing an association of companies with the largest gig workforces (Uber, Lyft, Instacart, Amazon, Etsy, etc. etc.) getting together to come up with an agreed-upon standard and then propose legislation for being able to also contribute directly to their workers’ portable benefits accounts.
 
-## Remote Work:
+## Remote Work
 
 ### Tighter Spending Practices Accelerating Remote Work
 
@@ -106,7 +106,7 @@ Tangent: In an older, unpublished post, I highlighted some of the other reasons 
 
 Thanks to how my parents raised me, I am extremely cost-conscious and a big saver. Unfortunately, I notice many of my millennial peers like to spend basically all of the money they make. I predict that the shock that COVID sent through the system will turn saving into a more ubiquitous habit as people are now more conscious of downturns and layoffs. Saving money, investing money, and earmarking money for something other than short-term spending is a good habit that benefits people long-term. Apps like Acorns, Wealthfront, etc. that encourage savings and earmarking funds for e.g., trips will benefit from this change. My friend [Charles Rubenfeld](https://twitter.com/Crubenfeld?ref=ryanrodenbaugh.com) points out that interest rates could be zero for a very long time. This raises an interesting point of where people go to save money? This could lead to an inflow of dollars into passive and active investment strategies. It’s also a good argument for some of the crypto applications like [Dharma](https://www.dharma.io/) that offer high (2-6%) interest rates in a “savings” account that takes advantage of crypto-lending on the backend. While the risk profile of an app like this isn’t == to a Wells Fargo savings account, it provides a consistent return on cash holdings.
 
-### 2020 Presidential Election:
+### 2020 Presidential Election
 
 It’s easy to forget that this is a Presidential election year. I can’t see the democratic and republican national conventions taking place in person this August. A couple questions: which candidate benefits more? If Trump continues to dominate tv screens and Biden gets no coverage, it could benefit Trump. If Trump botches COVID, it could benefit Biden, etc.
 

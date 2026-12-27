@@ -23,7 +23,7 @@ Something that stood out about Anthony (at least compared to other technology le
 
 He was quoted [saying](https://www.ft.com/content/26268bfe-40a8-11e9-b896-fe36ec32aece?ref=ryanrodenbaugh.com),
 
-> _“Grab is a secular business, but I’m driven by the biblical principles of love, generosity, humility and forgiveness. I fall short, of course, but those are the qualities I aspire to embody day in, day out,” he says, adding that Jesus Christ is one of his leadership heroes._
+> “Grab is a secular business, but I’m driven by the biblical principles of love, generosity, humility and forgiveness. I fall short, of course, but those are the qualities I aspire to embody day in, day out,” he says, adding that Jesus Christ is one of his leadership heroes.
 
 In addition to Jesus Christ, he [counts](https://asia.nikkei.com/Editor-s-Picks/Interview/Grab-to-execute-on-big-partnerships-in-2019-expansion-CEO?ref=ryanrodenbaugh.com) Masayoshi Son as his mentor. _(I wonder if this is where Masa got the inspiration for [this quote](https://www.foxbusiness.com/business-leaders/softbank-ceo-says-like-jesus-he-has-been-misunderstood?ref=ryanrodenbaugh.com) from)_
 
@@ -64,7 +64,7 @@ Besides figuring out the intricacies of ride-hailing, one of the big hurdles tha
 
 [From](https://entrepreneurship.hbs.edu/founders/Pages/profile.aspx?num=195&ref=ryanrodenbaugh.com) their original HBS plans for _MyTeksi_:
 
-> _“The drivers would be supplied with smartphones so they could communicate directly with prospective customers, thus saving valuable time and money wasted in driving endlessly seeking fares \[…\] Unlike Uber, which has upset local taxi markets by launching a competitive force to cab drivers, GrabTaxi is working with taxi drivers to help them do better business.”_
+> “The drivers would be supplied with smartphones so they could communicate directly with prospective customers, thus saving valuable time and money wasted in driving endlessly seeking fares \[…\] Unlike Uber, which has upset local taxi markets by launching a competitive force to cab drivers, GrabTaxi is working with taxi drivers to help them do better business.”
 
 Grab bought smartphones in bulk and gave them to drivers who paid off the phones with daily installments.
 
@@ -78,7 +78,7 @@ In 2016, Grab rebranded MyTeksi in Malaysia to also be under the Grab umbrella, 
 
 In the background, Uber continued to be the elephant in the room. Uber was spending money to expand through the world, with a strong focus on Asia. Uber [entered](https://techcrunch.com/2016/07/29/uber-focuses-on-services-as-it-begins-to-see-profits-in-southeast-asia/?ref=ryanrodenbaugh.com) key markets like Singapore in 2013, Vietnam in 2014, and by 2016 was in 15 cities across Singapore, Indonesia, Malaysia, Thailand, Vietnam, and the Philippines. I believe what allowed Grab, Gojek, Didi, etc. to prevail in their regions is that they had a better local understanding. Uber tried to launch UberMoto (motorcycle hailing) but they did not have the same local understanding of these markets that the homegrown companies did. When Uber entered these markets, they went by car first and then motorcycle later. Companies like Grab did the opposite, taxi, motorcycle, then car (because that’s what consumers were more familiar with). Anthony was quoted as [saying](https://finance.yahoo.com/news/grab-vs-jek-inside-asia-103044147.html?ref=ryanrodenbaugh.com)
 
-> _“Grab prevailed over Uber, Anthony argues, because it adapted to local consumers’ needs. In a relatively low-income region, Grab provided a platform for cheap taxis and motorcycles to counter Uber’s expensive “black cars.”_
+> “Grab prevailed over Uber, Anthony argues, because it adapted to local consumers’ needs. In a relatively low-income region, Grab provided a platform for cheap taxis and motorcycles to counter Uber’s expensive “black cars.”
 
 Each of these countries has smaller, homegrown options as well. For example, the Philippines have 10+ ride-hailing startups. In most of these markets though, it was Uber vs. Grab (and later on, vs Gojek too).
 
@@ -88,7 +88,7 @@ After acquiring Uber’s SEA operations, Grab embarked on the journey of becomin
 
 They [defined](https://www.grab.com/sg/press/business/grab-unveils-open-platform-strategy-to-build-southeast-asias-first-everyday-superapp/?ref=ryanrodenbaugh.com) their strategy as:
 
-> _“Partners can expand more efficiently across Southeast Asia by leveraging Grab’s user base and Southeast Asia’s largest distribution channels through GrabPlatform, a suite of APIs that enables partners to access components of Grab’s technology like logistics and payments.”_
+> “Partners can expand more efficiently across Southeast Asia by leveraging Grab’s user base and Southeast Asia’s largest distribution channels through GrabPlatform, a suite of APIs that enables partners to access components of Grab’s technology like logistics and payments.”
 
 By this point in 2018, Grab had secured more than 100 million downloads of its app and crossed 2 billion rides across all markets. This is when they brought on their first platform partner, grocery delivery service, HappyFresh (the Instacart of SEA).
 
@@ -100,11 +100,11 @@ By October of 2019, Grab was operating in 339 cities across 8 SEA [countries](ht
 
 Similar to Gojek, when you open the Grab app, there are a lot of services fighting for your attention. To use the comparison to an operating system, if you look at the bottom dock of the Grab app, the features that sit there are activity history, payments, chat, and settings -- showing the focus they have on payments and the newer chat feature. Chat seems like an awkward feature to have in an app focused on services, but WeChat’s success in building a product in the opposite direction (chat first then paid services) seems to make other SuperApps feel the need to tack the feature on eventually.
 
-![](/assets/posts/emw-what-is-grab/463ed4d33c.jpg)
+![Grab app home screen showing services and nearby restaurants](/assets/posts/emw-what-is-grab/463ed4d33c.webp){: width="281" height="560"}
 
 Grab has relied on partnerships and their third-party app platform to build out a lot of their services. They have many common services such as transportation (everything from cars to geographically unique options such as a ‘Thone Bane’ in Myanmar), good delivery, parcel delivery, and grocery delivery.
 
-![](/assets/posts/emw-what-is-grab/b7778584af.jpg)
+![Green Grab three-wheeled taxi with driver and passenger](/assets/posts/emw-what-is-grab/b7778584af.webp){: width="680" height="475"}
 
 Some more unique offerings they have:
 
@@ -126,11 +126,11 @@ Through GrabPay you can link your debit or credit card, top up your e-wallet wit
 In November of 2017, they made a big jump by rolling out GrabPay for third-party merchants. Similar to Chinese payment companies, GrabPay users became able to pay for in-person purchases with [QR codes](https://techcrunch.com/2017/11/01/grab-takes-a-big-step-into-digital-payments/?ref=ryanrodenbaugh.com).
 
 ![A screenshot of a cell phone
-Description automatically generated](/assets/posts/emw-what-is-grab/f5a8295b85.jpg)
+Description automatically generated](/assets/posts/emw-what-is-grab/f5a8295b85.webp){: width="659" height="392"}
 
 One of the most important features Grab offers to its GrabPay users is an easy way to move money in and out of the financial system. In markets like Indonesia (where Grab is partnered with OVO to offer GrabPay), users can top up their accounts with cash via their driver for no fees! This option is cheaper than ATM/bank [transfers](https://www.pymnts.com/news/international/2017/grabpay-middle-economy-cnp-transactions/?ref=ryanrodenbaugh.com).
 
-> _“If people have cash in a system and can’t get it out, they want to get it out,” Thompson said. **“If they have cash in a system and know they are able to get it out, that makes them relax, and they actually leave more money in the system**. Our customers leave a lot in our wallet because they’re confident that they can get it out when they need it.”_
+> “If people have cash in a system and can’t get it out, they want to get it out,” Thompson said. **“If they have cash in a system and know they are able to get it out, that makes them relax, and they actually leave more money in the system**. Our customers leave a lot in our wallet because they’re confident that they can get it out when they need it.”
 
 GrabPay operates natively in Singapore, Malaysia, and the Philippines. In Indonesia, Grab is partnered with the local e-money platform, OVO. In Vietnam, Grab is partnered with a local solution, Moca. In Thailand, Grab has announced but not yet launched its partnership with Kasikorn Bank.
 
@@ -152,11 +152,11 @@ Grab has made fewer acquisitions (3) than Gojek (12) and chooses to partner with
 
 [From](https://thelowdown.momentum.asia/building-a-strong-superapp-ecosystem-in-southeast-asia/?ref=ryanrodenbaugh.com) Aditi Sharma, Grab’s Director and Head of Startup Programs & Investments:
 
-> _“It is clear from the beginning that doing this all by ourselves is not entirely practical. Strategically it makes more sense for us to build a healthy ecosystem of partners around our users. “Hence we are constantly seeking quality partners in the ecosystem to work with on our everyday superapp vision,”_
+> “It is clear from the beginning that doing this all by ourselves is not entirely practical. Strategically it makes more sense for us to build a healthy ecosystem of partners around our users. “Hence we are constantly seeking quality partners in the ecosystem to work with on our everyday superapp vision,”
 
 High-level, Grab has done international expansion better than Gojek. And it does seem like Grab is fast-following Gojek on its ambitions to become a SuperApp. Nadiem (Gojek co-founder) was quoted [saying](https://fortune.com/longform/grab-gojek-super-apps/?ref=ryanrodenbaugh.com),
 
-> _“It’s really interesting that Grab has started to try to take that word away from us. I’m like, ‘Excuse me?’ You spend the first years of your life copying Uber? And then the next three years of your life copying Go-Jek?”_
+> “It’s really interesting that Grab has started to try to take that word away from us. I’m like, ‘Excuse me?’ You spend the first years of your life copying Uber? And then the next three years of your life copying Go-Jek?”
 
 For a granular look at Grab’s product offerings follow [this link](https://docs.google.com/document/d/1MxAUxf-lJnpHWs3HwjpUK13yM825HFXQzW9RabtgaLs/edit?ref=ryanrodenbaugh.com) to my additional write-up on the topic.
 
@@ -170,7 +170,7 @@ While Grab and Gojek have a lot of overlapping services (transport, insurance, f
 
 Each company has raised a ton of money from a great set of institutional and strategic investors.
 
-![A graphic with no description](/assets/posts/emw-what-is-grab/9541dc7c45.png)
+![A graphic with no description](/assets/posts/emw-what-is-grab/9541dc7c45.webp){: width="678" height="560"}
 
 [Overall](https://www.ft.com/content/04e0523c-2256-11ea-b8a1-584213ee7b2b?ref=ryanrodenbaugh.com), “Gojek operates in 207 cities across four countries in Southeast Asia, 203 of which are in Indonesia. Grab is present in 339 cities across eight countries, and the majority, 224, are also in Indonesia.”
 
@@ -240,7 +240,7 @@ Though they do have shared problems around safety, infrastructure, and shared �
 
 From a Fortune article:
 
-> _Just after Uber’s \[ice cream event\], Grab offered what Malaysians really scream for: smelly durians. Customers in Kuala Lumpur, the capital, could have one of the pungent fruits rushed to their doorstep by a Grab driver. To deliver on that promise, Grab had to devise special packaging: Durians, though considered a great delicacy, emit an odor so overpowering that they are banned in many airports and hotels. Grab surmounted that obstacle and offered the fruits at the bargain price of a single ringgit (24¢). They sold out almost immediately, and the “GrabDurian” marketing coup is now well into its fourth year._
+> Just after Uber’s \[ice cream event\], Grab offered what Malaysians really scream for: smelly durians. Customers in Kuala Lumpur, the capital, could have one of the pungent fruits rushed to their doorstep by a Grab driver. To deliver on that promise, Grab had to devise special packaging: Durians, though considered a great delicacy, emit an odor so overpowering that they are banned in many airports and hotels. Grab surmounted that obstacle and offered the fruits at the bargain price of a single ringgit (24¢). They sold out almost immediately, and the “GrabDurian” marketing coup is now well into its fourth year.
 
 Uber’s flaw -- and Grab’s success -- in Southeast Asia was largely defined by Uber’s decision to keep its offering the same across the globe. Grab offered users a  familiar service that fits with their existing needs and wants, whereas Uber tried to push what worked in the west onto users in the east.
 
@@ -263,21 +263,21 @@ Comparing launch dates in new markets for Grab and Gojek, Grab comes out ahead i
 
 This puts Gojek’s 2015 move very clear to me. From my Gojek post:
 
-> _When Gojek launched their app in 2015, they had drawn inspiration from Uber and Lyft, but made the conscious effort to launch with more than just ridesharing. They did not believe ridesharing alone could create a strong enough network effect for the business. They launched with motorbike ridesharing, delivery (Go-Food), and shopping (Go-Send). My sense of what was going on in the background here was that Gojek’s main competitor, Grab launched in 2012 and by 2014, was beginning to expand ridesharing into Indonesia. Gojek did not want to lose their home market and wanted to give users multiple reasons to use their app so they launched with several applications for users whereas, at this point, Grab was only ridesharing._
+> When Gojek launched their app in 2015, they had drawn inspiration from Uber and Lyft, but made the conscious effort to launch with more than just ridesharing. They did not believe ridesharing alone could create a strong enough network effect for the business. They launched with motorbike ridesharing, delivery (Go-Food), and shopping (Go-Send). My sense of what was going on in the background here was that Gojek’s main competitor, Grab launched in 2012 and by 2014, was beginning to expand ridesharing into Indonesia. Gojek did not want to lose their home market and wanted to give users multiple reasons to use their app so they launched with several applications for users whereas, at this point, Grab was only ridesharing.
 
 Launch dates in SEA countries:
 
 ![A screenshot of a cell phone
-Description automatically generated](/assets/posts/emw-what-is-grab/1644571570.jpg)
+Description automatically generated](/assets/posts/emw-what-is-grab/1644571570.webp){: width="680" height="343"}
 
 In Indonesia, Grab is competing against native Gojek. To show how much they want to win Indonesia, in 2019, Grab committed to investing $2 billion into its Indonesia expansion. This is on top of $1 billion that Grab is said to have already invested into Indonesia. To make this expansion, they have the support of their investor and kingmaker, Masayoshi Son, who said, _“Indonesia’s technology sector has huge potential. I’m very happy to be investing US$2 billion into the future of Indonesia through Grab.”_
 
 In Indonesia, both Gojek and Grab use green as their uniform color, which can be confusing.
 
 ![A group of people riding on the back of a motorcycle
-Description automatically generated](/assets/posts/emw-what-is-grab/290af3b629.jpg)
+Description automatically generated](/assets/posts/emw-what-is-grab/290af3b629.webp){: width="680" height="453"}
 
-## **The _Straussian_ Reading of Business and Product**
+## The _Straussian_ Reading of Business and Product
 
 One thing I took away while re-reading my post was that so much of launching a successful product is deciphering what it is that people _**really**_ want. Borrowing an ELI5 [definition](https://www.reddit.com/r/explainlikeimfive/comments/60823b/eli5what_does_tyler_cowen_mean_when_he_says/?ref=ryanrodenbaugh.com) of “Straussian” the teams refers to a situation where _“there's a hidden meaning in the text, that you may need some background information on the author and subject to understand it.”_ This relates to my earlier points on “KYC a core tenet of business” and the value of localism, but let’s take it a step further. The users often don’t tell you what they want directly, sometimes you need to infer.
 
@@ -296,19 +296,19 @@ Grab realized that many people weren’t asking for digital payments, but they w
 
 This serves me as a reminder that yes, it’s good to interview and talk to your customers, but it’s also important to understand their comments in the context of the larger environment. To watch their actions and see if they line up with the behaviors you would expect given their comments and if not, deeply investigate the source of the dissonance.
 
-## **Cool Random Stuff**
+## Cool Random Stuff
 
 One of my favorite [stories](https://www.scmp.com/tech/article/2157177/how-grabs-ceo-steered-it-garage-malaysia-southeast-asias-most-valuable-tech?ref=ryanrodenbaugh.com) I read about while writing this article was about when Anthony Tan went to the Philippines to meet with a taxi fleet boss.
 
 > Midway through the negotiations, there was a loud thud. **\[Anthony\] peered under their table and saw what looked like a machine gun on the floor.**
-
+>
 > “I was like, holy cow, I guess this negotiation is going in your favour!” It was only later that Tan realised he had just sat across the table from one of the area’s biggest arms dealers.
 
 **Business overseas is a lot different than business in America!!**
 
 And to wrap this post up, a fun TikTok comparing Grab and Gojek:
 
-![](/assets/posts/emw-what-is-grab/48b4af8e8d.jpg)
+![Split-screen road video comparing Gojek and Grab](/assets/posts/emw-what-is-grab/48b4af8e8d.webp){: width="560" height="560"}
 
 DM on X or Farcaster if you would like to discuss any of these ideas (@ryanrodenbaugh)
 {: .note}

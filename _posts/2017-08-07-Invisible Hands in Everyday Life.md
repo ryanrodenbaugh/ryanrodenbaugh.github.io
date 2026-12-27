@@ -10,6 +10,7 @@ date: 2017-08-07
 > **If you trust in Bitcoin you don’t need to trust all of the thieves and liars using it. I.e. instead of humans you trust the invisible hand.** The blockchain gives you the truth. In a way very resemblant of holy scriptures. Just like with religion, the truth offered by the blockchain is very different from the truth offered by the nation state governments, and the conflict between bitcoin and the state will be similar to the conflict between the religion and the state.
 
 [Source](https://ziggamon.tumblr.com/post/93502914957/why-bitcoin-is-religious?ref=ryanrodenbaugh.com)
+{: .caption}
 
 The concept of the Invisible Hand comes from Adam Smith in his 1776 piece “An Inquiry into the Nature and Causes of the Wealth of Nations” (“The Wealth of Nations”). Nearly 250 years after Smith coined the phrase, it is still regularly used by politicians, businesspeople, and cryptocurrency enthusiasts (see block quote above). “The term “invisible hand” is a metaphor for how, in a free market economy, self-interested individuals operate through a system of mutual interdependence to promote the general benefit of society at large.” It is now regularly used by small government enthusiasts who believe that all of society’s problems can be solved by people doing what is best for themselves.
 

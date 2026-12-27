@@ -11,7 +11,7 @@ This week, I saw Trump address reports about ‘reopening the economy’ in the 
 
 A [New York Times article](https://www.nytimes.com/2020/04/10/us/politics/coronavirus-trump-economy.html) on the topic goes further and quotes Trump saying,
 
-> _“I’m going to have to make a decision, and I only hope to God that it’s the right decision,\[…\] but I would say without question it’s the biggest decision I’ve ever had to make.”_
+> “I’m going to have to make a decision, and I only hope to God that it’s the right decision,\[…\] but I would say without question it’s the biggest decision I’ve ever had to make.”
 
 In my own life, I’ve had to make decisions that feel tough, but many of them have been very “local” challenges where I am the one who will be most impacted by the outcome.
 

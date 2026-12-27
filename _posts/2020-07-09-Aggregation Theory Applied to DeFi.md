@@ -28,7 +28,7 @@ Project teams (suppliers) are willing to pay Binance in a few ways including fee
 
 Binance’s strong stance in the cryptocurrency space, with its branding, users, and maturity, allows them to bring products to market later than competitors, but still maintain a very large market share. Binance regularly lists tokens after other exchanges, got into the perpetual futures market later, and only recently started providing options (albeit still one-sided). Despite this, Binance’s offerings attract a lot of users.
 
-#### To apply aggregation theory to DeFi, at present, we see DeFi as having:
+To apply aggregation theory to DeFi, at present, we see DeFi as having:
 
 -   Protocols (Third-Parties): [Compound](https://compound.finance/?ref=ryanrodenbaugh.com), [dYdX](https://dydx.exchange/?ref=ryanrodenbaugh.com), [Maker/DSR](https://makerdao.com/en/?ref=ryanrodenbaugh.com), [CurveFi](https://www.curve.fi/?ref=ryanrodenbaugh.com), [Uniswap](https://uniswap.org/?ref=ryanrodenbaugh.com)
 -   Platforms: [Zerion](https://zerion.io/?ref=ryanrodenbaugh.com), [InstaDapp](https://instadapp.io/?ref=ryanrodenbaugh.com), [Argent](https://www.argent.xyz/?ref=ryanrodenbaugh.com)
@@ -38,7 +38,7 @@ To use an overused analogy, DeFi now is still in its “early internet days”. 
 
 The current aggregators also don’t fit exactly with Ben Thompson’s definition, but if you squint really hard, you can see a hint of how they get there.
 
-### The Opportunity
+## The Opportunity
 
 We believe there is an opportunity for one of the currently neutral, UI/UX-focused platforms like Zerion, InstaDapp, Argent, or a brand new company to create an interface that simplifies the DeFi experience and become a full-blown aggregator in the process.
 
@@ -48,7 +48,7 @@ Crypto wallets are, in some ways, playing this role right now. [Trust Wallet](ht
 
 The first platform to become ‘THE DeFi platform’ will monopolize the market. Metamask is a prime example of what happens when a good enough tool comes out earlier than others and becomes a recognized brand name. Almost every single DeFi product out there implements MetaMask first. Not having a “log in with MetaMask” option on your website can be seen as a sign of project immaturity.
 
-#### We propose a few paths for how a DeFi project could become an aggregator:
+We propose a few paths for how a DeFi project could become an aggregator:
 
 ### Path One
 
@@ -87,7 +87,7 @@ The aggregator could also consider rolling out its own CeFi or P2P lending oppor
 
 Ultimately, one of the platforms going for a full vertical integration of services would lead to a “_[winner takes most](https://avc.com/2015/10/winner-takes-most/?ref=ryanrodenbaugh.com)_” type scenario where platform would streamline the process for users, in the process accruing most of the value for their platform.
 
-### What are the upsides?
+## What are the upsides?
 
 The upsides of these platform aggregators is that it would help make DeFi accessible to a wider audience. The activation cost of using DeFi for the first time is very high. Even for people who have been in crypto for a long time, these platforms can be difficult to deal with.
 
@@ -97,7 +97,7 @@ A lot of people approaching DeFi for the first time are intimidated when they ac
 
 There is a ton of room for product improvement in DeFi and it makes sense for that to happen at the platform/aggregator level so that products can continue to focus on technical improvement and security.
 
-### What are the downsides?
+## What are the downsides?
 
 Everything comes with risk. If you were using Instadapp, which was using dex.blue to execute a trade on Uniswap, you might be three layers (and multiple smart contracts) removed from the actual trade. More abstraction makes it less likely that users actually understand what they are using. This veil of safety can be dangerous in a nascent industry [still](https://cointelegraph.com/news/decentralized-lending-protocol-bzx-hacked-twice-in-a-matter-of-days?ref=ryanrodenbaugh.com) [prone](https://decrypt.co/26033/dforce-lendfme-defi-hack-25m?ref=ryanrodenbaugh.com) [to](https://medium.com/@1inch.exchange/balancer-hack-2020-a8f7131c980e?ref=ryanrodenbaugh.com) [hacks](https://defirate.com/imbtc-uniswap-hack/?ref=ryanrodenbaugh.com). Simplicity is king when making a hack-resistant protocol.
 
@@ -106,7 +106,7 @@ The more layers away the user is from their own money, the more likely it is for
 <!-- missing image: https://insights.deribit.com/wp-content/uploads/2020/07/0-days-without-disaster-deribit-defi.jpg -->
 
 Image Source: Deribit remake of ‘The Simpsons – Nuclear scene’ (Fox Broadcasting Corp.)
-{: .caption}
+{: .caption .lost}
 
 Looking at 1inch trades, the money usually flows like this for a DAI to USDT trade:
 
@@ -123,7 +123,7 @@ First, someone hacking iearn.finance might be able to steal funds from users who
 
 Second, In Ethereum’s current form, gas costs make aggregation prohibitively expensive. For example, [this](https://etherscan.io/tx/0x5d2a4aa3f5f08e3c10270404912471e69e9177f10b27533ad50f266c56267784?ref=ryanrodenbaugh.com) 1inch transaction came with nearly $10 in fees. It’s worth it for trading thousands of dollars in coin, but not for someone trading small amounts. Right now, to exchange DAI/USDT, gas fees for using the combination of 1inch and CurveFi are about 6x Uniswap directly ($5.13 vs. $0.855).
 
-### Conclusion
+## Conclusion
 
 The silver lining here for a DeFi aggregator is that in many ways, they’d be able to create a better user-experience and more easily monetize by becoming more centralized. But, in most cases, this defies why these teams began building these projects. Finding the balance between building sustainable business models and remaining decentralized will be one of the most interesting things to follow over the coming years.
 
